@@ -14,7 +14,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.svgLib.path import SVGPath
 from fontTools.ttLib import TTFont
 
-from . import PROFILE, SPEC
+from . import PROFILE, SPEC, variant
 from .font import compile_font, polygon, save
 
 FAMILY = "Maya Witten Pilot"
@@ -56,17 +56,19 @@ def painted_path(raw):
             op = {"#fff": sk.PathOp.DIFFERENCE, "#231f20": sk.PathOp.UNION}[fill]
             ink = sk.op(ink, path, op)
         if "stroke" in css:
-            if (css["stroke"], css["stroke-linecap"], css["stroke-linejoin"]) != (
-                "#231f20",
-                "round",
-                "round",
-            ):
-                raise ValueError("Unexpected stroke")
+            if css["stroke"] != "#231f20":
+                raise ValueError("Unexpected stroke color")
+            cap = {"butt": sk.LineCap.BUTT_CAP, "round": sk.LineCap.ROUND_CAP}[
+                css.get("stroke-linecap", "butt")
+            ]
+            join = {"miter": sk.LineJoin.MITER_JOIN, "round": sk.LineJoin.ROUND_JOIN}[
+                css.get("stroke-linejoin", "miter")
+            ]
             path.stroke(
-                zoom * float(css["stroke-width"].removesuffix("px")),
-                sk.LineCap.ROUND_CAP,
-                sk.LineJoin.ROUND_JOIN,
-                4,
+                zoom * float(css.get("stroke-width", "1").removesuffix("px")),
+                cap,
+                join,
+                float(css.get("stroke-miterlimit", 4)),
             )
             path.convertConicsToQuads(0.015 * zoom)
             ink = sk.op(ink, path, sk.PathOp.UNION)
@@ -103,8 +105,20 @@ def number(art, value):
     return result
 
 
-def build(art_dir, output):
-    spec = json.loads((SPEC / "witten.json").read_text())
+def build(art_dir, output, edition="pilot"):
+    if edition not in ("pilot", "r4", "study"):
+        raise ValueError("Unknown edition")
+    spec = json.loads(
+        (SPEC / ("witten.json" if edition == "pilot" else "syllabary.json")).read_text()
+    )
+    family = {"pilot": FAMILY, "r4": "Maya Witten R4", "study": "Maya Witten Study"}[
+        edition
+    ]
+    destination = {
+        "pilot": "MayaWitten",
+        "r4": "MayaWittenR4",
+        "study": "MayaWittenStudy",
+    }[edition]
     if spec["profile"] != PROFILE["revision"]:
         raise ValueError("Recheck sign decisions for this revision")
     art_dir = Path(art_dir).resolve()
@@ -126,34 +140,39 @@ def build(art_dir, output):
     def add(name, cp, drawings):
         variants = {}
         for size, path in drawings.items():
-            variant = name + "_" + size.replace(".", "p")
-            glyphs[variant] = glyph(path, 90 if name.startswith("num") else 0)
-            variants[size] = variant
+            source_name = name + "_" + size.replace(".", "p")
+            glyphs[source_name] = glyph(path, 90 if name.startswith("num") else 0)
+            variants[size] = source_name
+        default = variant({"variants": variants}, "", 600, 600)
         signs.append(
             dict(
                 cp=cp,
                 id=name,
-                glyph=variants.get("6x6") or variants["3x6"],
+                glyph=default,
                 variants=variants,
                 frame=[50, 50, 950, 950] if name.startswith("num") else None,
                 weights=[3, 3],
-                size=[3, 6] if name == "ka" else [6, 6],
+                size=list(
+                    map(
+                        int,
+                        next(k for k, v in variants.items() if v == default).split("x"),
+                    )
+                ),
                 anchor=[0.5, 0.5],
                 join_variants=True,
             )
         )
 
     for record in spec["signs"]:
-        name = record["reading"]
-        add(
-            name,
-            record["cp"],
-            {
-                k.split("_")[1][:-4]: v
-                for k, v in art.items()
-                if k.startswith(name + "_")
-            },
-        )
+        if edition == "r4" and record["status"] == "private":
+            continue
+        name = record.get("id", record["reading"])
+        files = record.get("files")
+        if files is None:
+            files = {
+                k.rsplit("_", 1)[1][:-4]: k for k in art if k.startswith(name + "_")
+            }
+        add(name, record["cp"], {size: art[k] for size, k in files.items()})
     for n in range(20):
         add("num" + str(n), PROFILE["ranges"][2][0] + n, {"6x6": number(art, n)})
     source = output / "source.ttf"
@@ -163,7 +182,7 @@ def build(art_dir, output):
         glyphs,
         dict.fromkeys(glyphs, 1000),
         {s["cp"]: s["glyph"] for s in signs},
-        FAMILY + " Source",
+        family + " Source",
         credit=credit,
     )
     # Reuse quantized quadratic source geometry in reference diagrams.
@@ -184,7 +203,8 @@ def build(art_dir, output):
             dict(
                 version=2,
                 profile=spec["profile"],
-                family=FAMILY,
+                family=family,
+                study=edition == "study",
                 credit=credit,
                 provenance=spec["scope"],
                 signs=signs,
@@ -195,4 +215,4 @@ def build(art_dir, output):
             indent=2,
         )
     )
-    compile_font(source, metadata, output / "MayaWitten.ttf")
+    compile_font(source, metadata, output / (destination + ".ttf"))

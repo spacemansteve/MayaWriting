@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maya Witten · Syllabary</title>
+<style>
+@font-face{font-family:Witten;src:url(data:font/ttf;base64,@@FONT@@)}
+*{box-sizing:border-box}body{margin:0;background:#f6f3ea;color:#143f3d;font:15px/1.5 system-ui}main{max-width:1320px;margin:auto;padding:32px 4%}
+h1,h2{font:44px Georgia;margin:0 0 10px;letter-spacing:-1px}h2{font-size:27px}
+small,.label{color:#98582c;text-transform:uppercase;font-size:11px;letter-spacing:1.5px;font-weight:650}
+header,.toolbar,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px}header,.toolbar{justify-content:space-between}
+p{margin:6px 0 12px}button,select,input{font:inherit;padding:7px 11px;color:inherit;background:#fff;border:1px solid #d2d7cd;border-radius:7px;cursor:pointer}
+input{cursor:text;min-width:0;max-width:100%}button:hover,button:focus-visible{background:#e6f0eb;border-color:#277264}
+section{background:#fff;border:1px solid #dfdfd5;border-radius:14px;padding:20px}#line{font:175px/1 Witten;min-height:175px;text-align:center;overflow-x:auto;white-space:pre;user-select:all}
+#bottom{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#status{flex:1;font-size:13px}#status.private,.private .tag{color:#9c4c25}
+#tokens,#hex{overflow-wrap:anywhere}#hex{font:12px monospace;color:#637975;margin:3px 0 12px}
+#copy{background:#174f4a;color:white}#board{display:grid;grid-template-columns:minmax(300px,2fr) minmax(380px,3fr);gap:18px;align-items:start;margin:22px 0}
+#board>section:first-child{position:sticky;top:15px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:7px;margin-top:12px;max-height:65vh;overflow:auto;padding:2px}
+#grid button{padding:6px 1px;font-weight:600;line-height:1.2}.tag{display:block;color:#367769;font:11px system-ui;margin-top:4px}
+.glyph{display:block;font:78px/1 Witten;color:#1c2927}.tools{gap:6px;margin-top:10px}.tools button{font-size:14px}
+summary{cursor:pointer;font-weight:550;margin:12px 0}#info{margin-top:14px;border-top:1px solid #ddd;padding-top:12px;font-size:14px}
+#forms{display:flex;flex-wrap:wrap;gap:6px}#forms button{display:grid;justify-items:center;font-size:12px}#forms img{width:65px;height:60px;object-fit:contain}
+#sample{display:block;width:100%;border-radius:10px;margin:12px 0}
+@media(max-width:860px){#board{display:block}#board>section:first-child{position:static;margin-bottom:12px}#line{font-size:118px;min-height:118px}main{padding:18px 3%}section{padding:14px}}
+</style>
+<main><header><div><small>MayaOpenType &nbsp; / &nbsp; Study edition</small><h1>Maya Witten</h1></div>
+<div>89 readings &nbsp; · &nbsp; 20 numerals<br>Drawings by Tommy Witten</div></header>
+<p>Choose a sign to add it to the line. Use a join between signs to compose a block. R4 assignments are provisional. Private codes work only in this study font.</p>
+<div id="board"><section>
+<div class="toolbar"><select id="preset" aria-label="Load example"></select><button id="undo">Undo</button><button id="clear">Clear</button></div>
+<div id="line" dir="ltr"></div><strong id="tokens"></strong><div id="hex"></div>
+<div id="bottom"><div id="status" role="status"></div><button id="copy">Copy text</button></div>
+<div class="tools" id="joins"></div>
+<details><summary>Transform, compress and mark</summary><div class="tools" id="extra"></div><p>BS and ES group signs. Add one transform after a sign, then optional color, damage and compression in that order. Triangles indicate unmatched controls.</p></details>
+<div id="info"></div><div id="forms"></div>
+</section><section>
+<div class="toolbar"><h2>Sign palette</h2><span id="count"></span></div>
+<div class="tools"><input type="search" id="query" placeholder="Reading or code" aria-label="Search signs">
+<select id="scope" aria-label="Filter"><option value="all">All forms</option><option value="r4">R4 signs</option><option value="candidate">New candidates</option><option value="private">Private only</option><option value="number">Numerals</option></select></div>
+<div id="grid"></div></section></div>
+<small>HarfBuzz · fixed specimen</small><img id="sample" src="@@SAMPLE@@" alt="Eight example blocks"><p>These examples demonstrate layout. They carry no translation. The square and narrow forms of ka, je and ji have separate entries to preserve different artwork. Size previews show the original SVGs. Select one to try its composition context.</p></main>
+<script>
+const records=@@ITEMS@@, controls=@@CP@@, presets=@@EXAMPLES@@, contexts=@@CONTEXTS@@;
+const el=id=>document.getElementById(id),byId=new Map(records.map(s=>[s.id,s])), hex=cp=>'U+'+cp.toString(16).toUpperCase().padStart(4,'0');
+const code=id=>byId.get(id)?.cp??controls[id], label=id=>id==='space'?' / ':byId.get(id)?.label??id;
+const title={private:'Private',candidate:'R4 candidate',pilot:'R4 pilot',number:'Numeral'};
+let tokens=[];
+function draw(){
+const points=tokens.map(code);
+el('line').textContent=String.fromCodePoint(...points);
+el('tokens').textContent=tokens.map(label).join(' ');
+el('hex').textContent=points.map(hex).join(' ');
+const priv=tokens.some(k=>byId.get(k)?.status==='private');
+el('status').textContent=priv?'Includes private codes. Use Maya Witten Study.':'No private codes in this line.';
+el('status').className=priv?'private':'';
+el('copy').disabled=!points.length
+}
+function show(item){
+const note=item.evidence?' · '+item.evidence.pallan+' · '+item.evidence.thompson+' · R4 p. '+item.evidence.page:'';
+el('info').textContent=item.label+' · '+hex(item.cp)+' · '+title[item.status]+note+' — '+item.note;
+el('forms').replaceChildren();
+for(const [size,url] of Object.entries(item.images)){
+const button=document.createElement('button'), im=new Image();im.src=url;im.alt=item.files[size];
+button.append(im,size);button.title='Try '+item.files[size];
+button.onclick=()=>{tokens=contexts[size].split(' ').map(k=>k==='S'?item.id:k);el('preset').selectedIndex=-1;draw()};
+el('forms').append(button)
+}}
+function add(k){if(tokens.length>=128)return;tokens.push(k);el('preset').selectedIndex=-1;draw();if(byId.has(k))show(byId.get(k))}
+function search(){
+const q=el('query').value.trim().toLowerCase().replaceAll('’',"'"), mode=el('scope').value;
+el('grid').replaceChildren();
+for(const item of records){
+if(mode!=='all'&&mode!==item.status&&!(mode==='r4'&&item.evidence))continue;
+if(!(item.label+' '+hex(item.cp)+' '+(item.evidence?.thompson||'')).toLowerCase().includes(q))continue;
+const b=document.createElement('button'),g=document.createElement('span'),tag=document.createElement('span');
+b.className=item.status;b.dataset.key=item.id;g.className='glyph';g.textContent=String.fromCodePoint(item.cp);tag.className='tag';tag.textContent=title[item.status];
+b.append(g,item.label,tag);b.title=hex(item.cp);b.onclick=()=>add(item.id);el('grid').append(b)}
+el('count').textContent=el('grid').childElementCount+' entries'
+}
+el('query').oninput=el('scope').onchange=search;
+for(const [key,cp] of Object.entries(controls)){
+const b=document.createElement('button');b.textContent=({hj:'Horizontal',vj:'Vertical',space:'Space'})[key]||key;
+b.onclick=()=>add(key);b.title=key+' · '+hex(cp);el(['hj','vj','space','BS','ES'].includes(key)?'joins':'extra').append(b)}
+el('undo').onclick=()=>{tokens.pop();el('preset').selectedIndex=-1;draw()};
+el('clear').onclick=()=>{tokens=[];el('preset').selectedIndex=-1;draw()};
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('line').textContent);el('status').textContent='Copied. '+el('status').textContent.replace(/^Copied. /,'')}catch{const r=document.createRange();r.selectNodeContents(el('line'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);el('status').textContent='Text selected for manual copy.'}};
+for(const [name,value] of Object.entries(presets))el('preset').add(new Option(name,value));
+function load(){tokens=el('preset').value.split(' ');draw();show(byId.get(tokens.find(k=>byId.has(k))))}
+el('preset').onchange=load;search();load();
+</script></html>
