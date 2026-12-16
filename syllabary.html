@@ -7,81 +7,227 @@ h1,h2{font:44px Georgia;margin:0 0 10px;letter-spacing:-1px}h2{font-size:27px}
 small,.label{color:#98582c;text-transform:uppercase;font-size:11px;letter-spacing:1.5px;font-weight:650}
 header,.toolbar,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px}header,.toolbar{justify-content:space-between}
 p{margin:6px 0 12px}button,select,input{font:inherit;padding:7px 11px;color:inherit;background:#fff;border:1px solid #d2d7cd;border-radius:7px;cursor:pointer}
-input{cursor:text;min-width:0;max-width:100%}button:hover,button:focus-visible{background:#e6f0eb;border-color:#277264}
+#preset{min-width:0;max-width:100%}input{cursor:text;min-width:0;max-width:100%}button:hover,button:focus-visible{background:#e6f0eb;border-color:#277264}
 section{background:#fff;border:1px solid #dfdfd5;border-radius:14px;padding:20px}#line{font:175px/1 Witten;min-height:175px;text-align:center;overflow-x:auto;white-space:pre;user-select:all}
 #bottom{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#status{flex:1;font-size:13px}#status.private,.private .tag{color:#9c4c25}
 #tokens,#hex{overflow-wrap:anywhere}#hex{font:12px monospace;color:#637975;margin:3px 0 12px}
 #copy{background:#174f4a;color:white}#board{display:grid;grid-template-columns:minmax(300px,2fr) minmax(380px,3fr);gap:18px;align-items:start;margin:22px 0}
-#board>section:first-child{position:sticky;top:15px}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:7px;margin-top:12px;max-height:65vh;overflow:auto;padding:2px}
-#grid button{padding:6px 1px;font-weight:600;line-height:1.2}.tag{display:block;color:#367769;font:11px system-ui;margin-top:4px}
-.glyph{display:block;font:78px/1 Witten;color:#1c2927}.tools{gap:6px;margin-top:10px}.tools button{font-size:14px}
+#grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:10px}
+#grid button{padding:5px 0;font-weight:600;line-height:1.2;min-width:0}
+.tag{display:block;color:#367769;font:11px system-ui;margin-top:2px}
+.glyph{display:block;font:78px/1 Witten;color:#1c2927}
+.tools{gap:6px;margin-top:8px}.tools button{font-size:14px;padding:5px 9px}
+#pages{display:grid;grid-template-columns:repeat(5,1fr) 1.8fr;gap:5px;margin:8px 0}
+#pages button{font-weight:650;padding:6px}
+#pages [aria-pressed=true]{color:white;background:#174f4a;border-color:#174f4a}
+#query{flex:1;width:100px}#scope{max-width:48%}
+#tokens{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.operator{color:#145a51;background:#e4f1ed;border-radius:5px;font:600 12px/1.5 system-ui;padding:1px 6px}
+.group{margin:10px 0}.group h3{font-size:13px;margin:0;font-weight:650}
+.group h3 span{color:#637975;font-weight:400}
+#joins{display:flex;gap:6px 15px;flex-wrap:wrap}
+#joins .group{margin-bottom:0}
+#extra{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+#extra .wide{grid-column:1/-1}
+#extra .group{margin:4px 0}
+#extra p{font-size:13px;margin:4px 0;color:#526b66}
+#damage{display:grid;grid-template-columns:repeat(5,1fr)}
+#damage button{display:flex;align-items:center;justify-content:center;gap:4px;padding:5px 0}
+.mask{display:grid;grid-template:repeat(2,7px)/repeat(2,7px);grid-auto-flow:column;gap:1px}
+.mask i{background:#dce5df}.mask i.on{background:#216258}
+#palette{position:sticky;top:8px}
 summary{cursor:pointer;font-weight:550;margin:12px 0}#info{margin-top:14px;border-top:1px solid #ddd;padding-top:12px;font-size:14px}
 #forms{display:flex;flex-wrap:wrap;gap:6px}#forms button{display:grid;justify-items:center;font-size:12px}#forms img{width:65px;height:60px;object-fit:contain}
 #sample{display:block;width:100%;border-radius:10px;margin:12px 0}
-@media(max-width:860px){#board{display:block}#board>section:first-child{position:static;margin-bottom:12px}#line{font-size:118px;min-height:118px}main{padding:18px 3%}section{padding:14px}}
+main{padding:16px 3%}h1{font-size:37px;margin:0}h2{margin:0}
+#board{margin:12px 0}section{padding:16px}
+#line{font-size:150px;min-height:150px}
+@media(min-width:1210px){#grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(max-height:850px) and (min-width:861px){
+  main{padding-top:8px}header+p{display:none}h1{font-size:31px}
+  section{padding:12px}#board{margin-top:8px}
+  .glyph{font-size:clamp(50px,calc(25vh - 109px),78px)}
+  #grid button{padding:2px 0}#grid{gap:5px}
+  #line{font-size:120px;min-height:120px}
+}
+@media(min-width:1210px){.glyph{font-size:78px}}
+#results[hidden]{display:none}
+#results{display:flex;align-items:center;gap:5px}
+#results button{padding:2px 8px}
+button:disabled{cursor:default;opacity:.55}
+#extra .group:not(.wide) .tools{display:grid;grid-template-columns:repeat(2,1fr)}
+#extra .tools button{padding:4px 1px;font-size:13px}
+@media(max-width:860px){
+  #board{display:flex;flex-direction:column}section{width:100%;padding:12px}
+  #palette{position:static}#line{font-size:105px;min-height:105px}
+  main{padding:10px 3%}header div+div,header+p{display:none}
+  #pages button{padding:6px 2px}#pages{gap:3px}
+  #preset{flex:1;width:100px;padding:6px 2px}
+  #grid button{overflow-wrap:anywhere}
+  #grid .tag{letter-spacing:0}
+  #extra{gap:0 6px}
+  .glyph{font-size:clamp(44px,12vw,76px)}#grid{gap:4px}
+  #grid button{font-size:13px}.tag{font-size:10px}
+}
 </style>
 <main><header><div><small>MayaOpenType &nbsp; / &nbsp; Study edition</small><h1>Maya Witten</h1></div>
 <div>89 readings &nbsp; · &nbsp; 20 numerals<br>Drawings by Tommy Witten</div></header>
 <p>Choose a sign to add it to the line. Use a join between signs to compose a block. R4 assignments are provisional. Private codes work only in this study font.</p>
 <div id="board"><section>
-<div class="toolbar"><select id="preset" aria-label="Load example"></select><button id="undo">Undo</button><button id="clear">Clear</button></div>
+<div class="toolbar"><select id="preset" aria-label="Load example"></select><button title="Remove the last sign or control" id="undo">Undo</button><button title="Clear the whole line" id="clear">Clear</button></div>
 <div id="line" dir="ltr"></div><strong id="tokens"></strong><div id="hex"></div>
-<div id="bottom"><div id="status" role="status"></div><button id="copy">Copy text</button></div>
-<div class="tools" id="joins"></div>
-<details><summary>Transform, compress and mark</summary><div class="tools" id="extra"></div><p>BS and ES group signs. Add one transform after a sign, then optional color, damage and compression in that order. Triangles indicate unmatched controls.</p></details>
+<div id="bottom"><div id="status" role="status"></div><button title="Copy the underlying characters" id="copy">Copy text</button></div>
+<div id="joins"></div>
+<details><summary>Transform, compress and mark</summary>
+<div id="extra"><p class="wide">After a sign, choose up to one transform, then color, damage and compression in that order. Triangles indicate unmatched controls.</p></div></details>
 <div id="info"></div><div id="forms"></div>
-</section><section>
-<div class="toolbar"><h2>Sign palette</h2><span id="count"></span></div>
-<div class="tools"><input type="search" id="query" placeholder="Reading or code" aria-label="Search signs">
-<select id="scope" aria-label="Filter"><option value="all">All forms</option><option value="r4">R4 signs</option><option value="candidate">New candidates</option><option value="private">Private only</option><option value="number">Numerals</option></select></div>
+</section><section id="palette">
+<div class="toolbar"><h2>Sign palette</h2><div class="tools"><span id="count" aria-live="polite"></span>
+<div id="results" hidden><button id="prev" title="Previous results" aria-label="Previous results">‹</button><button id="next" title="Next results" aria-label="Next results">›</button></div></div></div>
+<div id="pages" role="group" aria-label="Choose vowel or numbers"></div>
+<div class="tools"><input type="search" id="query" placeholder="Search all signs" aria-label="Search all signs">
+<select id="scope" aria-label="Filter"><option value="all">All forms</option><option value="r4">R4 signs</option><option value="reviewed">Reviewed nine</option><option value="private">Private only</option></select></div>
 <div id="grid"></div></section></div>
 <small>HarfBuzz · fixed specimen</small><img id="sample" src="@@SAMPLE@@" alt="Eight example blocks"><p>These examples demonstrate layout. They carry no translation. The square and narrow forms of ka, je and ji have separate entries to preserve different artwork. Size previews show the original SVGs. Select one to try its composition context.</p></main>
 <script>
 const records=@@ITEMS@@, controls=@@CP@@, presets=@@EXAMPLES@@, contexts=@@CONTEXTS@@;
 const el=id=>document.getElementById(id),byId=new Map(records.map(s=>[s.id,s])), hex=cp=>'U+'+cp.toString(16).toUpperCase().padStart(4,'0');
-const code=id=>byId.get(id)?.cp??controls[id], label=id=>id==='space'?' / ':byId.get(id)?.label??id;
-const title={private:'Private',candidate:'R4 candidate',pilot:'R4 pilot',number:'Numeral'};
+const code=id=>byId.get(id)?.cp??controls[id];
+const title={private:'Private',reviewed:'R4 reviewed',pilot:'R4 pilot',number:'Numeral'};
+const ops=new Map();
 let tokens=[];
-function draw(){
+function draw(preview){
 const points=tokens.map(code);
 el('line').textContent=String.fromCodePoint(...points);
-el('tokens').textContent=tokens.map(label).join(' ');
+el('line').scrollLeft=el('line').scrollWidth;
+el('tokens').replaceChildren(...tokens.map(id=>{
+  const span=document.createElement('span');
+  if(byId.has(id))span.textContent=byId.get(id).label;
+  else{
+    span.className='operator';
+    span.textContent=ops.get(id).label;
+    span.title=ops.get(id).tip;
+  }
+  return span;
+}));
 el('hex').textContent=points.map(hex).join(' ');
 const priv=tokens.some(k=>byId.get(k)?.status==='private');
 el('status').textContent=priv?'Includes private codes. Use Maya Witten Study.':'No private codes in this line.';
 el('status').className=priv?'private':'';
-el('copy').disabled=!points.length
+el('copy').disabled=!points.length;
+const last=preview??tokens.findLast(id=>byId.has(id));
+if(last){
+  if(el('forms').dataset.sign!==last)show(byId.get(last));
+}else{
+  delete el('forms').dataset.sign;
+  el('info').replaceChildren();
+  el('forms').replaceChildren();
+}
 }
 function show(item){
+el('forms').dataset.sign=item.id;
 const note=item.evidence?' · '+item.evidence.pallan+' · '+item.evidence.thompson+' · R4 p. '+item.evidence.page:'';
 el('info').textContent=item.label+' · '+hex(item.cp)+' · '+title[item.status]+note+' — '+item.note;
 el('forms').replaceChildren();
 for(const [size,url] of Object.entries(item.images)){
 const button=document.createElement('button'), im=new Image();im.src=url;im.alt=item.files[size];
-button.append(im,size);button.title='Try '+item.files[size];
-button.onclick=()=>{tokens=contexts[size].split(' ').map(k=>k==='S'?item.id:k);el('preset').selectedIndex=-1;draw()};
+button.append(im,size);button.title='Replace line with an example using '+item.files[size];
+button.onclick=()=>{tokens=contexts[size].split(' ').map(k=>k==='S'?item.id:k);el('preset').selectedIndex=-1;draw(item.id)};
 el('forms').append(button)
 }}
-function add(k){if(tokens.length>=128)return;tokens.push(k);el('preset').selectedIndex=-1;draw();if(byId.has(k))show(byId.get(k))}
-function search(){
-const q=el('query').value.trim().toLowerCase().replaceAll('’',"'"), mode=el('scope').value;
-el('grid').replaceChildren();
-for(const item of records){
-if(mode!=='all'&&mode!==item.status&&!(mode==='r4'&&item.evidence))continue;
-if(!(item.label+' '+hex(item.cp)+' '+(item.evidence?.thompson||'')).toLowerCase().includes(q))continue;
-const b=document.createElement('button'),g=document.createElement('span'),tag=document.createElement('span');
-b.className=item.status;b.dataset.key=item.id;g.className='glyph';g.textContent=String.fromCodePoint(item.cp);tag.className='tag';tag.textContent=title[item.status];
-b.append(g,item.label,tag);b.title=hex(item.cp);b.onclick=()=>add(item.id);el('grid').append(b)}
-el('count').textContent=el('grid').childElementCount+' entries'
+function add(k){if(tokens.length>=128)return;tokens.push(k);el('preset').selectedIndex=-1;draw()}
+// Same onset order as the Ancient Maya App syllabary.
+const onsets=['','b',"b'",'ch',"ch'",'h','j','k',"k'",'l','m','n','p',"p'",'s','t',"t'",'tz',"tz'",'w','x','y'];
+const onset=s=>onsets.indexOf(s.reading.slice(0,-1));
+let page='a';
+for(const name of ['a','e','i','o','u','Numbers']){
+  const b=document.createElement('button');
+  b.textContent=name;
+  b.title=name==='Numbers'?'Show numerals 0–19':'Show readings ending in '+name;
+  b.onclick=()=>{page=name;el('query').value='';el('scope').value='all';search()};
+  el('pages').append(b);
 }
-el('query').oninput=el('scope').onchange=search;
-for(const [key,cp] of Object.entries(controls)){
-const b=document.createElement('button');b.textContent=({hj:'Horizontal',vj:'Vertical',space:'Space'})[key]||key;
-b.onclick=()=>add(key);b.title=key+' · '+hex(cp);el(['hj','vj','space','BS','ES'].includes(key)?'joins':'extra').append(b)}
+function search(start=0){
+  const q=el('query').value.trim().toLowerCase().replaceAll('’',"'"), mode=el('scope').value;
+  const global=q!==''||mode!=='all';
+  for(const b of el('pages').children)b.setAttribute('aria-pressed',!global&&b.textContent===page);
+  const grid=el('grid');
+  grid.replaceChildren();
+  const items=records.filter(item=>{
+    if(!global)return page==='Numbers'?item.status==='number':item.reading.endsWith(page);
+    if(mode!=='all'&&mode!==item.status&&!(mode==='r4'&&item.evidence))return false;
+    return (item.label+' '+hex(item.cp)+' '+(item.evidence?.thompson||'')).toLowerCase().includes(q);
+  });
+  if(!global&&page!=='Numbers')items.sort((a,b)=>onset(a)-onset(b));
+  const end=Math.min(items.length,start+20);
+  el('results').hidden=items.length<=20;
+  el('prev').disabled=start===0;
+  el('next').disabled=end===items.length;
+  el('prev').onclick=()=>search(start-20);
+  el('next').onclick=()=>search(start+20);
+  for(const item of items.slice(start,end)){
+    const b=document.createElement('button'),g=document.createElement('span'),tag=document.createElement('span');
+    b.className=item.status;b.dataset.key=item.id;
+    g.className='glyph';g.textContent=String.fromCodePoint(item.cp);g.setAttribute('aria-hidden','true');
+    tag.className='tag';tag.textContent=title[item.status];
+    b.append(g,item.label,tag);b.title='Add '+item.label+' · '+hex(item.cp);
+    b.onclick=()=>add(item.id);grid.append(b);
+  }
+  el('count').textContent=items.length>20?(start+1)+'–'+end+' of '+items.length:items.length+(items.length===1?' entry':' entries');
+  if(!items.length)grid.textContent='No matches';
+}
+el('query').oninput=el('scope').onchange=()=>search();
+
+function group(parent,heading,usage,wide=false){
+  const div=document.createElement('div'),h=document.createElement('h3'),note=document.createElement('span');
+  div.className=wide?'group wide':'group';
+  note.textContent=' · '+usage;h.append(heading,note);
+  const tools=document.createElement('div');tools.className='tools';
+  div.append(h,tools);el(parent).append(div);return tools;
+}
+function control(container,id,label,description,role='Postfix'){
+  const b=document.createElement('button');
+  const tip=description+' · '+role+' · '+id+' · '+hex(controls[id]);
+  b.textContent=label;b.title=tip;b.dataset.op=id;b.setAttribute('aria-label',tip);
+  b.onclick=()=>add(id);container.append(b);
+  ops.set(id,{label,tip});return b;
+}
+const joins=group('joins','Join','infix between signs');
+control(joins,'hj','Horizontal','Place the next sign to the right','Infix');
+control(joins,'vj','Vertical','Place the next sign below','Infix');
+
+const brackets=group('joins','Group','prefix / postfix');
+control(brackets,'BS','( Start','Begin a group before its first sign','Prefix');
+control(brackets,'ES','End )','Close a group after its last sign','Postfix');
+control(group('joins','Space','separator'),'space','Space','Separate two blocks','Separator');
+const rotations=group('extra','Rotate','postfix');
+const mirror=group('extra','Mirror','postfix');
+control(mirror,'mh','Flip','Mirror left to right');
+for(const angle of [90,180,270]){
+  control(rotations,'r'+angle,'↻ '+angle+'°','Rotate clockwise '+angle+'°');
+  control(mirror,'mr'+angle,'Flip ↻ '+angle+'°','Mirror left to right then rotate clockwise '+angle+'°');
+}
+const color=group('extra','Color','postfix');
+control(color,'cm','Red','Mark the preceding sign in red');
+const weights=group('extra','Compress','postfix');
+for(let i=1;i<=3;i++)control(weights,'C'+i,'Weight '+i,'Set the relative size of the preceding sign or group to '+i+' of 3');
+const damage=group('extra','Damage','postfix · shaded areas',true);
+damage.id='damage';
+for(let i=1;i<=15;i++){
+  const regions=['upper left','lower left','upper right','lower right'];
+  const b=control(damage,'d'+i,'Damage '+i,'Hatch '+regions.filter((_,j)=>i&(1<<j)).join(', '));
+  const mask=document.createElement('span');mask.className='mask';
+  for(let j=0;j<4;j++){
+    const cell=document.createElement('i');
+    if(i&(1<<j))cell.className='on';
+    mask.append(cell);
+  }
+  b.replaceChildren(mask,String(i));
+}
 el('undo').onclick=()=>{tokens.pop();el('preset').selectedIndex=-1;draw()};
 el('clear').onclick=()=>{tokens=[];el('preset').selectedIndex=-1;draw()};
 el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('line').textContent);el('status').textContent='Copied. '+el('status').textContent.replace(/^Copied. /,'')}catch{const r=document.createRange();r.selectNodeContents(el('line'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);el('status').textContent='Text selected for manual copy.'}};
 for(const [name,value] of Object.entries(presets))el('preset').add(new Option(name,value));
-function load(){tokens=el('preset').value.split(' ');draw();show(byId.get(tokens.find(k=>byId.has(k))))}
+function load(){tokens=el('preset').value.split(' ');draw()}
 el('preset').onchange=load;search();load();
 </script></html>

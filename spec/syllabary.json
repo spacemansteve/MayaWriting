@@ -104,7 +104,7 @@
         "6x3": "b_u_6x3.svg",
         "6x6": "b_u_6x6.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+15534"
       ],
@@ -418,7 +418,7 @@
         "3x1.5": "je_3x1.5.svg",
         "6x3": "je_6x3.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+15517"
       ],
@@ -460,7 +460,7 @@
         "3x1.5": "ji_3x1.5.svg",
         "6x3": "ji_6x3.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+1550C"
       ],
@@ -474,7 +474,7 @@
         "page": "76",
         "thompson": "T0136"
       },
-      "note": "Horizontal forms only. Check the repeated U count. The chart shows three, the large drawing five and the reduction three."
+      "note": "Horizontal forms only. Both drawings reviewed. The chart shows three, the large drawing five and the reduction three."
     },
     {
       "id": "ji_square",
@@ -602,7 +602,7 @@
         "6x3": "k_u_6x3.svg",
         "6x6": "k_u_6x6.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+1562D"
       ],
@@ -690,7 +690,7 @@
         "6x3": "ki_6x3.svg",
         "6x6": "ki_6x6.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+15697"
       ],
@@ -819,7 +819,7 @@
         "3x6": "lo_3x6.svg",
         "6x6": "lo_6x6.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+15537"
       ],
@@ -914,7 +914,7 @@
         "3x6": "mo_3x6.svg",
         "6x6": "mo_6x6.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+1562B"
       ],
@@ -1142,7 +1142,7 @@
         "6x3": "pu_6x3.svg",
         "6x6": "pu_6x6.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+1554C"
       ],
@@ -1605,7 +1605,7 @@
         "6x3": "xo_6x3.svg",
         "6x6": "xo_6x6.svg"
       },
-      "status": "candidate",
+      "status": "reviewed",
       "candidates": [
         "U+15529"
       ],

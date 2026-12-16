@@ -13,6 +13,7 @@ from mot import CP, PROFILE
 from verify_syllabary import cases, catalog, render, root
 
 examples = {
+    "balama · 301": "ba hj la vj ma",
     "Two pairs": "bu hj pu space xo vj lo",
     "Square and comb": "ka_square space ka hj ku",
     "Four signs": "ki vj xo hj bu vj pu",
@@ -111,8 +112,8 @@ def generate(art):
 
     line(sample, 166).save(root / "blocks.png")
     line(
-        " space ".join(s["id"] for s in items if s["status"] == "candidate"), 145
-    ).save(root / "candidates.png")
+        " space ".join(s["id"] for s in items if s["status"] == "reviewed"), 145
+    ).save(root / "reviewed.png")
     rows = []
     for i in range(0, 92, 10):
         rows.append(

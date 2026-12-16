@@ -14,6 +14,10 @@ def test_catalog():
         len(rows) == len({r["cp"] for r in rows}) == len({r["id"] for r in rows}) == 92
     )
     assert len({r["reading"] for r in rows}) == 89
+    assert {r["id"] for r in rows if r["status"] == "reviewed"} == {
+        "bu", "je", "ji", "k_u", "ki", "lo", "mo", "pu", "xo"
+    }
+    assert {r["status"] for r in rows} == {"reviewed", "pilot", "private"}
     files = [f for r in rows for f in r["files"].values()]
     assert len(files) == len(set(files)) == 437
     assert set(catalog["sha256"]) == set(files) | {f"{n}_6x2.svg" for n in range(6)}
