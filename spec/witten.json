@@ -1,0 +1,121 @@
+{
+  "profile": "L2/26-145R4",
+  "credit": "Tommy Witten",
+  "scope": "Local proof. Artwork permission confirmed by project owner. Pilot identifications remain provisional.",
+  "signs": [
+    {
+      "cp": 87297,
+      "pallan": "A2",
+      "page": 74,
+      "thompson": "T023",
+      "reading": "na",
+      "raster": [
+        "Tokovinine_A_035"
+      ]
+    },
+    {
+      "cp": 87300,
+      "pallan": "A5",
+      "page": 74,
+      "thompson": "T0025",
+      "reading": "ka",
+      "raster": [
+        "Tokovinine_A_048"
+      ]
+    },
+    {
+      "cp": 87376,
+      "pallan": "E25",
+      "page": 87,
+      "thompson": "T0679",
+      "reading": "i",
+      "raster": [
+        "Tokovinine_A_193",
+        "Carter_T679",
+        "Carter_T679a",
+        "Carter_T679b",
+        "Carter_T679c",
+        "Carter_T679d"
+      ]
+    },
+    {
+      "cp": 87385,
+      "pallan": "F6",
+      "page": 89,
+      "thompson": "T0528",
+      "reading": "ku",
+      "raster": [
+        "Tokovinine_A_171",
+        "Carter_T528",
+        "Carter_T528a",
+        "Carter_T528b"
+      ]
+    },
+    {
+      "cp": 87445,
+      "pallan": "H3",
+      "page": 99,
+      "thompson": "T0671",
+      "reading": "chi",
+      "raster": [
+        "Tokovinine_A_293",
+        "Carter_T671",
+        "Carter_T671a",
+        "Carter_T671b",
+        "Carter_T671c"
+      ]
+    },
+    {
+      "cp": 87346,
+      "pallan": "D13",
+      "page": 82,
+      "thompson": "T0019",
+      "reading": "mu",
+      "raster": [
+        "Carter_T19"
+      ]
+    }
+  ],
+  "sha256": {
+    "0_6x2.svg": "7d88659fab1d5fe2f4a3e4bcaccb7dfc2e7216a871899a28eced77e871af79a7",
+    "1_6x2.svg": "4484862c0954c76a075808f43f193bb35d972d848f3c46f12246f463964dc062",
+    "2_6x2.svg": "8b3491967bd03313a78121f981d74108b2bb421a13523505e167ebc9979ce08e",
+    "3_6x2.svg": "f49e9272861663a7d232e22d8d80e7c110896d2821ad06530794faf2013fd265",
+    "4_6x2.svg": "8fb277edebe3073a3ed20e1f8520d174ab86c6145bb0cd659e1d8b54b61b0046",
+    "5_6x2.svg": "c229dc6a34d0627d3e7411f533550665002884f8938f377ff2cdb8fc7dfb5de5",
+    "chi_1.5x3.svg": "2955497b4680316d84c40c245bc2ac36c56908be5d2ba6d702581e9d637b7f05",
+    "chi_3x1.5.svg": "56a65bd00094d586779887dda0f9ad6b4fd7bf134415b749e4c09220a5067240",
+    "chi_3x3.svg": "2eea0c9cf6726abae96a5160ebf660491b7115c303e724f7fbeb4cc3c00bec93",
+    "chi_3x6.svg": "1f34d538f74d4efe84e1513d32e596e75041356fb6135dead5ebe7380249e01f",
+    "chi_6x3.svg": "8c97847a0204bb697ac9854c2e595452c1215f2dc0bad2597c71c2b62fa753ee",
+    "chi_6x6.svg": "07d94ed0c1046715082625d2135b7b3f4f3790422071579873dc83a6e2c8df84",
+    "i_1.5x3.svg": "3cd3adee1727ffa90e43aa32fcd0bcb6c74734eb3c83c2e8cf652f59b0a97b04",
+    "i_3x1.5.svg": "6982f640f7d2bd493d93c0e6a9e0e94e40ef78c52479326e7e72fb5d37bf44a0",
+    "i_3x3.svg": "d0dc5578f4a6db90a5f5b681cc7f31fc46d1c3e8523164af89c3fd74afef5edf",
+    "i_3x6.svg": "4410961a0495ab73fdc4f33e4530c72b16f283494840ece0aec5050f378b3a9a",
+    "i_6x3.svg": "413ad2c244cb3ed3656bb40bf69137d8d5078e310ca9c1d4b4298d9725ba9c8a",
+    "i_6x6.svg": "6004ed33f8b2ebb5a1d7245106f0c1073efec1ceab006dae6bfe0a67d66d09a1",
+    "ka_1.5x3.svg": "54e46fd278725556bd9e2ebaec7b22bea35e546136aceebbdfe4ad2305fd982f",
+    "ka_3x6.svg": "1dfbf02fada6d0d1e6a4213e00c7e3a6ebec78ee2852a15abc1ddb829ad3e49d",
+    "ku_1.5x3.svg": "a02e4cc7d233d0e1a7d3909b18e78bc66ebd54b7a93cb083e0ab97d64495a034",
+    "ku_3x1.5.svg": "cf6ef17f7d9dd5d3cbde1fcadd1301144cd3830a5965d289a459036b55c6c3ce",
+    "ku_3x3.svg": "70708155d36fe0c6d5654269d2d3e611b913e7d62cbe4eb8c7769382b8cdd77f",
+    "ku_3x6.svg": "6411c5178c498a005c596088fd71d93da2d7b4fb72858ed35881976765f326c8",
+    "ku_6x3.svg": "208a25b6878f8008ac992318f39d2e388f24a35c6613e436773d0143779cbf1e",
+    "ku_6x6.svg": "b0aa7cc870d9d2b7142c7f5aa7b3c70d74680c3e3bfd3d4c31d83a1b75b77389",
+    "mu_1.5x3.svg": "b4798069a247250a549092615820ddd7c225bd3763434150c9b49f499da522cf",
+    "mu_3x1.5.svg": "ee4fca29eda739ed02c4bb998db0980a8070a47e75dc8e25cfdf780e5a8d3545",
+    "mu_3x3.svg": "07050c23405d779855a78dc35e2821f5890a830281c45004a8d36ba0375c5123",
+    "mu_3x6.svg": "3b8f3a675c0366a7040d68a740bd296275142d1eb9f43e8bc5ea94a0f03584fa",
+    "mu_6x3.svg": "631ab38a5a36c9b1843b670079b3396c2625b9c21a7c1a9c4960659c15c7b29c",
+    "mu_6x6.svg": "c501bd8641935df36374a7003f83e69ca67655ad78af6cfaddaec96b33a1ee93",
+    "na_3x1.5.svg": "bc17848dfe2783e97e73c92e3a6513c43281218fe76dea43650beee186cec677",
+    "na_3x3.svg": "e2431795a05f301cf5ce5e3feeaa0b43049cf1fd59d536e472433b91a604ca27",
+    "na_6x3.svg": "bee1750470cf8558e126f35490a1e7eae40fb99b713c6bbeaec9d0c628b8d419",
+    "na_6x6.svg": "586ded48ec24f3457030559c4599cd4df694cd8e45dcc0933c6bc896ba2ece85"
+  },
+  "excluded": {
+    "ka_6x6.svg": "Square ka form differs from A5. Hold for separate identification.",
+    "ka_3x3.svg": "Square ka form differs from A5. Hold for separate identification."
+  }
+}

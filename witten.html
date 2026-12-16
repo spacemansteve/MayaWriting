@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maya Witten · Type proof</title>
+<style>
+@font-face{font-family:Pilot;src:url(data:font/ttf;base64,@@FONT@@) format("truetype")}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1180px;padding:36px 5%;background:#f4f0e6;color:#1d3330;font:16px/1.5 system-ui}
+h1,h2{font:normal 46px Georgia;margin:14px 0}h2{font-size:30px;margin-top:40px}h3,small{font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:#805038}
+p{max-width:850px}button,select{background:white;color:#174b44;border:1px solid #cbc6b8;padding:8px 13px;margin:3px;border-radius:6px;font:inherit;cursor:pointer}
+button:hover,button:focus{background:#17584d;color:white}section{background:white;border:1px solid #ded6c8;border-radius:12px;padding:16px}
+#live{font:180px/1.15 Pilot;white-space:pre;overflow-x:auto;text-align:center;color:#102c28;min-height:210px}
+#tokens,#scalars{overflow-wrap:anywhere;min-height:25px}#scalars{font:13px monospace;color:#825037}#tokens{font-weight:600}
+.line{width:100%;background:white;border-radius:10px}.size{max-width:100%;vertical-align:middle}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px}
+figure{background:white;border-radius:8px;padding:14px;margin:0}figure div{display:flex;justify-content:space-around;align-items:center;height:142px}
+figure img{width:45%;height:130px;object-fit:contain}figcaption{font:13px monospace;text-align:center;color:#5f574e}
+</style>
+<small>MayaOpenType &nbsp; / &nbsp; R4 &nbsp; / &nbsp; Local proof</small>
+<h1>Maya Witten</h1>
+<p>Drawings by Tommy Witten. Six proposed signs and twenty numerals. The examples test layout and carry no translation.</p>
+<section>
+<select id="preset" aria-label="Load a composition"></select>
+<button id="clear">Clear</button><button id="undo">Undo</button><button id="space">Space</button><button id="copy">Copy Unicode</button><span id="status" role="status"></span>
+<div id="live" dir="ltr"></div><div id="tokens"></div><div id="scalars"></div>
+<div id="keys"></div>
+<details><summary>Numerals and further modifiers</summary><div id="more"></div></details>
+</section>
+<p>Choose a preset or clear the line and select signs and controls in reading order. The live line uses the embedded font. Triangles indicate unmatched controls. Compare with the fixed HarfBuzz samples below if your browser splits a block or displays missing characters.</p>
+<details><summary>Control key</summary><p>Use hj between signs for a horizontal join, vj to stack, BS and ES around a group. Add C1, C2 or C3 after a sign for increasing shares of space. Add a rotation (r), mirror (mh) or mirror followed by rotation (mr), then optional red color (cm) and damage (d1–d15). Damage stays in output coordinates.</p></details><h2>HarfBuzz specimens</h2>@@ROWS@@
+<h2>Outline comparisons</h2>
+<p>Left, original SVG. Right, shaped font at the corresponding size. The percentage measures ink overlap after each crop is normalized to a common square. It says nothing about sign identification. The square ka drawings are excluded pending identification.</p>
+<div id="cards">@@CARDS@@</div>
+<script>
+const code=@@CODES@@, presets=@@PRESETS@@, el=id=>document.getElementById(id);
+let tokens=[];
+function draw(){
+el('status').textContent='';
+const points=tokens.map(t=>t===' '?32:code[t]);
+el('live').textContent=String.fromCodePoint(...points);
+el('tokens').textContent=tokens.map(t=>t===' '?' / ':t).join(' ');
+el('scalars').textContent=points.map(n=>'U+'+n.toString(16).toUpperCase()).join(' ');
+}
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('live').textContent);el('status').textContent=' Copied'}catch{const r=document.createRange();r.selectNodeContents(el('live'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);el('status').textContent=' Selected for manual copy'}};
+function append(k){el('preset').selectedIndex=-1;if(tokens.length<100)tokens.push(k);draw()}
+for(const seq of presets)el('preset').add(new Option(seq,seq));
+function load(){tokens=el('preset').value.split(' ');draw()}
+el('preset').onchange=load;
+el('undo').onclick=()=>{tokens.pop();el('preset').selectedIndex=-1;draw()};
+el('clear').onclick=()=>{tokens=[];el('preset').selectedIndex=-1;draw()};
+el('space').onclick=()=>append(' ');
+for(const k of ['na','ka','i','ku','chi','mu','hj','vj','BS','ES','r90','mr180','cm','d1','C1','C2','C3',...Array.from({length:20},(_,i)=>String(i)),'mh','r180','r270','mr90','mr270',...Array.from({length:14},(_,i)=>'d'+(i+2))]){
+const b=document.createElement('button');b.textContent=k;b.onclick=()=>append(k);
+el(/^\d|^d(?!1$)|^m(?!u|r180)|^r(?!90)/.test(k)?'more':'keys').append(b)
+}
+load()
+</script></html>
