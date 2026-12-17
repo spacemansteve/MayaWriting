@@ -14,6 +14,11 @@ expect(Math.abs(span.getBoundingClientRect().width-60)<.1,'balama width');
 expect(el('composition').contains(el('line')),'separate preview');
 expect(el('palette').nextElementSibling===el('layout'),'panel order');
 expect(document.querySelectorAll('#layout details:not([open])').length===2,'closed sections');
+const privateTotal=records.filter(s=>s.status==='private').length;
+expect(el('clear').nextElementSibling===el('copy'),'copy order');
+for(const prop of ['color','backgroundColor','padding','border']){
+  expect(getComputedStyle(el('copy'))[prop]===getComputedStyle(el('undo'))[prop],'copy '+prop);
+}
 let lowest=0;
 for(const b of pageButtons){
   b.click();
@@ -38,7 +43,7 @@ expect(Math.abs(span.getBoundingClientRect().width-60)<.1,item.id);widths++}
 el('clear').click()
 document.querySelector('button[data-key="'+item.id+'"]').click()
 expect(el('line').textContent===String.fromCodePoint(item.cp),'button '+item.id)
-expect((el('status').className==='private')===(item.status==='private'),'label')
+expect(el('privateCount').textContent.startsWith(privateTotal+' sign'),'font count')
 for(let btn of el('forms').children){
 btn.click();expect(el('forms').dataset.sign===item.id,'preview changed');span.textContent=el('line').textContent;forced++;expect(Math.abs(span.getBoundingClientRect().width-60)<.1,item.id+'slot')}
 }
@@ -53,8 +58,8 @@ for(const [id,cp] of Object.entries(controls)){
 }
 el('scope').value='private';el('scope').dispatchEvent(new Event('change'));
 const paged=new Set(visible());
-for(let i=0;i<3;i++){el('next').click();visible().forEach(k=>paged.add(k))}
-expect(paged.size===77&&el('next').disabled,'pagination');
+for(let i=1;i<Math.ceil(privateTotal/20);i++){el('next').click();visible().forEach(k=>paged.add(k))}
+expect(paged.size===privateTotal&&el('next').disabled,'pagination');
 el('scope').value='reviewed';el('scope').dispatchEvent(new Event('change'));expect(el('grid').childElementCount===9,'filter')
 el('query').value="k’u";el('query').dispatchEvent(new Event('input'));expect(el('grid').childElementCount===1,'query')
 for(let k of el('preset').options){el('preset').value=k.value;el('preset').dispatchEvent(new Event('change'));expect(!el('line').textContent.includes(String.fromCharCode(0)),'NUL')}

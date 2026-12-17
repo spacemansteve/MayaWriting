@@ -5,6 +5,8 @@ import csv
 import hashlib
 import json
 import sys
+import unicodedata
+from fontTools.ttLib import TTFont
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -125,8 +127,13 @@ def generate(art):
     for i, im in enumerate(rows):
         sheet.paste(im, (0, i * im.height))
     sheet.save(root / "inventory.png")
+    with TTFont(font) as tt:
+        private = {cp for cp in tt.getBestCmap() if unicodedata.category(chr(cp)) == "Co"}
+    assert private == {s["cp"] for s in items if s["status"] == "private"}
+    phrase = "sign in this font uses" if len(private) == 1 else "signs in this font use"
     page = Path("syllabary.html").read_text()
     for k, v in dict(
+        PRIVATE=f"{len(private)} {phrase} the Unicode Private Use Area.",
         FONT=uri(font, "font/ttf").split(",", 1)[1],
         SAMPLE=uri(root / "blocks.png", "image/png"),
         ITEMS=json.dumps(items),

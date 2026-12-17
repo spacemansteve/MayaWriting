@@ -9,9 +9,9 @@ header,.toolbar,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px}he
 p{margin:6px 0 12px}button,select,input{font:inherit;padding:7px 11px;color:inherit;background:#fff;border:1px solid #d2d7cd;border-radius:7px;cursor:pointer}
 #preset{min-width:0;max-width:100%}input{cursor:text;min-width:0;max-width:100%}button:hover,button:focus-visible{background:#e6f0eb;border-color:#277264}
 section{background:#fff;border:1px solid #dfdfd5;border-radius:14px;padding:20px}#line{font:175px/1 Witten;min-height:175px;text-align:center;overflow-x:auto;white-space:pre;user-select:all}
-#bottom{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#status{flex:1;font-size:13px}#status.private,.private .tag{color:#9c4c25}
+#bottom{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#status{flex:1;font-size:13px}.private .tag{color:#9c4c25}
 #tokens,#hex{overflow-wrap:anywhere}#hex{font:12px monospace;color:#637975;margin:3px 0 12px}
-#copy{background:#174f4a;color:white}#board{display:grid;grid-template-columns:minmax(300px,2fr) minmax(380px,3fr);gap:18px;align-items:start;margin:22px 0}
+#board{display:grid;grid-template-columns:minmax(300px,2fr) minmax(380px,3fr);gap:18px;align-items:start;margin:22px 0}
 #grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:10px}
 #grid button{padding:5px 0;font-weight:600;line-height:1.2;min-width:0}
 .tag{display:block;color:#367769;font:11px system-ui;margin-top:2px}
@@ -75,7 +75,7 @@ button:disabled{cursor:default;opacity:.55}
 #line{font-size:clamp(200px,27vh,310px);min-height:0;line-height:.74;padding:.01em 0}
 #tokens,#bottom{justify-content:center}
 #hex{margin-bottom:3px}
-#status{flex:initial}
+#bottom{font-size:13px;color:#526b66}#status{flex:initial}#status:empty{display:none}
 #composition .toolbar{justify-content:center}
 #layout details,#palette details{border-top:1px solid #dfdfd5;margin-top:14px}
 #joins{display:grid;grid-template-columns:1fr 1fr}
@@ -106,15 +106,16 @@ button:disabled{cursor:default;opacity:.55}
  #grid .glyph{font-size:clamp(46px,calc(25vh - 127px),78px)}
  #grid{gap:4px;margin-top:6px}
  #pages{margin:5px 0}
- #pages button,#query,#scope,#copy,#composition button,#preset{padding:4px 7px}
+ #pages button,#query,#scope,#composition button,#preset{padding:4px 7px}
  #palette .tools{margin-top:3px}
 }
 @media(min-width:861px) and (max-width:1040px){#grid .tag{font-size:9px}#grid button{font-size:12px}}
+@media(max-width:500px){#composition #preset{flex:0 0 100%}}
 </style>
 <main><section id="composition" aria-label="Glyph composition">
-<div class="toolbar"><select id="preset" aria-label="Load example"></select><button title="Remove the last sign or control" id="undo">Undo</button><button title="Clear the whole line" id="clear">Clear</button></div>
+<div class="toolbar"><select id="preset" aria-label="Load example"></select><button title="Remove the last sign or control" id="undo">Undo</button><button title="Clear the whole line" id="clear">Clear</button><button title="Copy the underlying characters" id="copy">Copy text</button></div>
 <div id="line" dir="ltr"></div><strong id="tokens"></strong><div id="hex"></div>
-<div id="bottom"><div id="status" role="status"></div><button title="Copy the underlying characters" id="copy">Copy text</button></div>
+<div id="bottom"><span id="privateCount">@@PRIVATE@@</span><div id="status" role="status"></div></div>
 </section>
 <div id="board">
 <section id="palette">
@@ -157,9 +158,7 @@ el('tokens').replaceChildren(...tokens.map(id=>{
   return span;
 }));
 el('hex').textContent=points.map(hex).join(' ');
-const priv=tokens.some(k=>byId.get(k)?.status==='private');
-el('status').textContent=priv?'Private signs need this Study font to display correctly.':'No private codes in this line.';
-el('status').className=priv?'private':'';
+el('status').textContent='';
 el('copy').disabled=!points.length;
 const last=preview??tokens.findLast(id=>byId.has(id));
 if(last){
@@ -272,7 +271,7 @@ for(let i=1;i<=15;i++){
 }
 el('undo').onclick=()=>{tokens.pop();el('preset').selectedIndex=-1;draw()};
 el('clear').onclick=()=>{tokens=[];el('preset').selectedIndex=-1;draw()};
-el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('line').textContent);el('status').textContent='Copied. '+el('status').textContent.replace(/^Copied. /,'')}catch{const r=document.createRange();r.selectNodeContents(el('line'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);el('status').textContent='Text selected for manual copy.'}};
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('line').textContent);el('status').textContent='Copied.'}catch{const r=document.createRange();r.selectNodeContents(el('line'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);el('status').textContent='Text selected for manual copy.'}};
 for(const [name,value] of Object.entries(presets))el('preset').add(new Option(name,value));
 function load(){tokens=el('preset').value.split(' ');draw()}
 el('preset').onchange=load;search();load();
