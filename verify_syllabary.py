@@ -14,7 +14,8 @@ import uharfbuzz as hb
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageChops, ImageOps
 
-from mot import CP, SPEC, TRANS, layout
+from witten import SPEC
+from mot import CP, TRANS, layout
 
 root = Path("build/syllabary")
 catalog = json.loads((SPEC / "syllabary.json").read_text())

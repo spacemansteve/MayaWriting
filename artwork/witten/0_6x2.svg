@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 89.34 32.28">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke-width: 2px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #231f20;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        stroke-width: 6px;
+      }
+    </style>
+  </defs>
+  <g id="_0_6x2" data-name="0_6x2">
+    <path class="cls-2" d="M3,16.39c0-1.15,13.26-12.91,41.73-13.38,29.43-.49,41.61,11.37,41.61,12.91s-12.62,13.03-41.35,13.35S3,17.45,3,16.39Z"/>
+    <path class="cls-1" d="M9.73,21.61c5.96-4.53,19.34-9.42,35.2-9.95,16.95-.56,30.77,4.48,37.05,8.37"/>
+    <line class="cls-1" x1="22.21" y1="15.58" x2="22.21" y2="26.56"/>
+    <line class="cls-1" x1="32.53" y1="12.98" x2="32.53" y2="28.59"/>
+    <line class="cls-1" x1="42.56" y1="11.77" x2="42.22" y2="29.26"/>
+    <line class="cls-1" x1="52.48" y1="11.77" x2="51.96" y2="28.96"/>
+    <line class="cls-1" x1="61.04" y1="12.77" x2="61.04" y2="27.78"/>
+    <line class="cls-1" x1="69.23" y1="14.67" x2="69.06" y2="25.84"/>
+  </g>
+</svg>

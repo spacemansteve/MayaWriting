@@ -13,7 +13,8 @@ import resvg_py
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageChops, ImageOps
 
-from mot import CP, PROFILE, SPEC, layout, svg
+from witten import SPEC
+from mot import CP, PROFILE, layout, svg
 
 out = Path("build/witten")
 font = out / "MayaWitten.ttf"

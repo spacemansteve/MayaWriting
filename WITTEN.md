@@ -8,13 +8,13 @@ Tommy Witten drew the SVGs. The project owner confirmed artwork permission for t
 
 Open proof.html in a browser. Choose a preset, or clear the line, press **ka**, **hj**, **ku** and compare against the first joined specimen. Copy Unicode preserves the actual scalars. Recipients need a compatible font. The fixed PNGs show hb-view results even on a browser with different script itemization. The example strings test typography, with no implied translation.
 
-From MayaWriting/font-tools/MayaOpenType, use the project virtual environment and hb-shape and hb-view on PATH. Initial setup and verification on Apple Silicon used Python 3.14.7.
+From MayaWriting, use the project virtual environment and hb-shape and hb-view on PATH. Initial setup and verification on Apple Silicon used Python 3.14.7.
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-art.txt
-python -m pip install --no-deps .
+python -m pip install --no-deps ../MayaOpenType
 ./test_witten.sh
 ```
 
@@ -22,7 +22,7 @@ The current checkout already has the dependencies. To rebuild the font only, or 
 
 ```sh
 source .venv/bin/activate
-python -m mot witten ../../../AncientMayaApp/assets/images/glyphs/Witten
+python witten.py witten artwork/witten
 hb-shape build/witten/MayaWitten.ttf -u 15532,156F1,15532,156F1,15559 -O json
 python -m mot reference --tokens '15504 hj 15559' --metadata build/witten/witten.json --svg build/witten/ref.svg
 ```

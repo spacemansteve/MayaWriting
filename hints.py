@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from mot import SPEC
+from witten import SPEC
 from proof_witten import out, render, scalars
 
 

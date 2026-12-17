@@ -34,20 +34,20 @@ Both horizontal ji forms were accepted. The small horizontal drawing and chart s
 
 ## Reproduce
 
-Use Python 3.14, HarfBuzz command-line tools (hb-view and hb-shape) on PATH and the sibling AncientMayaApp checkout. Run from MayaWriting/font-tools/MayaOpenType.
+Use Python 3.14, HarfBuzz command-line tools (hb-view and hb-shape) on PATH and the sibling MayaOpenType checkout. Run from MayaWriting.
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-art.txt
-python -m pip install --no-deps .
+python -m pip install --no-deps ../MayaOpenType
 ./test_syllabary.sh
 ```
 
 Pass a different Witten directory as the script’s first argument if needed. The manifest pins each included SVG by SHA-256. To rebuild only the fonts and use the independent layout engine with private codes, run
 
 ```sh
-python -m mot syllabary ../../../AncientMayaApp/assets/images/glyphs/Witten
+python witten.py syllabary artwork/witten
 python -m mot reference --tokens 'E001 hj 15559' --metadata build/syllabary/study/witten.json --svg build/syllabary/example.svg
 ```
 
@@ -60,6 +60,6 @@ python -m mot reference --tokens 'E001 hj 15559' --metadata build/syllabary/stud
 | Study | 18,479 | 25,088 | 896 | 443 | 97.75% / 93.16% |
 | R4 | 5,746 | 2,450 | 280 | 76 | 97.75% / 95.50% |
 
-HarfBuzz checks both join directions for every ordered pair, including numerals, checking sign identities and total advance. The visual check renders each source in a selected context with hb-view and compares normalized ink masks with the SVG. See each edition’s checks.json for individual scores. This measures drawing fidelity. Sign identification still needs human review and the [layout limits](REPORT.md) still apply.
+HarfBuzz checks both join directions for every ordered pair, including numerals, checking sign identities and total advance. The visual check renders each source in a selected context with hb-view and compares normalized ink masks with the SVG. See each edition’s checks.json for individual scores. This measures drawing fidelity. Sign identification still needs human review and the [layout limits](../MayaOpenType/REPORT.md) still apply.
 
 On macOS with Swift, the script also records four CoreText samples in native.txt. All four advanced 600 units. A separate Chrome run checked 672 joined widths, 443 form buttons, palette entries, private warnings, vowel order, numerals, operator labels, filtering and search. To repeat the browser check, run `python browser_syllabary.py` after the build and open build/syllabary/ui.html in Chrome. The page reports count 0, widths 672, forced 443 and loaded true on success.

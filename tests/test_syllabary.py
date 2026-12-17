@@ -4,7 +4,8 @@ import json
 
 import pytest
 
-from mot import SPEC, Invalid, parse, parse_for_font, sign, study_code, variant
+from witten import SPEC
+from mot import Invalid, parse, parse_for_font, sign, study_code, variant
 
 
 def test_catalog():

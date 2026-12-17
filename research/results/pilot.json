@@ -1,0 +1,145 @@
+{
+  "profile": "L2/26-145R4",
+  "review_only": [
+    {
+      "cp": 87297,
+      "scalar": "U+15501",
+      "pallan": "A2",
+      "page": 74,
+      "thompson": "T023",
+      "reading": "na",
+      "raster": [
+        "Tokovinine_A_035"
+      ],
+      "compared": "na_6x3.svg",
+      "other_sizes_to_check": [
+        "na_3x1.5.svg",
+        "na_3x3.svg",
+        "na_6x6.svg"
+      ],
+      "note": "The inner arch and row of three lobes match. Compare the horizontal and square reductions.",
+      "identity_approved": false,
+      "rights_verified": false
+    },
+    {
+      "cp": 87300,
+      "scalar": "U+15504",
+      "pallan": "A5",
+      "page": 74,
+      "thompson": "T0025",
+      "reading": "ka",
+      "raster": [
+        "Tokovinine_A_048"
+      ],
+      "compared": "ka_3x6.svg",
+      "other_sizes_to_check": [
+        "ka_1.5x3.svg",
+        "ka_3x3.svg",
+        "ka_6x6.svg"
+      ],
+      "note": "The upright comb matches A5. The raster form is horizontal. Check intrinsic orientation.",
+      "identity_approved": false,
+      "rights_verified": false
+    },
+    {
+      "cp": 87376,
+      "scalar": "U+15550",
+      "pallan": "E25",
+      "page": 87,
+      "thompson": "T0679",
+      "reading": "i",
+      "raster": [
+        "Tokovinine_A_193",
+        "Carter_T679",
+        "Carter_T679a",
+        "Carter_T679b",
+        "Carter_T679c",
+        "Carter_T679d"
+      ],
+      "compared": "i_6x6.svg",
+      "other_sizes_to_check": [
+        "i_1.5x3.svg",
+        "i_3x1.5.svg",
+        "i_3x3.svg",
+        "i_3x6.svg",
+        "i_6x3.svg"
+      ],
+      "note": "Look for the central ladder with a horizontal divider. Compare all i forms.",
+      "identity_approved": false,
+      "rights_verified": false
+    },
+    {
+      "cp": 87385,
+      "scalar": "U+15559",
+      "pallan": "F6",
+      "page": 89,
+      "thompson": "T0528",
+      "reading": "ku",
+      "raster": [
+        "Tokovinine_A_171",
+        "Carter_T528",
+        "Carter_T528a",
+        "Carter_T528b"
+      ],
+      "compared": "ku_6x6.svg",
+      "other_sizes_to_check": [
+        "ku_1.5x3.svg",
+        "ku_3x1.5.svg",
+        "ku_3x3.svg",
+        "ku_3x6.svg",
+        "ku_6x3.svg"
+      ],
+      "note": "Upper cluster and left inset are visible. Check the convention for mirroring.",
+      "identity_approved": false,
+      "rights_verified": false
+    },
+    {
+      "cp": 87445,
+      "scalar": "U+15595",
+      "pallan": "H3",
+      "page": 99,
+      "thompson": "T0671",
+      "reading": "chi",
+      "raster": [
+        "Tokovinine_A_293",
+        "Carter_T671",
+        "Carter_T671a",
+        "Carter_T671b",
+        "Carter_T671c"
+      ],
+      "compared": "chi_6x6.svg",
+      "other_sizes_to_check": [
+        "chi_1.5x3.svg",
+        "chi_3x1.5.svg",
+        "chi_3x3.svg",
+        "chi_3x6.svg",
+        "chi_6x3.svg"
+      ],
+      "note": "Compare the top cleft, round lower element and side strokes. Multiple readings share T671.",
+      "identity_approved": false,
+      "rights_verified": false
+    },
+    {
+      "cp": 87346,
+      "scalar": "U+15532",
+      "pallan": "D13",
+      "page": 82,
+      "thompson": "T0019",
+      "reading": "mu",
+      "raster": [
+        "Carter_T19"
+      ],
+      "compared": "mu_6x6.svg",
+      "other_sizes_to_check": [
+        "mu_1.5x3.svg",
+        "mu_3x1.5.svg",
+        "mu_3x3.svg",
+        "mu_3x6.svg",
+        "mu_6x3.svg"
+      ],
+      "note": "Similar curl, different proportions. Test as a compressed form.",
+      "identity_approved": false,
+      "rights_verified": false
+    }
+  ]
+}

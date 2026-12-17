@@ -1,0 +1,96 @@
+reading,status,candidates,R4,via,variants
+a,reading-only,U+15642,N18 p.128 T0743,Carter_T743 | Carter_T743a | Carter_T743b | Carter_T743c,a_1.5x3.svg | a_3x3.svg | a_3x6.svg | a_6x6.svg
+ba,unresolved,,,,b_a_1.5x3.svg | b_a_3x1.5.svg | b_a_3x3.svg | b_a_3x6.svg | b_a_6x3.svg | b_a_6x6.svg
+be,unresolved,,,,b_e_1.5x3.svg | b_e_3x1.5.svg | b_e_3x3.svg | b_e_3x6.svg | b_e_6x3.svg | b_e_6x6.svg
+bi,unresolved,,,,b_i_1.5x3.svg | b_i_3x1.5.svg | b_i_3x3.svg | b_i_3x6.svg | b_i_6x3.svg | b_i_6x6.svg
+bo,unresolved,,,,b_o_1.5x3.svg | b_o_3x1.5.svg | b_o_3x3.svg | b_o_3x6.svg | b_o_6x3.svg | b_o_6x6.svg
+bu,reading-only,U+15534,D15 p.83 T0021,Carter_T21 | Carter_T21a | Carter_T21b,b_u_1.5x3.svg | b_u_3x1.5.svg | b_u_3x3.svg | b_u_3x6.svg | b_u_6x3.svg | b_u_6x6.svg
+ch'a,reading-only,U+1569A,S5 p.143 T0093,Tokovinine_A_280 | Carter_T93 | Carter_T93a,ch_a_1.5x3.svg | ch_a_3x3.svg | ch_a_3x6.svg | ch_a_6x6.svg
+ch'o,unresolved,,,,ch_o_3x1.5.svg | ch_o_3x3.svg | ch_o_6x3.svg | ch_o_6x6.svg
+cha,unresolved,,,,cha_1.5x3.svg | cha_3x3.svg | cha_3x6.svg | cha_6x6.svg
+che,reading-only,U+1550E U+156D7,B4 p.76 T0134 /T0145 | T32 p.153 T0145,Tokovinine_A_062 | Carter_T145 | Carter_T145a | Carter_T145b | Carter_T145c,che_1.5x3.svg | che_3x3.svg | che_3x6.svg | che_6x6.svg
+chi,reading-only,U+15595,H3 p.99 T0671,Tokovinine_A_293 | Carter_T671 | Carter_T671a | Carter_T671b | Carter_T671c,chi_1.5x3.svg | chi_3x1.5.svg | chi_3x3.svg | chi_3x6.svg | chi_6x3.svg | chi_6x6.svg
+cho,unresolved,,,,cho_3x1.5.svg | cho_3x3.svg | cho_6x3.svg | cho_6x6.svg
+chu,unresolved,,,,chu_1.5x3.svg | chu_3x1.5.svg | chu_3x3.svg | chu_3x6.svg | chu_6x3.svg | chu_6x6.svg
+e,unresolved,,,,e_1.5x3.svg | e_3x3.svg | e_3x6.svg | e_6x6.svg
+ha,unresolved,,,,ha_1.5x3.svg | ha_3x1.5.svg | ha_3x3.svg | ha_3x6.svg | ha_6x3.svg | ha_6x6.svg
+he,unresolved,,,,he_3x1.5.svg | he_3x3.svg | he_6x3.svg | he_6x6.svg
+hi,unresolved,,,,hi_3x1.5.svg | hi_3x3.svg | hi_6x3.svg | hi_6x6.svg
+ho,unresolved,,,,ho_1.5x3.svg | ho_3x1.5.svg | ho_3x3.svg | ho_3x6.svg | ho_6x3.svg | ho_6x6.svg
+hu,unresolved,,,,hu_1.5x3.svg | hu_3x1.5.svg | hu_3x3.svg | hu_3x6.svg | hu_6x3.svg | hu_6x6.svg
+i,reading-only,U+15550,E25 p.87 T0679,Tokovinine_A_193 | Carter_T679 | Carter_T679a | Carter_T679b | Carter_T679c | Carter_T679d,i_1.5x3.svg | i_3x1.5.svg | i_3x3.svg | i_3x6.svg | i_6x3.svg | i_6x6.svg
+ja,reading-only,U+1553B U+1553C,E1 p.84 T0181 | E2 p.84 T0181,Carter_T181 | Carter_T181a | Carter_T181b | Carter_T181c,ja_1.5x3.svg | ja_3x3.svg | ja_3x6.svg | ja_6x6.svg
+je,reading-only,U+15517,B16 p.78 T0069,Carter_T69 | Carter_T69a,je_3x1.5.svg | je_3x3.svg | je_6x3.svg | je_6x6.svg
+ji,reading-only,U+1550C,B2 p.76 T0136,Tokovinine_A_124,ji_3x1.5.svg | ji_3x3.svg | ji_6x3.svg | ji_6x6.svg
+jo,unresolved,,,,jo_1.5x3.svg | jo_3x3.svg | jo_3x6.svg | jo_6x6.svg
+ju,unresolved,,,,ju_1.5x3.svg | ju_3x3.svg | ju_3x6.svg | ju_6x6.svg
+k'a,unresolved,,,,k_a_1.5x3.svg | k_a_3x1.5.svg | k_a_3x3.svg | k_a_3x6.svg | k_a_6x3.svg | k_a_6x6.svg
+k'e,unresolved,,,,k_e_1.5x3.svg | k_e_3x1.5.svg | k_e_3x3.svg | k_e_3x6.svg | k_e_6x3.svg | k_e_6x6.svg
+k'i,unresolved,,,,k_i_3x1.5.svg | k_i_3x3.svg | k_i_6x3.svg | k_i_6x6.svg
+k'o,reading-only,U+155A8,H24 p.102 T0220,Carter_T220,k_o_1.5x3.svg | k_o_3x1.5.svg | k_o_3x3.svg | k_o_3x6.svg | k_o_6x3.svg | k_o_6x6.svg
+k'u,reading-only,U+1562D,M28 p.124 T0604,Tokovinine_A_279 | Carter_T604 | Carter_T604a,k_u_3x1.5.svg | k_u_3x3.svg | k_u_6x3.svg | k_u_6x6.svg
+ka,reading-only,U+15504,A5 p.74 T0025,Tokovinine_A_048,ka_1.5x3.svg | ka_3x3.svg | ka_3x6.svg | ka_6x6.svg
+ke,reading-only,U+155A8,H24 p.102 T0220,Tokovinine_A_295,ke_1.5x3.svg | ke_3x3.svg | ke_3x6.svg | ke_6x6.svg
+ki,reading-only,U+15697,S1 p.142 T0102,Tokovinine_A_022,ki_1.5x3.svg | ki_3x1.5.svg | ki_3x3.svg | ki_3x6.svg | ki_6x3.svg | ki_6x6.svg
+ko,reading-only,U+1557F,G13 p.95 T0110,Tokovinine_A_040 | Carter_T110 | Carter_T110a | Carter_T110b | Carter_T110c,ko_1.5x3.svg | ko_3x1.5.svg | ko_3x3.svg | ko_3x6.svg | ko_6x3.svg | ko_6x6.svg
+ku,reading-only,U+15559,F6 p.89 T0528,Tokovinine_A_171 | Carter_T528 | Carter_T528a | Carter_T528b,ku_1.5x3.svg | ku_3x1.5.svg | ku_3x3.svg | ku_3x6.svg | ku_6x3.svg | ku_6x6.svg
+la,unresolved,,,,la_3x1.5.svg | la_3x3.svg | la_6x3.svg | la_6x6.svg
+le,unresolved,,,,le_3x1.5.svg | le_3x3.svg | le_6x3.svg | le_6x6.svg
+li,reading-only,U+156BD,T2 p.149 T0024,Tokovinine_A_034,li_1.5x3.svg | li_3x3.svg | li_3x6.svg | li_6x6.svg
+lo,reading-only,U+15537,D18 p.83 T0580,Tokovinine_A_213,lo_1.5x3.svg | lo_3x3.svg | lo_3x6.svg | lo_6x6.svg
+lu,unresolved,,,,lu_1.5x3.svg | lu_3x3.svg | lu_3x6.svg | lu_6x6.svg
+ma,unresolved,,,,ma_3x1.5.svg | ma_3x3.svg | ma_6x3.svg | ma_6x6.svg
+me,unresolved,,,,me_1.5x3.svg | me_3x1.5.svg | me_3x3.svg | me_3x6.svg | me_6x3.svg | me_6x6.svg
+mi,reading-only,U+15547 U+155A9,E14 p.86 T0173 | H25 p.102 T0217,Tokovinine_A_102 | Tokovinine_A_263 | Carter_T173 | Carter_T217,mi_3x1.5.svg | mi_3x3.svg | mi_6x3.svg | mi_6x6.svg
+mo,reading-only,U+1562B,M26 p.124 T0582,Tokovinine_A_147,mo_1.5x3.svg | mo_3x3.svg | mo_3x6.svg | mo_6x6.svg
+mu,reading-only,U+15532,D13 p.82 T0019,Carter_T19,mu_1.5x3.svg | mu_3x1.5.svg | mu_3x3.svg | mu_3x6.svg | mu_6x3.svg | mu_6x6.svg
+na,reading-only,U+15501,A2 p.74 T023,Tokovinine_A_035,na_3x1.5.svg | na_3x3.svg | na_6x3.svg | na_6x6.svg
+ne,unresolved,,,,ne_1.5x3.svg | ne_3x3.svg | ne_3x6.svg | ne_6x6.svg
+ni,unresolved,,,,ni_1.5x3.svg | ni_3x3.svg | ni_3x6.svg | ni_6x6.svg
+no,unresolved,,,,no_1.5x3.svg | no_3x1.5.svg | no_3x3.svg | no_3x6.svg | no_6x3.svg | no_6x6.svg
+nu,unresolved,,,,nu_1.5x3.svg | nu_3x3.svg | nu_3x6.svg | nu_6x6.svg
+o,unresolved,,,,o_1.5x3.svg | o_3x3.svg | o_3x6.svg | o_6x6.svg
+pa,unresolved,,,,pa_1.5x3.svg | pa_3x1.5.svg | pa_3x3.svg | pa_3x6.svg | pa_6x3.svg | pa_6x6.svg
+pe,unresolved,,,,pe_1.5x3.svg | pe_3x1.5.svg | pe_3x3.svg | pe_3x6.svg | pe_6x3.svg | pe_6x6.svg
+pi,unresolved,,,,pi_1.5x3.svg | pi_3x1.5.svg | pi_3x3.svg | pi_3x6.svg | pi_6x3.svg | pi_6x6.svg
+po,reading-only,U+1568A,R2 p.140 T0687a,Tokovinine_A_158,po_1.5x3.svg | po_3x1.5.svg | po_3x3.svg | po_3x6.svg | po_6x3.svg | po_6x6.svg
+pu,reading-only,U+1554C,E20 p.87 T0854,Tokovinine_A_165,pu_1.5x3.svg | pu_3x1.5.svg | pu_3x3.svg | pu_3x6.svg | pu_6x3.svg | pu_6x6.svg
+sa,unresolved,,,,sa_1.5x3.svg | sa_3x1.5.svg | sa_3x3.svg | sa_3x6.svg | sa_6x3.svg | sa_6x6.svg
+se,unresolved,,,,se_1.5x3.svg | se_3x1.5.svg | se_3x3.svg | se_3x6.svg | se_6x3.svg | se_6x6.svg
+si,unresolved,,,,si_1.5x3.svg | si_3x3.svg | si_3x6.svg | si_6x6.svg
+su,unresolved,,,,su_1.5x3.svg | su_3x1.5.svg | su_3x3.svg | su_3x6.svg | su_6x3.svg | su_6x6.svg
+t'o,unresolved,,,,t_o_1.5x3.svg | t_o_3x1.5.svg | t_o_3x3.svg | t_o_3x6.svg | t_o_6x3.svg | t_o_6x6.svg
+t'u,unresolved,,,,t_u_1.5x3.svg | t_u_3x1.5.svg | t_u_3x3.svg | t_u_3x6.svg | t_u_6x3.svg | t_u_6x6.svg
+ta,unresolved,,,,ta_1.5x3.svg | ta_3x1.5.svg | ta_3x3.svg | ta_3x6.svg | ta_6x3.svg | ta_6x6.svg
+te,unresolved,,,,te_1.5x3.svg | te_3x1.5.svg | te_3x3.svg | te_3x6.svg | te_6x3.svg | te_6x6.svg
+ti,unresolved,,,,ti_1.5x3.svg | ti_3x3.svg | ti_3x6.svg | ti_6x6.svg
+to,reading-only,U+1556A U+1556B,F23 p.92 T0563b | F24 p.92 T0563b,Tokovinine_A_188,to_3x1.5.svg | to_3x3.svg | to_6x3.svg | to_6x6.svg
+tu,unresolved,,,,tu_1.5x3.svg | tu_3x3.svg | tu_3x6.svg | tu_6x6.svg
+tz'a,unresolved,,,,tz_a_1.5x3.svg | tz_a_3x3.svg | tz_a_3x6.svg | tz_a_6x6.svg
+tz'i,unresolved,,,,tz_i_3x1.5.svg | tz_i_3x3.svg | tz_i_3x6.svg | tz_i_6x3.svg | tz_i_6x6.svg
+tz'o,unresolved,,,,tz_o_1.5x3.svg | tz_o_3x1.5.svg | tz_o_3x3.svg | tz_o_3x6.svg | tz_o_6x3.svg | tz_o_6x6.svg
+tz'u,unresolved,,,,tz_u_1.5x3.svg | tz_u_3x3.svg | tz_u_3x6.svg | tz_u_6x6.svg
+tza,unresolved,,,,tza_3x1.5.svg | tza_3x3.svg | tza_6x3.svg | tza_6x6.svg
+tze,unresolved,,,,tze_1.5x3.svg | tze_3x1.5.svg | tze_3x3.svg | tze_3x6.svg | tze_6x3.svg | tze_6x6.svg
+tzi,unresolved,,,,tzi_1.5x3.svg | tzi_3x1.5.svg | tzi_3x6.svg | tzi_6x3.svg | tzi_6x6.svg | tzi_x3.svg
+tzu,unresolved,,,,tzu_1.5x3.svg | tzu_3x1.5.svg | tzu_3x3.svg | tzu_3x6.svg | tzu_6x3.svg | tzu_6x6.svg
+u,reading-only,U+15500,A1 p.74 T0001,Carter_T1 | Carter_T1a | Carter_T1b,u_1.5x3.svg | u_3x3.svg | u_3x6.svg | u_6x6.svg
+wa,reading-only,U+1565E,P1 p.133 T0130,Tokovinine_A_028,wa_1.5x3.svg | wa_3x3.svg | wa_3x6.svg | wa_6x6.svg
+we,unresolved,,,,we_3x1.5.svg | we_3x3.svg | we_6x3.svg | we_6x6.svg
+wi,unresolved,,,,wi_1.5x3.svg | wi_3x3.svg | wi_3x6.svg | wi_6x6.svg
+wo,unresolved,,,,wo_3x1.5.svg | wo_3x3.svg | wo_6x3.svg | wo_6x6.svg
+xa,reading-only,U+1551E,B24 p.79 T0114,Tokovinine_A_044,xa_1.5x3.svg | xa_3x1.5.svg | xa_3x3.svg | xa_3x6.svg | xa_6x3.svg | xa_6x6.svg
+xi,unresolved,,,,xi_1.5x3.svg | xi_3x1.5.svg | xi_3x3.svg | xi_3x6.svg | xi_6x3.svg | xi_6x6.svg
+xo,reading-only,U+15529,D3 p.81 T0536,Tokovinine_A_218,xo_1.5x3.svg | xo_3x1.5.svg | xo_3x3.svg | xo_3x6.svg | xo_6x3.svg | xo_6x6.svg
+xu,unresolved,,,,xu_3x1.5.svg | xu_3x3.svg | xu_6x3.svg | xu_6x6.svg
+ya,unresolved,,,,ya_1.5x3.svg | ya_3x3.svg | ya_3x6.svg | ya_6x6.svg
+ye,unresolved,,,,ye_1.5x3.svg | ye_3x1.5.svg | ye_3x3.svg | ye_3x6.svg | ye_6x3.svg | ye_6x6.svg
+yi,reading-only,U+1564F,O7 p.130 T0017,Tokovinine_A_018,yi_3x1.5.svg | yi_3x3.svg | yi_6x3.svg | yi_6x6.svg
+yo,unresolved,,,,yo_1.5x3.svg | yo_3x3.svg | yo_3x6.svg | yo_6x6.svg
+yu,reading-only,U+156D4,T29 p.153 T0060,Tokovinine_A_060,yu_1.5x3.svg | yu_3x3.svg | yu_3x6.svg | yu_6x6.svg
+0,numeric-filename,U+1D2E0,Table 4 p.8,,0_6x2.svg
+1,numeric-filename,U+1D2E1,Table 4 p.8,,1_6x2.svg
+2,numeric-filename,U+1D2E2,Table 4 p.8,,2_6x2.svg
+3,numeric-filename,U+1D2E3,Table 4 p.8,,3_6x2.svg
+4,numeric-filename,U+1D2E4,Table 4 p.8,,4_6x2.svg
+5,numeric-filename,U+1D2E5,Table 4 p.8,,5_6x2.svg

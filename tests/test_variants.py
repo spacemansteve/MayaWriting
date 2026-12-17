@@ -30,7 +30,7 @@ def test_choice():
 def pilot(tmp_path_factory):
     if not os.getenv("WITTEN_ART"):
         pytest.skip("Run test_witten.sh with the Witten artwork for integration checks")
-    from mot.witten import build
+    from witten import build
 
     root = tmp_path_factory.mktemp("witten")
     build(os.environ["WITTEN_ART"], root)
@@ -106,7 +106,7 @@ def test_real_layout(pilot):
 
 
 def test_artwork_change(tmp_path, pilot):
-    from mot.witten import build
+    from witten import build
 
     src = tmp_path / "svg"
     src.mkdir()
