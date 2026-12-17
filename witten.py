@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import pathops as sk
+from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
 from mot import PROFILE, variant
 from mot.outlines import painted_path, glyph
