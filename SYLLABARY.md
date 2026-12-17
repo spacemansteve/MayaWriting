@@ -2,11 +2,11 @@
 
 [Open the offline composer](build/syllabary/Study.html) · [Full inventory](build/syllabary/inventory.png) · [Nine reviewed signs](build/syllabary/reviewed.png) · [Character index](build/syllabary/index.csv)
 
-The default **balama** example uses `ba hj la vj ma`. Like Ancient Maya App quadrat 301, it places ba on the left with la over ma on the right. This simple three-sign pattern uses equal columns and rows. The app uses 2:5 columns and 1:2 rows.
+The default **balama** example uses `ba hj la vj ma`. Like Ancient Maya App quadrat 301, it places ba on the left with la over ma on the right. The Study font and reference engine use a specific recipe for this unmodified triple. It divides the columns 171:429 (2:5 rounded to font units) and the rows 200:400. The two affixes fill their cells with a small inset. [HarfBuzz preview](build/syllabary/balama.png)
 
 Choose a vowel to see it first, followed by syllables in the app’s onset order. Numbers shows 0–19. Search and filters work across all pages with up to 20 results per page. Choosing a vowel or Numbers clears both filters.
 
-Choose a preset or select signs and join controls. Select a sign and try the available size buttons to see how the artwork changes in context. The page embeds the Study font and works without installation. The colored labels under the block distinguish operators from readings. Hover over a label or button for its function, position and code point. Place joins between signs. Start and End bracket a group. After a sign, use at most one rotation or mirror operation, then optional red, damage and compression in order. Weight changes the relative share of a joined block. The shaded areas on each damage button show which quadrants receive hatching. Unsupported sequences may leave triangles. Copy text preserves the original code points.
+Choose a preset or select signs and join controls. Open Sign details and alternate sizes under the Sign palette and try the available size buttons to see how the artwork changes in context. The page embeds the Study font and works without installation. The colored labels under the block distinguish operators from readings. Hover over a label or button for its function, position and code point. Place joins between signs. Start and End bracket a group. After a sign, use at most one rotation or mirror operation, then optional red, damage and compression in order. Weight changes the relative share of a joined block. The shaded areas on each damage button show which quadrants receive hatching. Unsupported sequences may leave triangles. Copy text preserves the original code points.
 
 ![HarfBuzz blocks](build/syllabary/blocks.png)
 
@@ -57,7 +57,7 @@ python -m mot reference --tokens 'E001 hj 15559' --metadata build/syllabary/stud
 
 | Edition | Glyphs | Ordered joins | Orientation cases | Drawings | Mean / minimum ink overlap |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Study | 18,143 | 25,088 | 896 | 443 | 97.75% / 93.16% |
+| Study | 18,479 | 25,088 | 896 | 443 | 97.75% / 93.16% |
 | R4 | 5,746 | 2,450 | 280 | 76 | 97.75% / 95.50% |
 
 HarfBuzz checks both join directions for every ordered pair, including numerals, checking sign identities and total advance. The visual check renders each source in a selected context with hb-view and compares normalized ink masks with the SVG. See each edition’s checks.json for individual scores. This measures drawing fidelity. Sign identification still needs human review and the [layout limits](REPORT.md) still apply.

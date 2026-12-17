@@ -106,6 +106,12 @@ def verify(edition, art):
                 text = chr(a) + chr(CP[op]) + chr(b)
                 names = check(text)
                 assert [n.split(".")[0] for n in names] == [cmap[a], cmap[b]]
+    if edition == "study":
+        block = "".join(chr(cp) for cp in (ids["ba"], CP["hj"], ids["la"], CP["vj"], ids["ma"]))
+        assert [g.split(".")[0] for g in check(block)] == ["ba", "la", "ma"]
+        boxes = [tuple(map(round, cell["box"])) for cell in layout(block, data)]
+        assert boxes == [(0, 0, 171, 600), (171, 400, 429, 200), (171, 0, 429, 400)]
+        render(font, block, 500).save(root / "balama.png")
     samples = []
     for s in signs + [
         dict(id="num" + str(n), files={"6x2": f"{n}_6x2.svg"}) for n in range(6)

@@ -11,6 +11,9 @@ const seen=new Set();
 expect(el('line').textContent===String.fromCodePoint(0xe001,0x156f0,0xe023,0x156f1,0xe028),'balama');
 span.textContent=el('line').textContent;
 expect(Math.abs(span.getBoundingClientRect().width-60)<.1,'balama width');
+expect(el('composition').contains(el('line')),'separate preview');
+expect(el('palette').nextElementSibling===el('layout'),'panel order');
+expect(document.querySelectorAll('#layout details:not([open])').length===2,'closed sections');
 let lowest=0;
 for(const b of pageButtons){
   b.click();
