@@ -1,0 +1,147 @@
+{
+  "revision": "L2/26-145R4",
+  "ranges": [
+    [
+      87296,
+      87772
+    ],
+    [
+      87788,
+      87791
+    ],
+    [
+      119520,
+      119539
+    ]
+  ],
+  "controls": {
+    "hj": {
+      "cp": 87792,
+      "name": "MAYAN HIEROGLYPH HORIZONTAL JOINER"
+    },
+    "vj": {
+      "cp": 87793,
+      "name": "MAYAN HIEROGLYPH VERTICAL JOINER"
+    },
+    "ij": {
+      "cp": 87794,
+      "name": "MAYAN HIEROGLYPH INSERTION JOINER"
+    },
+    "lj": {
+      "cp": 87795,
+      "name": "MAYAN HIEROGLYPH LIGATURE JOINER"
+    },
+    "cm": {
+      "cp": 87796,
+      "name": "MAYAN HIEROGLYPH COLOUR MODIFIER"
+    },
+    "r90": {
+      "cp": 87797,
+      "name": "MAYAN HIEROGLYPH ROTATE NINETY DEGREES"
+    },
+    "r180": {
+      "cp": 87798,
+      "name": "MAYAN HIEROGLYPH ROTATE ONE HUNDRED EIGHTY DEGREES"
+    },
+    "r270": {
+      "cp": 87799,
+      "name": "MAYAN HIEROGLYPH ROTATE TWO HUNDRED SEVENTY DEGREES"
+    },
+    "mh": {
+      "cp": 87800,
+      "name": "MAYAN HIEROGLYPH MIRROR HORIZONTALLY"
+    },
+    "mr90": {
+      "cp": 87801,
+      "name": "MAYAN HIEROGLYPH MIRROR AND ROTATE NINETY DEGREES"
+    },
+    "mr180": {
+      "cp": 87802,
+      "name": "MAYAN HIEROGLYPH MIRROR AND ROTATE ONE HUNDRED EIGHTY DEGREES"
+    },
+    "mr270": {
+      "cp": 87803,
+      "name": "MAYAN HIEROGLYPH MIRROR AND ROTATE TWO HUNDRED SEVENTY DEGREES"
+    },
+    "BS": {
+      "cp": 87804,
+      "name": "MAYAN HIEROGLYPH BEGIN SEGMENT"
+    },
+    "ES": {
+      "cp": 87805,
+      "name": "MAYAN HIEROGLYPH END SEGMENT"
+    },
+    "C1": {
+      "cp": 87806,
+      "name": "MAYAN HIEROGLYPH COMPRESSION CONTROL-1"
+    },
+    "C2": {
+      "cp": 87807,
+      "name": "MAYAN HIEROGLYPH COMPRESSION CONTROL-2"
+    },
+    "C3": {
+      "cp": 87808,
+      "name": "MAYAN HIEROGLYPH COMPRESSION CONTROL-3"
+    },
+    "d1": {
+      "cp": 87809,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT TOP START"
+    },
+    "d2": {
+      "cp": 87810,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM START"
+    },
+    "d3": {
+      "cp": 87811,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT START"
+    },
+    "d4": {
+      "cp": 87812,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT TOP END"
+    },
+    "d5": {
+      "cp": 87813,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT TOP"
+    },
+    "d6": {
+      "cp": 87814,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM START AND TOP END"
+    },
+    "d7": {
+      "cp": 87815,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT START AND TOP"
+    },
+    "d8": {
+      "cp": 87816,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM END"
+    },
+    "d9": {
+      "cp": 87817,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT TOP START AND BOTTOM END"
+    },
+    "d10": {
+      "cp": 87818,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM"
+    },
+    "d11": {
+      "cp": 87819,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT START AND BOTTOM"
+    },
+    "d12": {
+      "cp": 87820,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT END"
+    },
+    "d13": {
+      "cp": 87821,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT TOP AND END"
+    },
+    "d14": {
+      "cp": 87822,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED AT BOTTOM AND END"
+    },
+    "d15": {
+      "cp": 87823,
+      "name": "MAYAN HIEROGLYPH MODIFIER DAMAGED"
+    }
+  }
+}

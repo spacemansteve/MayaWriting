@@ -1,0 +1,1 @@
+Download Study.html and open it locally to compose blocks without installing a font. The Study edition includes 77 private sign assignments. R4 matches are provisional. Includes the six-sign pilot, R4 and Study fonts, character index and balama proof. Artwork by Tommy Witten. Keep these research materials private.

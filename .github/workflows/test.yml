@@ -1,0 +1,44 @@
+name: Test and release
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.14'
+      - name: Install HarfBuzz
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libharfbuzz-bin
+      - name: Build and verify
+        run: |
+          python -m pip install -r requirements-art.txt
+          python -m pip install --no-deps vendor/MayaOpenType
+          ./test_witten.sh
+          ./test_syllabary.sh
+          mkdir dist
+          cp build/witten/MayaWitten.ttf build/syllabary/{Study.html,index.csv,balama.png,study/MayaWittenStudy.ttf,r4/MayaWittenR4.ttf} dist/
+      - name: Publish initial private release after tests
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.event.repository.private
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v0.1.0 >/dev/null 2>&1; then exit 0; fi
+          cd dist
+          sha256sum * > SHA256SUMS
+          gh release create v0.1.0 --target "$GITHUB_SHA" --title "MayaWriting v0.1.0" --notes-file ../RELEASE.md ./*

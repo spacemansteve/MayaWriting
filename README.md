@@ -25,3 +25,9 @@ Open [Study.html](build/syllabary/Study.html) in a browser. [ui.html](build/syll
 The [artwork inventory](artwork/README.md) documents the copied vectors. The [research folder](research/PLAN.md) holds the historical app audit, scripts and text snapshots. Its comparison images, generated review page and proposal PDF are separate local research resources. The optional audit refresh needs the app and pinned PDF.
 
 This history was extracted from the local spacemansteve/font-tools fork through 18f9a25. Original commit IDs are in source trailers. Older commits describe the combined project. The original repository notice is in MICROSOFT-LICENSE.txt. Keep this checkout private pending review of publication permissions for code, artwork and generated fonts.
+
+## Private builds and releases
+
+For a standalone clone, replace the sibling installation command with `python -m pip install --no-deps vendor/MayaOpenType`. The checked-in compiler snapshot lets CI run without credentials for another repository. It contains only the Python package sources, control definitions, packaging metadata and original notice. Make compiler changes upstream. To update the snapshot with both checkouts present, write the full tested compiler commit ID to compiler-revision.txt, run ./refresh-compiler.sh and review the diff, including any obsolete files, before committing.
+
+GitHub Actions runs both test scripts on pull requests and pushes to main. After a successful main build it publishes v0.1.0 once while the repository is private. See RELEASE.md for the included files.
