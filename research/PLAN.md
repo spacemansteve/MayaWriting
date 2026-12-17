@@ -55,13 +55,13 @@ Matching Witten readings to the raster phonetic field yields **31 families with 
 
 ## Reproduce and maintain
 
-The audit lives outside both repositories. It used the app working tree based on 7062f01a8073634ef3addde4be1174c580b7517a and the linked AncientMayaAppAssets tree based on 247a4219b124d730c82218c6b1959b0d1fd05139, including uncommitted files. The CSV and SVG hash list identify the inspected drawings. No app build or Dart execution is needed. The extractor understands the current literal maps and calendar declarations only. Review it after schema changes. The checks are snapshot assertions, not scholarly validation.
+This historical audit now lives in MayaWriting/research. It used the app working tree based on 7062f01a8073634ef3addde4be1174c580b7517a and the linked AncientMayaAppAssets tree based on 247a4219b124d730c82218c6b1959b0d1fd05139, including uncommitted files. The CSV and SVG hash list identify the inspected drawings. No app build or Dart execution is needed. The extractor understands the current literal maps and calendar declarations only. Review it after schema changes. The checks are snapshot assertions, not scholarly validation.
 
-From this directory, with Python 3.11+ and Poppler installed, download the exact [R4 PDF](https://www.unicode.org/L2/L2026/26145r4-codical-maya.pdf). The R file in MayaWriting is older. The tool verifies the R4 SHA-256 recorded in MayaOpenType/spec/README.md.
+Set APP_CHECKOUT to the app directory. From this directory, with Python 3.11+ and Poppler installed, download the exact [R4 PDF](https://www.unicode.org/L2/L2026/26145r4-codical-maya.pdf). The R file in MayaWriting is older. The tool verifies the R4 SHA-256 recorded in MayaOpenType/spec/README.md.
 
 ```sh
 curl -fLsS https://www.unicode.org/L2/L2026/26145r4-codical-maya.pdf -o /tmp/motr4.pdf
-python3 audit.py ../../AncientMayaApp /tmp/motr4.pdf refreshed
+python3 audit.py "$APP_CHECKOUT" /tmp/motr4.pdf refreshed
 python3 check.py refreshed
 ```
 
