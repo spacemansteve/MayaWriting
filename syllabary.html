@@ -111,11 +111,30 @@ button:disabled{cursor:default;opacity:.55}
 }
 @media(min-width:861px) and (max-width:1040px){#grid .tag{font-size:9px}#grid button{font-size:12px}}
 @media(max-width:500px){#composition #preset{flex:0 0 100%}}
+#line.open{outline:2px dashed #cb8d46;outline-offset:-2px}
+#feedback{color:#884820;font-weight:600}
+#inspector{text-align:left;border-top:1px solid #dfdfd5;margin-top:7px}
+#inspector summary{margin:6px 0;color:#216357;font-weight:600}
+#layoutData:not([hidden]){display:grid;grid-template-columns:minmax(160px,255px) minmax(0,1fr);gap:20px;padding:6px 4px}
+#geometry{width:100%;background:white;overflow:visible}
+#hierarchy{font-weight:600;margin:5px 0;overflow-wrap:anywhere}
+#measurements{margin:6px 0;padding:0;max-height:210px;overflow:auto}
+#measurements li{display:grid;grid-template-columns:1fr 1.3fr 1.4fr;gap:4px;border-top:1px solid #ddd;padding:6px;font-size:14px;align-items:center}
+#measurements code{overflow-wrap:anywhere;font-size:12px}
+@media(max-width:720px){#layoutData:not([hidden]){display:block}#geometry{max-width:210px;display:block;margin:auto}#measurements li{grid-template-columns:1fr 1fr}#measurements code{grid-column:1/-1}}
 </style>
 <main><section id="composition" aria-label="Glyph composition">
 <div class="toolbar"><select id="preset" aria-label="Load example"></select><button title="Remove the last sign or control" id="undo">Undo</button><button title="Clear the whole line" id="clear">Clear</button><button title="Copy the underlying characters" id="copy">Copy text</button></div>
 <div id="line" dir="ltr"></div><strong id="tokens"></strong><div id="hex"></div>
-<div id="bottom"><span id="privateCount">@@PRIVATE@@</span><div id="status" role="status"></div></div>
+<div id="feedback" role="status"></div><div id="bottom"><span id="privateCount">@@PRIVATE@@</span><div id="status" role="status"></div></div>
+<details id="inspector"><summary>Layout inspector · 6 × 6 grid</summary>
+<p id="emptyLayout"></p>
+<div id="layoutData" hidden>
+<svg id="geometry" viewBox="0 0 600 600" role="img" aria-label="Numbered sign rectangles on the six by six grid"></svg>
+<div><select id="whichBlock" aria-label="Inspect quadrat"></select>
+<p id="hierarchy"></p><small>Sign · Width × height at (x, y) · Source drawing</small>
+<ol id="measurements"></ol>
+<p>Coordinates start at the lower left. Each grid unit is 100 font units. Numerals use a shared frame.</p></div></div></details>
 </section>
 <div id="board">
 <section id="palette">
@@ -135,7 +154,15 @@ button:disabled{cursor:default;opacity:.55}
 <details><summary>Damage</summary><div id="masks"></div></details>
 </section></div>
 <p>Drawings by Tommy Witten · Private codes are local to this Study font. R4 assignments are provisional.</p>
-<small>HarfBuzz · fixed specimen</small><img id="sample" src="@@SAMPLE@@" alt="Eight example blocks"><p>These examples demonstrate layout. They carry no translation. The square and narrow forms of ka, je and ji have separate entries to preserve different artwork. Size previews show the original SVGs. Select one to try its composition context.</p></main>
+<small>HarfBuzz · fixed specimen</small><img id="sample" src="@@SAMPLE@@" alt="Eight example blocks"><p>These examples demonstrate layout. They carry no translation. The square and narrow forms of ka, je and ji have separate entries to preserve different artwork. Size previews show the original SVGs. Select one to try its composition context.</p>
+<section>
+<h2>How the Study font divides a block</h2>
+<p>Each syllabic sign fills its allotted space with a 2% margin on each side. The font uses the closest available drawing and adjusts its width and height independently. Numerals keep their proportions.</p>
+<p>By default, signs have equal weight. For example, a sign on the left and two stacked on the right normally get equal-width columns, with the right column split evenly. For a two-part join, choose Weight 1, 2 or 3 after either sign or closed group. The default is 3. Try <code>bu C1 hj (bu vj bu)</code> for a quarter-width left column. Add Weight 2 after End ) to give the columns one third and two thirds. A weight inside the brackets changes the split within that group.</p>
+<p><strong>One hard-coded exception · ba-la-ma</strong> (quadrat 301). In <code>ba hj la vj ma</code>, <strong>ba</strong> gets 171 of the block’s 600 units of width. The remaining 429 units hold <strong>la</strong> above <strong>ma</strong>, with heights of 200 and 400 units. No compression controls are present in the text.</p>
+<p>An outline previews a missing sign. Dashed borders indicate an open group. Copy text includes only entered characters. Compare the grouped and ungrouped bu presets with the inspector open. To see the default split, try <code>a hj la vj ma</code>. Adding a weight after ba switches to the regular proportional layout.</p>
+</section>
+</main>
 <script>
 const records=@@ITEMS@@, controls=@@CP@@, presets=@@EXAMPLES@@, contexts=@@CONTEXTS@@;
 const el=id=>document.getElementById(id),byId=new Map(records.map(s=>[s.id,s])), hex=cp=>'U+'+cp.toString(16).toUpperCase().padStart(4,'0');
@@ -143,9 +170,10 @@ const code=id=>byId.get(id)?.cp??controls[id];
 const title={private:'Private',reviewed:'R4 reviewed',pilot:'R4 pilot',number:'Numeral'};
 const ops=new Map();
 let tokens=[];
+@@EDITOR@@
 function draw(preview){
 const points=tokens.map(code);
-el('line').textContent=String.fromCodePoint(...points);
+previewLine();
 el('line').scrollLeft=el('line').scrollWidth;
 el('tokens').replaceChildren(...tokens.map(id=>{
   const span=document.createElement('span');
@@ -184,7 +212,7 @@ function add(k){if(tokens.length>=128)return;tokens.push(k);el('preset').selecte
 // Same onset order as the Ancient Maya App syllabary.
 const onsets=['','b',"b'",'ch',"ch'",'h','j','k',"k'",'l','m','n','p',"p'",'s','t',"t'",'tz',"tz'",'w','x','y'];
 const onset=s=>onsets.indexOf(s.reading.slice(0,-1));
-let page='a';
+let page='@@PAGE@@';
 for(const name of ['a','e','i','o','u','Numbers']){
   const b=document.createElement('button');
   b.textContent=name;
@@ -255,7 +283,7 @@ for(const angle of [90,180,270]){
 const color=group('extra','Color','postfix');
 control(color,'cm','Red','Mark the preceding sign in red');
 const weights=group('extra','Compress','postfix');
-for(let i=1;i<=3;i++)control(weights,'C'+i,'Weight '+i,'Set the relative size of the preceding sign or group to '+i+' of 3');
+for(let i=1;i<=3;i++)control(weights,'C'+i,'Weight '+i,'Set the relative weight of the preceding sign or group to '+i+' (default 3)');
 const damage=group('masks','Damage','postfix · shaded areas',true);
 damage.id='damage';
 for(let i=1;i<=15;i++){
@@ -271,7 +299,7 @@ for(let i=1;i<=15;i++){
 }
 el('undo').onclick=()=>{tokens.pop();el('preset').selectedIndex=-1;draw()};
 el('clear').onclick=()=>{tokens=[];el('preset').selectedIndex=-1;draw()};
-el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('line').textContent);el('status').textContent='Copied.'}catch{const r=document.createRange();r.selectNodeContents(el('line'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);el('status').textContent='Text selected for manual copy.'}};
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(rawText());el('status').textContent='Copied.'}catch{const r=document.createRange();r.selectNodeContents(el('line'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);el('status').textContent='Text selected for manual copy.'}};
 for(const [name,value] of Object.entries(presets))el('preset').add(new Option(name,value));
 function load(){tokens=el('preset').value.split(' ');draw()}
 el('preset').onchange=load;search();load();

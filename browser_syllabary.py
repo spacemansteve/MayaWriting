@@ -2,6 +2,7 @@ from pathlib import Path
 p=Path('build/syllabary/Study.html')
 script="""<script>
 document.fonts.ready.then(async()=>{
+try {
 let errors=[],widths=0,forced=0
 const expect=(b,m)=>{if(!b)errors.push(m)}
 const span=document.createElement('span');span.style.font='100px Witten';document.body.append(span);
@@ -64,7 +65,47 @@ el('scope').value='reviewed';el('scope').dispatchEvent(new Event('change'));expe
 el('query').value="k’u";el('query').dispatchEvent(new Event('input'));expect(el('grid').childElementCount===1,'query')
 for(let k of el('preset').options){el('preset').value=k.value;el('preset').dispatchEvent(new Event('change'));expect(!el('line').textContent.includes(String.fromCharCode(0)),'NUL')}
 el('clear').click();expect(el('line').textContent==='','clear');
+el('inspector').open=true;
+for(const [key,value] of Object.entries(presets)){
+  tokens=value.split(' ');draw();
+  expect(!el('feedback').textContent,key+' preview');
+  expect(rawText()===el('line').textContent,key+' edited text');
+}
+for(const key of Object.keys(slots)){
+  tokens=key.split(' ').flatMap(k=>k==='S'?['bu']:k==='T'?['tu','r90','cm']:k==='D'?['d4']:[k.replace('=','')]);
+  draw();
+  expect(snapshot?.blocks.length===1 && !el('feedback').textContent,key);
+  expect(el('measurements').children.length===slots[key].length,key+' rows');
+}
+function tryLine(seq){tokens=seq.split(' ');draw()}
+tryLine('BS bu hj bu hj bu ES vj tu');
+expect(el('geometry').querySelectorAll('rect').length===4,'four rectangles');
+expect(el('measurements').textContent.includes('2 × 3 at (0, 3)'),'top dimensions');
+expect(el('measurements').textContent.includes('6 × 3 at (0, 0)'),'bottom dimensions');
+expect(el('measurements').textContent.includes('b_u_1.5x3.svg'),'bu artwork');
+tryLine('bu hj bu hj bu vj tu');
+expect(el('hierarchy').textContent.includes('Stack (bu, tu)'),'vertical priority');
+tryLine('bu C1 hj BS bu vj');
+expect(snapshot?.pending && snapshot.open===1 && !rawText().includes(String.fromCodePoint(placeHolder)),'weighted preview');
+tryLine('bu C1 hj BS bu vj bu ES');
+expect(el('measurements').textContent.includes('4.5 × 3 at (1.5, 3)'),'weighted stack');
+tryLine('bu C1 hj BS bu vj bu ES C2');
+expect(el('measurements').textContent.includes('4 × 3 at (2, 3)'),'both weights');
+tryLine('ba hj la vj ma');
+expect(el('measurements').textContent.includes('1.71 × 6'),'special layout');
+tryLine('bu hj tu na vj ku');
+expect(el('whichBlock').options.length===2,'adjacent blocks');
+tryLine('BS bu hj');
+expect(el('line').textContent.endsWith(String.fromCodePoint(placeHolder,controls.ES)),'pending slot');
+const clip=new DataTransfer();
+el('line').dispatchEvent(new ClipboardEvent('copy',{clipboardData:clip,cancelable:true}));
+expect(clip.getData('text/plain')===rawText(),'clipboard tokens');
+tryLine('bu hj bu hj bu hj bu hj bu hj bu hj bu');
+expect(el('feedback').textContent.includes('six'),'overlong');
+tryLine('bu ES');
+expect(el('feedback').textContent.includes('closing'),'unbalanced');
 document.body.textContent=JSON.stringify({errors:errors.slice(0,8),count:errors.length,lowest,widths,forced,loaded:document.fonts.check('100px Witten')})
+ }catch(e){document.body.textContent='FAILED '+e.stack}
 })
 </script>"""
 p.with_name('ui.html').write_text(p.read_text().replace('</html>',script+'</html>'))

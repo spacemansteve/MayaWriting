@@ -3,15 +3,18 @@
 import base64
 import csv
 import hashlib
+import io
 import json
 import sys
 import unicodedata
-from fontTools.ttLib import TTFont
 from pathlib import Path
 
+from fontTools.ttLib import TTFont
+from mot import CP, PROFILE, variant
+from mot.assembly import GUIDE, templates
 from PIL import Image, ImageOps
 
-from mot import CP, PROFILE
+from assembly.examples import examples as lab_examples
 from verify_syllabary import cases, catalog, render, root
 
 examples = {
@@ -33,8 +36,46 @@ def uri(path, mime):
     return "data:" + mime + ";base64," + base64.b64encode(path.read_bytes()).decode()
 
 
-def generate(art):
-    font = root / "study/MayaWittenStudy.ttf"
+def preview_font(font):
+    # Only this embedded copy maps the temporary empty-cell character.
+    with TTFont(font, recalcTimestamp=False) as tt:
+        for table in tt["cmap"].tables:
+            if table.isUnicode() and table.format in (4, 12):
+                table.cmap[GUIDE] = "guide"
+        stream = io.BytesIO()
+        tt.save(stream)
+    return base64.b64encode(stream.getvalue()).decode()
+
+
+def source_files(data, patterns, items):
+    # Precompute the compiler's exact variant selection. Quarter turns swap axes.
+    sizes = {(w, h) for boxes in patterns.values() for x, y, w, h in boxes}
+    sizes |= {(h, w) for w, h in sizes}
+    files = {s["id"]: s["files"] for s in items}
+    result = {}
+    for sign in data["signs"]:
+        key = sign["id"]
+        if key.startswith("num"):
+            n = int(key[3:])
+            label = (
+                str(n) + "_6x2.svg"
+                if n <= 5
+                else f"{n // 5} × 5_6x2.svg" + (f" + {n % 5}_6x2.svg" if n % 5 else "")
+            )
+            result[key] = {f"{w}x{h}": label for w, h in sizes}
+        else:
+            by_name = {value: files[key][k] for k, value in sign["variants"].items()}
+            result[key] = {
+                f"{w}x{h}": by_name[variant(sign, "", w, h)] for w, h in sizes
+            }
+    return result
+
+
+def generate(art, *, lab=False):
+    folder = root.parent / "assembly" if lab else root
+    font = folder / ("MayaWittenAssembly.ttf" if lab else "study/MayaWittenStudy.ttf")
+    data = json.loads((root / "study/witten.json").read_text())
+    patterns = templates(data)
     controls = {"space": 32, **{k: v for k, v in CP.items() if k not in ("ij", "lj")}}
     items = [dict(s) for s in catalog["signs"]]
     for n in range(20):
@@ -51,7 +92,7 @@ def generate(art):
             )
         )
     codes = controls.copy()
-    with (root / "index.csv").open("w", newline="") as stream:
+    with (folder / "index.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(
             [
@@ -112,10 +153,10 @@ def generate(art):
             im.crop((0, int(size * 0.14), im.width, int(size * 0.86))), 15, "white"
         )
 
-    line(sample, 166).save(root / "blocks.png")
-    line(
-        " space ".join(s["id"] for s in items if s["status"] == "reviewed"), 145
-    ).save(root / "reviewed.png")
+    line(sample, 166).save(folder / "blocks.png")
+    line(" space ".join(s["id"] for s in items if s["status"] == "reviewed"), 145).save(
+        folder / "reviewed.png"
+    )
     rows = []
     for i in range(0, 92, 10):
         rows.append(
@@ -126,23 +167,42 @@ def generate(art):
     )
     for i, im in enumerate(rows):
         sheet.paste(im, (0, i * im.height))
-    sheet.save(root / "inventory.png")
+    sheet.save(folder / "inventory.png")
     with TTFont(font) as tt:
-        private = {cp for cp in tt.getBestCmap() if unicodedata.category(chr(cp)) == "Co"}
+        private = {
+            cp for cp in tt.getBestCmap() if unicodedata.category(chr(cp)) == "Co"
+        }
+    if lab:
+        private.remove(GUIDE)
     assert private == {s["cp"] for s in items if s["status"] == "private"}
     phrase = "sign in this font uses" if len(private) == 1 else "signs in this font use"
     page = Path("syllabary.html").read_text()
+    if lab:
+        page = page.replace(
+            "Maya Witten · Syllabary", "Maya Witten · Assembly lab"
+        ).replace(
+            '<select id="preset"', '<strong>Assembly lab</strong><select id="preset"'
+        )
+        line(
+            " space ".join(list(lab_examples.values())[i] for i in (0, 1, 2, 4, 6)), 240
+        ).save(folder / "examples.png")
     for k, v in dict(
+        EDITOR=Path("assembly/editor.js").read_text(),
+        PAGE="u" if lab else "a",
+        GUIDE=str(GUIDE),
+        PATTERNS=json.dumps(patterns),
+        SOURCES=json.dumps(source_files(data, patterns, items)),
         PRIVATE=f"{len(private)} {phrase} the Unicode Private Use Area.",
-        FONT=uri(font, "font/ttf").split(",", 1)[1],
-        SAMPLE=uri(root / "blocks.png", "image/png"),
+        FONT=preview_font(font),
+        SAMPLE=uri(folder / "blocks.png", "image/png"),
         ITEMS=json.dumps(items),
-        EXAMPLES=json.dumps(examples),
+        EXAMPLES=json.dumps(lab_examples if lab else examples | lab_examples),
         CP=json.dumps(controls),
         CONTEXTS=json.dumps({k: v[0] for k, v in cases.items()}),
     ).items():
         page = page.replace("@@" + k + "@@", v)
-    (root / "Study.html").write_text(page)
+    assert "@@" not in page
+    (folder / ("Assembly.html" if lab else "Study.html")).write_text(page)
 
 
 if __name__ == "__main__":
