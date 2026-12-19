@@ -72,6 +72,8 @@ def score(path, got):
 def verify(edition, art):
     folder = root / edition
     (font,) = folder.glob("Maya*.ttf")
+    from assembly.check import check as check_assembly
+    check_assembly(folder, font, {})
     data = json.loads((folder / "witten.json").read_text())
     signs = [
         x for x in catalog["signs"] if edition == "study" or x["status"] != "private"
@@ -94,7 +96,8 @@ def verify(edition, art):
         assert sum(p.x_advance for p in buf.glyph_positions) == width, text
         names = [tt.getGlyphName(g.codepoint) for g in buf.glyph_infos]
         assert not any(n.startswith((".notdef", "ctrl")) for n in names), names
-        return [n for n in names if n != "skip"]
+        assert not any(n.startswith(("pending", "first")) for n in names)
+        return [n for n in names if n not in ("skip", "quadrat") and not n.startswith("at")]
 
     for name, cp in ids.items():
         for t in [""] + TRANS:
@@ -107,6 +110,17 @@ def verify(edition, art):
                 text = chr(a) + chr(CP[op]) + chr(b)
                 names = check(text)
                 assert [n.split(".")[0] for n in names] == [cmap[a], cmap[b]]
+    # A third bu used to shrink the row vertically or the column horizontally.
+    for op in ("hj", "vj"):
+        for count in range(1, 7):
+            text = chr(CP[op]).join([chr(ids["bu"])] * count)
+            names = check(text)
+            assert len(names) == count
+            w, h = (600 // count, 600) if op == "hj" else (600, 600 // count)
+            for name in names:
+                g = tt["glyf"][name]
+                for extent, target in ((g.xMax - g.xMin, w), (g.yMax - g.yMin, h)):
+                    assert abs(extent - 0.96 * target) <= 1, (name, extent, target)
     if edition == "study":
         block = "".join(chr(cp) for cp in (ids["ba"], CP["hj"], ids["la"], CP["vj"], ids["ma"]))
         assert [g.split(".")[0] for g in check(block)] == ["ba", "la", "ma"]

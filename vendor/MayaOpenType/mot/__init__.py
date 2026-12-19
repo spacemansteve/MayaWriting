@@ -152,13 +152,15 @@ def art_matrix(s, t, w, h, bounds):
     sx, sy = right - left, top - bottom
     if t.endswith(("90", "270")):
         sx, sy = sy, sx
-    scale = 0.96 * min(w / sx, h / sy)
+    # Scale in output coordinates so quarter turns fill the correct axes.
+    scale_x, scale_y = 0.96 * w / sx, 0.96 * h / sy
+    if not s.get("fill_cell") and (t or [round(w), round(h)] not in s.get("fill_boxes", [])):
+        scale_x = scale_y = min(scale_x, scale_y)
     x, y = orient(0, 0, t)
     a, b = orient(1, 0, t)
     c, d = orient(0, 1, t)
-    a, b, c, d = [z * scale for z in (a - x, b - y, c - x, d - y)]
-    if not t and [round(w), round(h)] in s.get("fill_boxes", []):
-        a, d = 0.96 * w / sx, 0.96 * h / sy
+    a, c = (a - x) * scale_x, (c - x) * scale_x
+    b, d = (b - y) * scale_y, (d - y) * scale_y
     cx, cy = (left + right) / 2, (bottom + top) / 2
     return (a, b, c, d, w / 2 - a * cx - c * cy, h / 2 - b * cx - d * cy)
 

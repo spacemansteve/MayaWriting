@@ -85,6 +85,7 @@ def build(art_dir, output, edition="pilot"):
                 ),
                 anchor=[0.5, 0.5],
                 join_variants=True,
+                fill_cell=not name.startswith("num"),
             )
         )
 
@@ -98,8 +99,6 @@ def build(art_dir, output, edition="pilot"):
                 k.rsplit("_", 1)[1][:-4]: k for k in art if k.startswith(name + "_")
             }
         add(name, record["cp"], {size: art[k] for size, k in files.items()})
-        if edition == "study" and name in ("ba", "la"):
-            signs[-1]["fill_boxes"] = [[171, 600]] if name == "ba" else [[429, 200]]
     for n in range(20):
         add("num" + str(n), PROFILE["ranges"][2][0] + n, {"6x6": number(art, n)})
     source = output / "source.ttf"
@@ -129,6 +128,7 @@ def build(art_dir, output, edition="pilot"):
         json.dumps(
             dict(
                 version=2,
+                **({"compiler": "assembly"} if edition != "pilot" else {}),
                 profile=spec["profile"],
                 family=family,
                 study=edition == "study",

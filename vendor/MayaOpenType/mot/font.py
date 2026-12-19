@@ -26,6 +26,29 @@ def polygon(paths, w, h):
     return pen.glyph()
 
 
+def latin_x():
+    return polygon(
+        [
+            [
+                (0, 0),
+                (0.4, 0.5),
+                (0, 1),
+                (0.2, 1),
+                (0.5, 0.63),
+                (0.8, 1),
+                (1, 1),
+                (0.6, 0.5),
+                (1, 0),
+                (0.8, 0),
+                (0.5, 0.37),
+                (0.2, 0),
+            ]
+        ],
+        450,
+        600,
+    )
+
+
 def save(out, glyphs, widths, cmap, family, fea="", credit=None):
     if len(glyphs) > 65535:
         raise ValueError("glyph budget exceeded")
@@ -160,6 +183,8 @@ def validate(data, src):
             raise ValueError("invalid ID or source glyph " + name)
         if type(s.get("join_variants", False)) != bool:
             raise ValueError("join_variants must be boolean")
+        if type(s.get("fill_cell", False)) != bool:
+            raise ValueError("fill_cell must be boolean")
         if data["version"] == 2:
             variants = s.get("variants", {})
             if not isinstance(variants, dict) or not variants:
@@ -245,6 +270,10 @@ def compile_font(ttf, metadata, out):
         raise ValueError("choose a separate .ttf output and feature path")
     src = TTFont(ttf)
     validate(data, src)
+    # Older manifests (including the pilot) keep the original role compiler.
+    if data.get("compiler") == "assembly":
+        from .assembly import compile_assembly
+        return compile_assembly(src, data, out)
     signs = {s["id"]: s for s in data["signs"] + list(data["ligatures"].values())}
     glyphs = {
         ".notdef": polygon([[(0, 0), (0, 1), (1, 1), (1, 0)]], 400, 600),
@@ -257,26 +286,7 @@ def compile_font(ttf, metadata, out):
         cmap[cp] = name
         glyphs[name] = polygon([[(0, 0), (0.5, 1), (1, 0)]], 180, 300)
         widths[name] = 200
-    glyphs["latinX"] = polygon(
-        [
-            [
-                (0, 0),
-                (0.4, 0.5),
-                (0, 1),
-                (0.2, 1),
-                (0.5, 0.63),
-                (0.8, 1),
-                (1, 1),
-                (0.6, 0.5),
-                (1, 0),
-                (0.8, 0),
-                (0.5, 0.37),
-                (0.2, 0),
-            ]
-        ],
-        450,
-        600,
-    )
+    glyphs["latinX"] = latin_x()
     widths.update(latinX=500, space=300)
     glyphs["space"] = polygon([], 0, 0)
     cmap.update({88: "latinX", 32: "space"})

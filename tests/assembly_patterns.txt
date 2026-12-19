@@ -1,0 +1,434 @@
+BS S hj S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S hj S ES
+BS S vj S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S vj S ES
+BS S hj S hj S hj S ES vj BS S hj S hj S hj S ES vj BS S hj S hj S hj S ES vj BS S hj S hj S hj S ES
+BS S hj S hj S ES vj BS S hj S hj S ES vj BS S hj S hj S ES vj BS S hj S hj S ES vj BS S hj S hj S ES
+BS S vj S vj S vj S ES hj BS S vj S vj S vj S ES hj BS S vj S vj S vj S ES hj BS S vj S vj S vj S ES
+BS S vj S vj S ES hj BS S vj S vj S ES hj BS S vj S vj S ES hj BS S vj S vj S ES hj BS S vj S vj S ES
+BS S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S ES
+BS S hj S ES vj BS S hj S ES vj BS S hj S ES vj BS S hj S ES vj BS S hj S ES vj BS S hj S ES
+BS S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S ES
+BS S vj S ES hj BS S vj S ES hj BS S vj S ES hj BS S vj S ES hj BS S vj S ES hj BS S vj S ES
+BS S hj S hj S ES vj BS S hj S hj S ES vj BS S hj S hj S ES vj BS S hj S hj S ES
+BS S vj S vj S ES hj BS S vj S vj S ES hj BS S vj S vj S ES hj BS S vj S vj S ES
+BS S hj S hj S hj S ES vj BS S hj S hj S hj S ES vj BS S hj S hj S hj S ES
+BS S hj S ES vj BS S hj S ES vj BS S hj S ES vj BS S hj S ES vj BS S hj S ES
+BS S vj S vj S vj S ES hj BS S vj S vj S vj S ES hj BS S vj S vj S vj S ES
+BS S vj S ES hj BS S vj S ES hj BS S vj S ES hj BS S vj S ES hj BS S vj S ES
+BS S hj S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S hj S ES
+BS S vj S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S vj S ES
+BS S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S hj S ES
+BS S hj S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S ES
+BS S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S vj S ES
+BS S vj S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S ES
+BS S hj S hj S hj S ES vj BS S hj S hj S hj S hj S hj S ES
+BS S hj S hj S hj S hj S ES vj BS S hj S hj S hj S hj S ES
+BS S hj S hj S hj S hj S hj S ES vj BS S hj S hj S hj S ES
+BS S hj S hj S ES vj BS S hj S hj S ES vj BS S hj S hj S ES
+BS S hj S ES vj BS S hj S ES vj BS S hj S ES vj BS S hj S ES
+BS S vj S vj S vj S ES hj BS S vj S vj S vj S vj S vj S ES
+BS S vj S vj S vj S vj S ES hj BS S vj S vj S vj S vj S ES
+BS S vj S vj S vj S vj S vj S ES hj BS S vj S vj S vj S ES
+BS S vj S vj S ES hj BS S vj S vj S ES hj BS S vj S vj S ES
+BS S vj S ES hj BS S vj S ES hj BS S vj S ES hj BS S vj S ES
+S vj S vj S vj S vj S vj S hj S vj S vj S vj S vj S vj S
+BS S hj S hj S ES vj BS S hj S hj S hj S hj S hj S ES
+BS S hj S hj S hj S ES vj BS S hj S hj S hj S hj S ES
+BS S hj S hj S hj S hj S ES vj BS S hj S hj S hj S ES
+BS S hj S hj S hj S hj S hj S ES vj BS S hj S hj S ES
+BS S vj S vj S ES hj BS S vj S vj S vj S vj S vj S ES
+BS S vj S vj S vj S ES hj BS S vj S vj S vj S vj S ES
+BS S vj S vj S vj S vj S ES hj BS S vj S vj S vj S ES
+BS S vj S vj S vj S vj S vj S ES hj BS S vj S vj S ES
+S vj S vj S vj S vj S hj S vj S vj S vj S vj S vj S
+S vj S vj S vj S vj S vj S hj S vj S vj S vj S vj S
+BS S hj S ES vj BS S hj S hj S hj S hj S hj S ES
+BS S hj S hj S ES vj BS S hj S hj S hj S hj S ES
+BS S hj S hj S hj S ES vj BS S hj S hj S hj S ES
+BS S hj S hj S hj S hj S ES vj BS S hj S hj S ES
+BS S hj S hj S hj S hj S hj S ES vj BS S hj S ES
+BS S vj S ES hj BS S vj S vj S vj S vj S vj S ES
+BS S vj S vj S ES hj BS S vj S vj S vj S vj S ES
+BS S vj S vj S vj S ES hj BS S vj S vj S vj S ES
+BS S vj S vj S vj S vj S ES hj BS S vj S vj S ES
+BS S vj S vj S vj S vj S vj S ES hj BS S vj S ES
+S vj S vj S vj S hj S vj S vj S vj S vj S vj S
+S vj S vj S vj S vj S hj S vj S vj S vj S vj S
+S vj S vj S vj S vj S vj S hj S vj S vj S vj S
+BS BS S hj S hj S hj S hj S hj S ES ES C1 vj S
+BS BS S hj S hj S hj S hj S hj S ES ES C2 vj S
+BS BS S hj S hj S hj S hj S hj S ES ES C3 vj S
+S vj BS BS S hj S hj S hj S hj S hj S ES ES C1
+S vj BS BS S hj S hj S hj S hj S hj S ES ES C2
+S vj BS BS S hj S hj S hj S hj S hj S ES ES C3
+BS BS S vj S vj S vj S vj S vj S ES ES C1 hj S
+BS BS S vj S vj S vj S vj S vj S ES ES C2 hj S
+BS BS S vj S vj S vj S vj S vj S ES ES C3 hj S
+S hj BS BS S vj S vj S vj S vj S vj S ES ES C1
+S hj BS BS S vj S vj S vj S vj S vj S ES ES C2
+S hj BS BS S vj S vj S vj S vj S vj S ES ES C3
+BS BS S hj S hj S hj S hj S hj S ES ES vj S
+S vj BS BS S hj S hj S hj S hj S hj S ES ES
+BS S hj S ES vj BS S hj S hj S hj S hj S ES
+BS S hj S hj S ES vj BS S hj S hj S hj S ES
+BS S hj S hj S hj S ES vj BS S hj S hj S ES
+BS S hj S hj S hj S hj S ES vj BS S hj S ES
+BS S hj S ES vj BS S hj S ES vj BS S hj S ES
+BS BS S vj S vj S vj S vj S vj S ES ES hj S
+S hj BS BS S vj S vj S vj S vj S vj S ES ES
+BS S vj S ES hj BS S vj S vj S vj S vj S ES
+BS S vj S vj S ES hj BS S vj S vj S vj S ES
+BS S vj S vj S vj S ES hj BS S vj S vj S ES
+BS S vj S vj S vj S vj S ES hj BS S vj S ES
+BS S vj S ES hj BS S vj S ES hj BS S vj S ES
+S vj S vj S hj S vj S vj S vj S vj S vj S
+S vj S vj S vj S hj S vj S vj S vj S vj S
+S vj S vj S vj S vj S hj S vj S vj S vj S
+S vj S vj S vj S vj S vj S hj S vj S vj S
+S vj S vj S hj S vj S vj S hj S vj S vj S
+BS BS S hj S hj S hj S hj S ES ES C1 vj S
+BS BS S hj S hj S hj S hj S ES ES C2 vj S
+BS BS S hj S hj S hj S hj S ES ES C3 vj S
+S vj BS BS S hj S hj S hj S hj S ES ES C1
+S vj BS BS S hj S hj S hj S hj S ES ES C2
+S vj BS BS S hj S hj S hj S hj S ES ES C3
+BS S hj S hj S hj S hj S hj S ES C1 vj S
+BS S hj S hj S hj S hj S hj S ES C2 vj S
+BS S hj S hj S hj S hj S hj S ES C3 vj S
+S vj BS S hj S hj S hj S hj S hj S ES C1
+S vj BS S hj S hj S hj S hj S hj S ES C2
+S vj BS S hj S hj S hj S hj S hj S ES C3
+BS BS S vj S vj S vj S vj S ES ES C1 hj S
+BS BS S vj S vj S vj S vj S ES ES C2 hj S
+BS BS S vj S vj S vj S vj S ES ES C3 hj S
+S hj BS BS S vj S vj S vj S vj S ES ES C1
+S hj BS BS S vj S vj S vj S vj S ES ES C2
+S hj BS BS S vj S vj S vj S vj S ES ES C3
+BS S vj S vj S vj S vj S vj S ES C1 hj S
+BS S vj S vj S vj S vj S vj S ES C2 hj S
+BS S vj S vj S vj S vj S vj S ES C3 hj S
+S hj BS S vj S vj S vj S vj S vj S ES C1
+S hj BS S vj S vj S vj S vj S vj S ES C2
+S hj BS S vj S vj S vj S vj S vj S ES C3
+BS BS S hj S hj S hj S hj S ES ES vj S
+S vj BS BS S hj S hj S hj S hj S ES ES
+BS BS S hj S hj S hj S hj S hj S ES ES
+BS S hj S hj S hj S hj S hj S ES vj S
+S vj BS S hj S hj S hj S hj S hj S ES
+BS S hj S ES vj BS S hj S hj S hj S ES
+BS S hj S hj S ES vj BS S hj S hj S ES
+BS S hj S hj S hj S ES vj BS S hj S ES
+BS BS S vj S vj S vj S vj S ES ES hj S
+S hj BS BS S vj S vj S vj S vj S ES ES
+BS BS S vj S vj S vj S vj S vj S ES ES
+BS S vj S vj S vj S vj S vj S ES hj S
+S hj BS S vj S vj S vj S vj S vj S ES
+BS S vj S ES hj BS S vj S vj S vj S ES
+BS S vj S vj S ES hj BS S vj S vj S ES
+BS S vj S vj S vj S ES hj BS S vj S ES
+S vj S hj S vj S vj S vj S vj S vj S
+S vj S vj S hj S vj S vj S vj S vj S
+S vj S vj S vj S hj S vj S vj S vj S
+S vj S vj S vj S vj S hj S vj S vj S
+S vj S vj S vj S vj S vj S hj S vj S
+S vj S hj S vj S vj S hj S vj S vj S
+S vj S vj S hj S vj S hj S vj S vj S
+S vj S vj S hj S vj S vj S hj S vj S
+BS BS S hj S hj S hj S ES ES C1 vj S
+BS BS S hj S hj S hj S ES ES C2 vj S
+BS BS S hj S hj S hj S ES ES C3 vj S
+S vj BS BS S hj S hj S hj S ES ES C1
+S vj BS BS S hj S hj S hj S ES ES C2
+S vj BS BS S hj S hj S hj S ES ES C3
+BS S hj S hj S hj S hj S ES C1 vj S
+BS S hj S hj S hj S hj S ES C2 vj S
+BS S hj S hj S hj S hj S ES C3 vj S
+S vj BS S hj S hj S hj S hj S ES C1
+S vj BS S hj S hj S hj S hj S ES C2
+S vj BS S hj S hj S hj S hj S ES C3
+BS BS S vj S vj S vj S ES ES C1 hj S
+BS BS S vj S vj S vj S ES ES C2 hj S
+BS BS S vj S vj S vj S ES ES C3 hj S
+S hj BS BS S vj S vj S vj S ES ES C1
+S hj BS BS S vj S vj S vj S ES ES C2
+S hj BS BS S vj S vj S vj S ES ES C3
+BS S vj S vj S vj S vj S ES C1 hj S
+BS S vj S vj S vj S vj S ES C2 hj S
+BS S vj S vj S vj S vj S ES C3 hj S
+S hj BS S vj S vj S vj S vj S ES C1
+S hj BS S vj S vj S vj S vj S ES C2
+S hj BS S vj S vj S vj S vj S ES C3
+BS BS S hj S hj S hj S ES ES vj S
+S vj BS BS S hj S hj S hj S ES ES
+BS BS S hj S hj S hj S hj S ES ES
+BS S hj S hj S hj S hj S ES vj S
+S vj BS S hj S hj S hj S hj S ES
+BS S hj S hj S hj S hj S hj S ES
+BS S hj S ES vj BS S hj S hj S ES
+BS S hj S hj S ES vj BS S hj S ES
+BS BS S vj S vj S vj S ES ES hj S
+S hj BS BS S vj S vj S vj S ES ES
+BS BS S vj S vj S vj S vj S ES ES
+BS S vj S vj S vj S vj S ES hj S
+S hj BS S vj S vj S vj S vj S ES
+BS S vj S vj S vj S vj S vj S ES
+BS S vj S ES hj BS S vj S vj S ES
+BS S vj S vj S ES hj BS S vj S ES
+S hj S vj S vj S vj S vj S vj S
+S vj S hj S vj S vj S vj S vj S
+S vj S vj S hj S vj S vj S vj S
+S vj S vj S vj S hj S vj S vj S
+S vj S vj S vj S vj S hj S vj S
+S vj S vj S vj S vj S vj S hj S
+S hj S vj S vj S hj S vj S vj S
+S vj S hj S vj S hj S vj S vj S
+S vj S hj S vj S vj S hj S vj S
+S vj S vj S hj S hj S vj S vj S
+S vj S vj S hj S vj S hj S vj S
+S vj S vj S hj S vj S vj S hj S
+BS BS S hj S hj S ES ES C1 vj S
+BS BS S hj S hj S ES ES C2 vj S
+BS BS S hj S hj S ES ES C3 vj S
+S vj BS BS S hj S hj S ES ES C1
+S vj BS BS S hj S hj S ES ES C2
+S vj BS BS S hj S hj S ES ES C3
+BS S hj S hj S hj S ES C1 vj S
+BS S hj S hj S hj S ES C2 vj S
+BS S hj S hj S hj S ES C3 vj S
+S vj BS S hj S hj S hj S ES C1
+S vj BS S hj S hj S hj S ES C2
+S vj BS S hj S hj S hj S ES C3
+BS BS S vj S vj S ES ES C1 hj S
+BS BS S vj S vj S ES ES C2 hj S
+BS BS S vj S vj S ES ES C3 hj S
+S hj BS BS S vj S vj S ES ES C1
+S hj BS BS S vj S vj S ES ES C2
+S hj BS BS S vj S vj S ES ES C3
+BS S vj S vj S vj S ES C1 hj S
+BS S vj S vj S vj S ES C2 hj S
+BS S vj S vj S vj S ES C3 hj S
+S hj BS S vj S vj S vj S ES C1
+S hj BS S vj S vj S vj S ES C2
+S hj BS S vj S vj S vj S ES C3
+BS BS S hj S hj S ES ES vj S
+S vj BS BS S hj S hj S ES ES
+BS BS S hj S hj S hj S ES ES
+BS S hj S hj S hj S ES vj S
+S vj BS S hj S hj S hj S ES
+BS S hj S hj S hj S hj S ES
+S hj S hj S hj S hj S hj S
+BS S hj S ES vj BS S hj S ES
+BS BS S hj S ES vj S ES hj S
+BS S vj BS S hj S ES ES hj S
+S hj BS BS S hj S ES vj S ES
+S hj BS S vj BS S hj S ES ES
+BS BS S vj S vj S ES ES hj S
+S hj BS BS S vj S vj S ES ES
+BS BS S vj S vj S vj S ES ES
+BS S vj S vj S vj S ES hj S
+S hj BS S vj S vj S vj S ES
+BS S vj S vj S vj S vj S ES
+S vj S vj S vj S vj S vj S
+BS S vj S ES hj BS S vj S ES
+BS BS S vj S ES hj S ES vj S
+BS S hj BS S vj S ES ES vj S
+S vj BS BS S vj S ES hj S ES
+S vj BS S hj BS S vj S ES ES
+S hj S vj S vj S vj S vj S
+S vj S hj S vj S vj S vj S
+S vj S vj S hj S vj S vj S
+S vj S vj S vj S hj S vj S
+S vj S vj S vj S vj S hj S
+S hj S vj S hj S vj S vj S
+S hj S vj S vj S hj S vj S
+S vj S hj S hj S vj S vj S
+S vj S hj S vj S hj S vj S
+S vj S hj S vj S vj S hj S
+S vj S vj S hj S hj S vj S
+S vj S vj S hj S vj S hj S
+BS BS S hj S ES ES C1 vj S
+BS BS S hj S ES ES C2 vj S
+BS BS S hj S ES ES C3 vj S
+S vj BS BS S hj S ES ES C1
+S vj BS BS S hj S ES ES C2
+S vj BS BS S hj S ES ES C3
+BS S hj S hj S ES C1 vj S
+BS S hj S hj S ES C2 vj S
+BS S hj S hj S ES C3 vj S
+S vj BS S hj S hj S ES C1
+S vj BS S hj S hj S ES C2
+S vj BS S hj S hj S ES C3
+BS BS S vj S ES ES C1 hj S
+BS BS S vj S ES ES C2 hj S
+BS BS S vj S ES ES C3 hj S
+S hj BS BS S vj S ES ES C1
+S hj BS BS S vj S ES ES C2
+S hj BS BS S vj S ES ES C3
+BS S vj S vj S ES C1 hj S
+BS S vj S vj S ES C2 hj S
+BS S vj S vj S ES C3 hj S
+S hj BS S vj S vj S ES C1
+S hj BS S vj S vj S ES C2
+S hj BS S vj S vj S ES C3
+BS BS S hj S ES ES vj S
+S vj BS BS S hj S ES ES
+BS BS S hj S hj S ES ES
+BS S hj S hj S ES vj S
+S vj BS S hj S hj S ES
+BS S hj S hj S hj S ES
+S hj S hj S hj S hj S
+BS BS S vj S ES ES hj S
+S hj BS BS S vj S ES ES
+BS BS S vj S vj S ES ES
+BS S vj S vj S ES hj S
+S hj BS S vj S vj S ES
+BS S vj S vj S vj S ES
+S vj S vj S vj S vj S
+S hj S vj S vj S vj S
+S vj S hj S vj S vj S
+S vj S vj S hj S vj S
+S vj S vj S vj S hj S
+S hj S hj S vj S vj S
+S hj S vj S hj S vj S
+S hj S vj S vj S hj S
+S vj S hj S hj S vj S
+S vj S hj S vj S hj S
+S vj S vj S hj S hj S
+BS BS S ES ES C1 vj S
+BS BS S ES ES C2 vj S
+BS BS S ES ES C3 vj S
+S vj BS BS S ES ES C1
+S vj BS BS S ES ES C2
+S vj BS BS S ES ES C3
+BS S hj S ES C1 vj S
+BS S hj S ES C2 vj S
+BS S hj S ES C3 vj S
+S vj BS S hj S ES C1
+S vj BS S hj S ES C2
+S vj BS S hj S ES C3
+BS BS S ES ES C1 hj S
+BS BS S ES ES C2 hj S
+BS BS S ES ES C3 hj S
+S hj BS BS S ES ES C1
+S hj BS BS S ES ES C2
+S hj BS BS S ES ES C3
+BS S vj S ES C1 hj S
+BS S vj S ES C2 hj S
+BS S vj S ES C3 hj S
+S hj BS S vj S ES C1
+S hj BS S vj S ES C2
+S hj BS S vj S ES C3
+BS BS S ES ES vj S
+S vj BS BS S ES ES
+BS BS S hj S ES ES
+BS S hj S ES vj S
+S vj BS S hj S ES
+BS S hj S hj S ES
+S hj S hj S hj S
+BS BS S ES ES hj S
+S hj BS BS S ES ES
+BS BS S vj S ES ES
+BS S vj S ES hj S
+S hj BS S vj S ES
+BS S vj S vj S ES
+S vj S vj S vj S
+S hj S vj S vj S
+S vj S hj S vj S
+S vj S vj S hj S
+S hj S hj S vj S
+S hj S vj S hj S
+S vj S hj S hj S
+BS S ES C1 vj S
+BS S ES C2 vj S
+BS S ES C3 vj S
+S vj BS S ES C1
+S vj BS S ES C2
+S vj BS S ES C3
+BS S ES C1 hj S
+BS S ES C2 hj S
+BS S ES C3 hj S
+S hj BS S ES C1
+S hj BS S ES C2
+S hj BS S ES C3
+=ba hj =la vj =ma
+BS BS S ES ES
+BS S ES vj S
+S vj BS S ES
+BS S hj S ES
+S hj S hj S
+S C1 hj S C1
+S C1 hj S C2
+S C1 hj S C3
+S C2 hj S C1
+S C2 hj S C2
+S C2 hj S C3
+S C3 hj S C1
+S C3 hj S C2
+S C3 hj S C3
+S D hj S D
+S D hj T D
+T D hj S D
+T D hj T D
+BS S ES hj S
+S hj BS S ES
+BS S vj S ES
+S vj S vj S
+S C1 vj S C1
+S C1 vj S C2
+S C1 vj S C3
+S C2 vj S C1
+S C2 vj S C2
+S C2 vj S C3
+S C3 vj S C1
+S C3 vj S C2
+S C3 vj S C3
+S D vj S D
+S D vj T D
+T D vj S D
+T D vj T D
+S hj S vj S
+S vj S hj S
+S hj S C1
+S hj S C2
+S hj S C3
+S C1 hj S
+S C2 hj S
+S C3 hj S
+S hj S D
+S hj T D
+T hj S D
+T hj T D
+S D hj S
+S D hj T
+T D hj S
+T D hj T
+S vj S C1
+S vj S C2
+S vj S C3
+S C1 vj S
+S C2 vj S
+S C3 vj S
+S vj S D
+S vj T D
+T vj S D
+T vj T D
+S D vj S
+S D vj T
+T D vj S
+T D vj T
+BS S ES
+S hj S
+S hj T
+T hj S
+T hj T
+S vj S
+S vj T
+T vj S
+T vj T
+S D
+T D
+S
+T
+S C3 hj T
+S C3 vj T
+T hj S C3
+T vj S C3
