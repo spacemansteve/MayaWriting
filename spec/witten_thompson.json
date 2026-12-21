@@ -1,0 +1,1799 @@
+{
+  "version": 1,
+  "profile": "L2/26-145R4",
+  "cursor": "po",
+  "decisions": {
+    "ko": {
+      "form": "ko",
+      "reading": "ko",
+      "status": "Confirmed",
+      "thompson": "T110",
+      "entered": "T110",
+      "sources": [
+        "Tokovinine · Tokovinine_A_040 · T110"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:39:26.914289Z",
+      "drawings": {
+        "ko_1.5x3.svg": "1640cb4a2629782624a94a11514d1f4919e0931a658d2d8412741bee43990397",
+        "ko_3x1.5.svg": "a6b07f1f1f43870eed440ecd5c45168b3ddcf46e8c18df373bf133e902e745de",
+        "ko_3x3.svg": "6df4fcb6b435122e8857d92e081aad388a81a06b9bac723c846067faf47ba1ac",
+        "ko_3x6.svg": "f9e27dbab77fda6168a80ef811e788a379816be46c775190efcd23b113cf83bc",
+        "ko_6x3.svg": "61b612f5d81034551b09647498ae2d3ab4e332a51a038d0ad1a271c0901e9e62",
+        "ko_6x6.svg": "92aec235d554b6e012842c4ad3e9c8c54234f24f8ef461cdeebd84d423aec15c"
+      },
+      "exceptions": [],
+      "studyCode": "U+E021",
+      "draftCandidates": [
+        "U+1557F"
+      ]
+    },
+    "ku": {
+      "form": "ku",
+      "reading": "ku",
+      "status": "Confirmed",
+      "thompson": "T528",
+      "entered": "T528",
+      "sources": [
+        "Tokovinine · Tokovinine_A_171 · T528"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:39:38.433398Z",
+      "drawings": {
+        "ku_1.5x3.svg": "a02e4cc7d233d0e1a7d3909b18e78bc66ebd54b7a93cb083e0ab97d64495a034",
+        "ku_3x1.5.svg": "cf6ef17f7d9dd5d3cbde1fcadd1301144cd3830a5965d289a459036b55c6c3ce",
+        "ku_3x3.svg": "70708155d36fe0c6d5654269d2d3e611b913e7d62cbe4eb8c7769382b8cdd77f",
+        "ku_3x6.svg": "6411c5178c498a005c596088fd71d93da2d7b4fb72858ed35881976765f326c8",
+        "ku_6x3.svg": "208a25b6878f8008ac992318f39d2e388f24a35c6613e436773d0143779cbf1e",
+        "ku_6x6.svg": "b0aa7cc870d9d2b7142c7f5aa7b3c70d74680c3e3bfd3d4c31d83a1b75b77389"
+      },
+      "exceptions": [],
+      "studyCode": "U+15559",
+      "draftCandidates": [
+        "U+15559"
+      ]
+    },
+    "la": {
+      "form": "la",
+      "reading": "la",
+      "status": "Confirmed",
+      "thompson": "T178",
+      "entered": "T178",
+      "sources": [
+        "Tokovinine · Tokovinine_A_031 · T178"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:39:49.697603Z",
+      "drawings": {
+        "la_3x1.5.svg": "1d37cddad0697a0341d97f829d7612891a4b3e2b9aff07562307436e1a790964",
+        "la_3x3.svg": "eef04e69bcfd418c8fe0d8cd91242a63f825a976386282a3159e09856e3944c4",
+        "la_6x3.svg": "95bf87cbc676f5055c8edd972e3a3b2c5ed73e963860ca59213582e805835be9",
+        "la_6x6.svg": "b2395f3222a57ee93190c6ae0d939ddc26424a974b97e27d89b9a0df7c128fc3"
+      },
+      "exceptions": [],
+      "studyCode": "U+E023",
+      "draftCandidates": []
+    },
+    "le": {
+      "form": "le",
+      "reading": "le",
+      "status": "Confirmed",
+      "thompson": "T188",
+      "entered": "T188",
+      "sources": [
+        "Tokovinine · Tokovinine_A_037 · T188"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:40:01.530565Z",
+      "drawings": {
+        "le_3x1.5.svg": "c82d53c2d963ee2cc19e163b2ce747b63f652d428a99f3594c81f614b13c7319",
+        "le_3x3.svg": "1eb5e05bbdda95c0a84f0700b3a37d0cc63d5213a35bf9b680b6590baf8569f0",
+        "le_6x3.svg": "0da9a945462126d08486afd5e37746a70fc3779baf9f0f54e6b5fc7e122fc51c",
+        "le_6x6.svg": "fb02f2c9caffd8368193a62ca0d240bb22674ed56a8e37bf4fa656d6e23ad26a"
+      },
+      "exceptions": [],
+      "studyCode": "U+E024",
+      "draftCandidates": []
+    },
+    "li": {
+      "form": "li",
+      "reading": "li",
+      "status": "Confirmed",
+      "thompson": "T24",
+      "entered": "T24",
+      "sources": [
+        "Tokovinine · Tokovinine_A_034 · T24"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:40:15.580923Z",
+      "drawings": {
+        "li_1.5x3.svg": "e5ec7f479ddf8d8e855261096f0ebec92fdda602d2e3395f169e12192dd6fdd6",
+        "li_3x3.svg": "9bcdef19e926d345528995bdb8fcf66869e5eed455b44c9fd5fa76fa3e7f01f8",
+        "li_3x6.svg": "a2492e02de77f733a858fda650be0dcddf1cb7963d33e3c0729147a98798d013",
+        "li_6x6.svg": "ece94b86ac39a062f285730a3b5b4b57b20d8796cf6a3fd3f6a1481a7f6170b1"
+      },
+      "exceptions": [],
+      "studyCode": "U+E025",
+      "draftCandidates": [
+        "U+156BD"
+      ]
+    },
+    "lo": {
+      "form": "lo",
+      "reading": "lo",
+      "status": "Confirmed",
+      "thompson": "T580",
+      "entered": "T580",
+      "sources": [
+        "Tokovinine · Tokovinine_A_213 · T580"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:40:24.347984Z",
+      "drawings": {
+        "lo_1.5x3.svg": "bb2ca90a1b9634a07055b41cfcf8ff54af635c32c8e090830d4c858e1fc3b298",
+        "lo_3x3.svg": "223ccadccc5dd650c4f95e0605b744211fe45fc67373a67043ac73941831c4d6",
+        "lo_3x6.svg": "96d0048989c5ab61074190ea16c6b779ba69791b14a4ac834b944e49427d68ca",
+        "lo_6x6.svg": "ad303d1a144ec550c96ee6b1645806e8156b90906e7473633cb2279efb7a0eb1"
+      },
+      "exceptions": [],
+      "studyCode": "U+15537",
+      "draftCandidates": [
+        "U+15537"
+      ]
+    },
+    "ma": {
+      "form": "ma",
+      "reading": "ma",
+      "status": "Confirmed",
+      "thompson": "T74",
+      "entered": "T74",
+      "sources": [
+        "Tokovinine · Tokovinine_A_116 · T74"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:41:17.447694Z",
+      "drawings": {
+        "ma_3x1.5.svg": "85ec3ae6f218f93699b7e5890bacb888222404a3d281aa3c10bab78162a64bf2",
+        "ma_3x3.svg": "d4d12fe3a46c31ad65c6f8f7dc235aca36289367b93dfc74239c46b69df84484",
+        "ma_6x3.svg": "dfb93789dc514b1fc9043388b31315f8eadec1073cdc76ac442a5d572bf15bc7",
+        "ma_6x6.svg": "a2c15bdfc8ca38a303390b82d68d3a3b1f647b7373f743d90e2cd2ac50f98369"
+      },
+      "exceptions": [],
+      "studyCode": "U+E028",
+      "draftCandidates": []
+    },
+    "mi": {
+      "form": "mi",
+      "reading": "mi",
+      "status": "Confirmed",
+      "thompson": "T173",
+      "entered": "T173",
+      "sources": [
+        "Tokovinine · Tokovinine_A_102 · T173"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:41:35.280322Z",
+      "drawings": {
+        "mi_3x1.5.svg": "1ddda026038f12fc6d6955d0435953ed7e362d45eeff605cd9ff2c2fb4a9f17c",
+        "mi_3x3.svg": "05781c5bfd00c487a80301b9d1a78bd050c75bacb142b9ab15162da91dc2e265",
+        "mi_6x3.svg": "659816462b2f8a2040b13a1d42ab1dc21c95cb985cbf480f9d44e67ced3fc0f4",
+        "mi_6x6.svg": "8d41e06770a0cf26cbb67d58eb5876ce139315bafd742f50e912fdeab401b572"
+      },
+      "exceptions": [],
+      "studyCode": "U+E02A",
+      "draftCandidates": [
+        "U+15547",
+        "U+155A9"
+      ]
+    },
+    "mo": {
+      "form": "mo",
+      "reading": "mo",
+      "status": "Confirmed",
+      "thompson": "T582",
+      "entered": "T582",
+      "sources": [
+        "Tokovinine · Tokovinine_A_147 · T582"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:41:51.647526Z",
+      "drawings": {
+        "mo_1.5x3.svg": "548792016e205480433c47fcf7a03600430112de5f9571ec8741918923c5d076",
+        "mo_3x3.svg": "4812ac682760b2246adb5b6290488c8fdddee2bc9811c69e026f2f1c5250845d",
+        "mo_3x6.svg": "5f1d8013080cb687a832add6d7b063313d2936dcdf8cefe1691cba80dc478630",
+        "mo_6x6.svg": "ad7aeaf7fc7cd3653bdf621e5afa20e75d5fa4ff6fa605024f73249386fb0369"
+      },
+      "exceptions": [],
+      "studyCode": "U+1562B",
+      "draftCandidates": [
+        "U+1562B"
+      ]
+    },
+    "mu": {
+      "form": "mu",
+      "reading": "mu",
+      "status": "Confirmed",
+      "thompson": "T19",
+      "entered": "T19",
+      "sources": [
+        "Carter · Carter_T19 · T19"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:41:58.247785Z",
+      "drawings": {
+        "mu_1.5x3.svg": "b4798069a247250a549092615820ddd7c225bd3763434150c9b49f499da522cf",
+        "mu_3x1.5.svg": "ee4fca29eda739ed02c4bb998db0980a8070a47e75dc8e25cfdf780e5a8d3545",
+        "mu_3x3.svg": "07050c23405d779855a78dc35e2821f5890a830281c45004a8d36ba0375c5123",
+        "mu_3x6.svg": "3b8f3a675c0366a7040d68a740bd296275142d1eb9f43e8bc5ea94a0f03584fa",
+        "mu_6x3.svg": "631ab38a5a36c9b1843b670079b3396c2625b9c21a7c1a9c4960659c15c7b29c",
+        "mu_6x6.svg": "c501bd8641935df36374a7003f83e69ca67655ad78af6cfaddaec96b33a1ee93"
+      },
+      "exceptions": [],
+      "studyCode": "U+15532",
+      "draftCandidates": [
+        "U+15532"
+      ]
+    },
+    "na": {
+      "form": "na",
+      "reading": "na",
+      "status": "Confirmed",
+      "thompson": "T23",
+      "entered": "T23",
+      "sources": [
+        "Tokovinine · Tokovinine_A_035 · T23"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:42:01.713747Z",
+      "drawings": {
+        "na_3x1.5.svg": "bc17848dfe2783e97e73c92e3a6513c43281218fe76dea43650beee186cec677",
+        "na_3x3.svg": "e2431795a05f301cf5ce5e3feeaa0b43049cf1fd59d536e472433b91a604ca27",
+        "na_6x3.svg": "bee1750470cf8558e126f35490a1e7eae40fb99b713c6bbeaec9d0c628b8d419",
+        "na_6x6.svg": "586ded48ec24f3457030559c4599cd4df694cd8e45dcc0933c6bc896ba2ece85"
+      },
+      "exceptions": [],
+      "studyCode": "U+15501",
+      "draftCandidates": [
+        "U+15501"
+      ]
+    },
+    "nu": {
+      "form": "nu",
+      "reading": "nu",
+      "status": "Confirmed",
+      "thompson": "T106",
+      "entered": "T106",
+      "sources": [
+        "Tokovinine · Tokovinine_A_026 · T106"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:43:34.179586Z",
+      "drawings": {
+        "nu_1.5x3.svg": "df9ecb6931b6a1474bb4bfeaf3c5c519c6d30900ea318a9057a285730c4b325e",
+        "nu_3x3.svg": "7ca320dde89d28b5925c6b7b55b0ff4e96e4a7286fa02c9762de825bef21bc1b",
+        "nu_3x6.svg": "e87d4a5bd649ea1a62ee9cc35ea3437acdbc6a157dd295a7657b137c31d9c459",
+        "nu_6x6.svg": "9630a5578b9f4a9c09fdb73c59aa12e2aeadb2c3eb69ebc5b818d80249459b16"
+      },
+      "exceptions": [],
+      "studyCode": "U+E031",
+      "draftCandidates": []
+    },
+    "o": {
+      "form": "o",
+      "reading": "o",
+      "status": "Confirmed",
+      "thompson": "T279",
+      "entered": "T279",
+      "sources": [
+        "Tokovinine · Tokovinine_A_039 · T279"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:43:38.595180Z",
+      "drawings": {
+        "o_1.5x3.svg": "d4af2e14a91744c493befed53ef6a854004d0cdae86fa47545e369b57b7271c1",
+        "o_3x3.svg": "fc0241129d17eef9aec5011db75526f58fab0fee9fe4ecb833152498191c51a2",
+        "o_3x6.svg": "abd623b3accbd734493cafa76c5acc35ea20c5b7ae5c63ef0c23cfa38037b868",
+        "o_6x6.svg": "db92c1dbac555b97899387bd5918f449ea206ca6882181f6c499af8a247a52fd"
+      },
+      "exceptions": [],
+      "studyCode": "U+E032",
+      "draftCandidates": []
+    },
+    "pa": {
+      "form": "pa",
+      "reading": "pa",
+      "status": "Confirmed",
+      "thompson": "T586",
+      "entered": "T586",
+      "sources": [
+        "Tokovinine · Tokovinine_A_137 · T586"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:43:48.295125Z",
+      "drawings": {
+        "pa_1.5x3.svg": "74c8558a1b62313d776d6dcdb44c5ff3ec48abc74c037c07193afb1129210c31",
+        "pa_3x1.5.svg": "0e9bb6c43d8b00138e91a29ee7ca5eccadd3d2a2ba30cb33f9c90680cf7886e9",
+        "pa_3x3.svg": "6a7007bea2afc6892b72ad456ec1166452ac5ef57f3e8301bacc9a8847f05847",
+        "pa_3x6.svg": "fe6b0529b4f4bb53d180c4355217d10c88471a0de8ec496b24d4544a3aecf542",
+        "pa_6x3.svg": "9cbac8af890dd70060ed7dc3804ccfca5bdfd03b51b3a9cebbad2b05e4640af7",
+        "pa_6x6.svg": "d96a2a4fb227f3f91efecb7ac80204125c1775ef5363ccb29a631da258c11e7b"
+      },
+      "exceptions": [],
+      "studyCode": "U+E033",
+      "draftCandidates": []
+    },
+    "pe": {
+      "form": "pe",
+      "reading": "pe",
+      "status": "Confirmed",
+      "thompson": "T759",
+      "entered": "T759",
+      "sources": [
+        "Maya Corpus · ID 562 · 0759"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:43:51.265665Z",
+      "drawings": {
+        "pe_1.5x3.svg": "1f93fc993a4ccc56821df2508fbb13a74128d49bd52019ac80c57a96e1017481",
+        "pe_3x1.5.svg": "92e61d16efd2df17cbd4f34ba9a1deb2ef238e229122c71ab530984ec1f98284",
+        "pe_3x3.svg": "6df311cd6e107563756bb91a658da5889e64b50a2ee58c74ad7a2ad0b3db3670",
+        "pe_3x6.svg": "a8490c598e3a7ceed4e2ceef28172f7e79da83cf497427716c04c1aa02c293ab",
+        "pe_6x3.svg": "3810f3b926e94f79b0d2f3d98062bfc0800a71bded7d336903e4b432d062296b",
+        "pe_6x6.svg": "ef59a56ff4ce7c61df9cffa7124a0aae03f5f7d57851cd00f29471b550213173"
+      },
+      "exceptions": [],
+      "studyCode": "U+E034",
+      "draftCandidates": []
+    },
+    "pi": {
+      "form": "pi",
+      "reading": "pi",
+      "status": "Confirmed",
+      "thompson": "T177",
+      "entered": "T177",
+      "sources": [
+        "Maya Corpus · ID 1952 · 0177"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:43:53.496241Z",
+      "drawings": {
+        "pi_1.5x3.svg": "a6b47e2b965c4c953ac13213b84e88a61b065c0137826fa4f59db0cbb93c882b",
+        "pi_3x1.5.svg": "7ea9ccfcf92015e4e62421ae67d7bcbb217c3ab91d495d6f95c9e1c52c642de5",
+        "pi_3x3.svg": "a28b0f3c7c8fb393fa997938a5ac48d81cca2d1013dfef748ffd04ddec28961f",
+        "pi_3x6.svg": "33e0fafcec1fae3da67d534b77453558b2d726ec841c768ec90df66ea5e98ef0",
+        "pi_6x3.svg": "849ce3252e9c9eea411cf71ac59f66a2069dd8e2917d9fe3cd57678be3b269f9",
+        "pi_6x6.svg": "68bc09cb725ae6f23ae9c9e00d5ee090a42de616c8d18c409d4b5e3717c8ae97"
+      },
+      "exceptions": [],
+      "studyCode": "U+E035",
+      "draftCandidates": []
+    },
+    "po": {
+      "form": "po",
+      "reading": "po",
+      "status": "Confirmed",
+      "thompson": "T622",
+      "entered": "T622",
+      "sources": [
+        "Maya Corpus · ID 1721 · 0622"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:00:34.793114Z",
+      "drawings": {
+        "po_1.5x3.svg": "314b06860aae2b49d0cd46be18b3a6f797e7aa3b8ae972d6c49902c599643391",
+        "po_3x1.5.svg": "428694effef8466aa030dff96eba0a314edae053446d79d087d24e0422ef4d92",
+        "po_3x3.svg": "e6d774496c6f2a43c10e582efdc8ffe999995977bc09a912829987e43e07b353",
+        "po_3x6.svg": "6479b99164435d7c15e69f1805f1177cf1f9d841ec5655a5e3761c93d49d6dfe",
+        "po_6x3.svg": "d0275cdf0aaca1ff19817e669e463a73d90ca7732e8d6d477c686fde49d9728d",
+        "po_6x6.svg": "964db6777e0e0892e4d4b21fe98bfbf9fff67af247bde72d4c6f06ea4fdc33a6"
+      },
+      "exceptions": [],
+      "studyCode": "U+E036",
+      "draftCandidates": [
+        "U+1568A"
+      ]
+    },
+    "pu": {
+      "form": "pu",
+      "reading": "pu",
+      "status": "Confirmed",
+      "thompson": "T854",
+      "entered": "T854",
+      "sources": [
+        "Tokovinine · Tokovinine_A_165 · T854"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:00:48.528151Z",
+      "drawings": {
+        "pu_1.5x3.svg": "642d5c422586ba0152ec81b051ccf00037696c5ac0460881c61fe53afb45e815",
+        "pu_3x1.5.svg": "34a1e3ea0c0235bc2e6dd200795d96a4d9666a4438607c1d403b58769dbae02e",
+        "pu_3x3.svg": "4f06962dcaec5e165fd10cb21118bee9e35674ef612815e6217194bf59159dcb",
+        "pu_3x6.svg": "00d1d74269f52bd1e5cb66f737507e5238768b001a2691f5f42e8bba5a923c43",
+        "pu_6x3.svg": "c63a06f4ff050eb6c2ca757eec464a8f94d756c4bd919a774c42e11d459aa7cb",
+        "pu_6x6.svg": "9679d6dc6618b0c7dc65acfdb208555f9ffa3b3eaec84bc1eb5c10008ec75041"
+      },
+      "exceptions": [],
+      "studyCode": "U+1554C",
+      "draftCandidates": [
+        "U+1554C"
+      ]
+    },
+    "se": {
+      "form": "se",
+      "reading": "se",
+      "status": "Confirmed",
+      "thompson": "T520",
+      "entered": "T520",
+      "sources": [
+        "Tokovinine · Tokovinine_A_195 · T520"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:02:08.158204Z",
+      "drawings": {
+        "se_1.5x3.svg": "d2b0d3da8af14e92531cb8618a74d3b125f32431f0bc8ef8d9850bce597e10c8",
+        "se_3x1.5.svg": "fd7fdee3217c71eac332154952317efbebaa1dfe967ce5731df252d4417895af",
+        "se_3x3.svg": "52bba931e1a480c2a918b22b49860b432f8ee35b85e657b4e442ae1418f82e0a",
+        "se_3x6.svg": "02734a0968b169a729b8237ecd9e147759ce302d5ccb1c3540be28b60df02009",
+        "se_6x3.svg": "853af9be11a1e403fb5afa5e40f1dea59cbf0adfbd1b7b15af009513263cd4d1",
+        "se_6x6.svg": "d64cdc497456ada26222a22f3676e70494cc98d7eb60c54de6eba6cf01626aea"
+      },
+      "exceptions": [],
+      "studyCode": "U+E039",
+      "draftCandidates": []
+    },
+    "si": {
+      "form": "si",
+      "reading": "si",
+      "status": "Confirmed",
+      "thompson": "T57",
+      "entered": "T57",
+      "sources": [
+        "Maya Corpus · ID 312 · 0057"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:02:40.673951Z",
+      "drawings": {
+        "si_1.5x3.svg": "bbd144de8cb157da94a102776d121220b1c4787350753c242e754f744e3b7e00",
+        "si_3x3.svg": "1ccd0840b6626f438aa0cbb4a3bdc187a45c55ac378d421ab9981fc555b26072",
+        "si_3x6.svg": "57026858574f062612f0e9e48713d462f75a0623fa25c3e6b4dfbbccb5d8efdf",
+        "si_6x6.svg": "3bcbb7d1c80032b428c507392aa00eb98c3dd4824ea72d7febc4da1b905160b5"
+      },
+      "exceptions": [],
+      "studyCode": "U+E03A",
+      "draftCandidates": []
+    },
+    "su": {
+      "form": "su",
+      "reading": "su",
+      "status": "Confirmed",
+      "thompson": "T216",
+      "entered": "T216",
+      "sources": [
+        "Maya Corpus · ID 43 · 0216"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:02:59.539616Z",
+      "drawings": {
+        "su_1.5x3.svg": "ec901b6b5c35401bc3d05b3a28feda7110ebb233d3089542ef921a0494199f75",
+        "su_3x1.5.svg": "bba0c7b3ad0d11c81f74f6faaf57932c7308eb63578672e7496949cdc647f21a",
+        "su_3x3.svg": "a1c8187cd01d65103edb9c49c9f41e74bcd867b527aa27221d16cf857cefd58e",
+        "su_3x6.svg": "a106dec75d6b0c9ac55b473eb229679a1d8dbb6c2d82c62f55b8503ab2b3117a",
+        "su_6x3.svg": "abc7fa7ff504da607955972cee9fc6d740c5ed1bb30a5bd69283ecd92c637e6b",
+        "su_6x6.svg": "4b6aa98a34bf3c202b44fdf0dfcca57d922694ee25cd5304621ee2f1f9212e11"
+      },
+      "exceptions": [],
+      "studyCode": "U+E03B",
+      "draftCandidates": []
+    },
+    "ta": {
+      "form": "ta",
+      "reading": "ta",
+      "status": "Confirmed",
+      "thompson": "T88",
+      "entered": "T88",
+      "sources": [
+        "Tokovinine · Tokovinine_A_020 · T88"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:04:04.488165Z",
+      "drawings": {
+        "ta_1.5x3.svg": "2b28a4be8605bc2eb0b3934b89f67511860a771e2c929941a4916c84e11f92bf",
+        "ta_3x1.5.svg": "ac16f323c40dbed0d654091d83cf00932776a7cf2623e7454f8731f1952aade6",
+        "ta_3x3.svg": "a9736150e5c7475bfa3e4357de798af69a7cd581c149516be2446f7f3e31ebec",
+        "ta_3x6.svg": "9b950c0ae76435f3dd689bdd2a9109a799f607113db941beca795ff93c479103",
+        "ta_6x3.svg": "964275c02cb2e4ed5eff10448225b43b4d5acd8f3fec269736f8d1ab06ca7868",
+        "ta_6x6.svg": "4e22b87bc369e25fa7c33fa2901a9ae8217743682ef5280cea4319ee56fb4edc"
+      },
+      "exceptions": [],
+      "studyCode": "U+E03E",
+      "draftCandidates": []
+    },
+    "ti": {
+      "form": "ti",
+      "reading": "ti",
+      "status": "Confirmed",
+      "thompson": "T59",
+      "entered": "T59",
+      "sources": [
+        "Maya Corpus · ID 300 · 0059"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:04:43.686069Z",
+      "drawings": {
+        "ti_1.5x3.svg": "12da387eab845d472336f6245ee880695ebfb83fd342877129ebab4bcc664b31",
+        "ti_3x3.svg": "0e977cb6b6a528dc413215a6727a8cf6448a15a0d3aebcca23ccbd0d83aba576",
+        "ti_3x6.svg": "18ecaad8d543fcd531d457f2615bb8c34efc0874f5ecc8e37294af2024b4cb70",
+        "ti_6x6.svg": "1d379b657fd7ec6bbe4ff3d844614af6efd2277c56e0e8f632748412aff19102"
+      },
+      "exceptions": [],
+      "studyCode": "U+E040",
+      "draftCandidates": []
+    },
+    "tu": {
+      "form": "tu",
+      "reading": "tu",
+      "status": "Confirmed",
+      "thompson": "T89",
+      "entered": "T89",
+      "sources": [
+        "Maya Corpus · ID 307 · 0089"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:05:46.350576Z",
+      "drawings": {
+        "tu_1.5x3.svg": "da3c5ed4d91a6d4c00c246ba283863acf79cd0780a410805800163f4492e6587",
+        "tu_3x3.svg": "cf9783cef218576b573e972ead470ac1473ba421b47d735eee624368c096c14d",
+        "tu_3x6.svg": "5be3a1046692f3ce987151a929cb6e370685baadab5e95dba9d2c0bfa7030fb2",
+        "tu_6x6.svg": "b21b6d54dad0e575d858da8cedd39694e5c2a16fff4841812d840e6d9854a6ff"
+      },
+      "exceptions": [],
+      "studyCode": "U+E042",
+      "draftCandidates": []
+    },
+    "tz_a": {
+      "form": "tz_a",
+      "reading": "tz'a",
+      "status": "Confirmed",
+      "thompson": "T366",
+      "entered": "T366",
+      "sources": [
+        "Maya Corpus · ID 315 · 0366"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:06:09.734897Z",
+      "drawings": {
+        "tz_a_1.5x3.svg": "5154b9b6e22f25510193c15e23e74f70143566d11cd758d9a73861b311336e0a",
+        "tz_a_3x3.svg": "22dc9d94e93aadf57ccebf83a383bd3dedafb82ce066f1bd433318fd828db859",
+        "tz_a_3x6.svg": "3d70fe6820fb73417ad6bafad8ea6c345226cc09d36242fbb5887ac62f4dd459",
+        "tz_a_6x6.svg": "d152a9e24f859d44359fe501e6a0d6fbf25ed9a3ff6bf58fea3ad65491984b37"
+      },
+      "exceptions": [],
+      "studyCode": "U+E043",
+      "draftCandidates": []
+    },
+    "tz_i": {
+      "form": "tz_i",
+      "reading": "tz'i",
+      "status": "Confirmed",
+      "thompson": "T756ab",
+      "entered": "T756ab",
+      "sources": [
+        "Maya Corpus · ID 663 · 0756ab"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:07:10.933366Z",
+      "drawings": {
+        "tz_i_3x1.5.svg": "95c31874dca724e302cb6b3abaccc1cd15bc4628f0c671ebe73ac48d1fcf3b92",
+        "tz_i_3x3.svg": "0bb6d995f2a1738a97c13a00434eadca92ecf2cc0238396237308cc35a041636",
+        "tz_i_3x6.svg": "660437f1551f8698975dca54a10fa650fd7cd89087a3273fa01a83ef5d908de8",
+        "tz_i_6x3.svg": "e7f04c2366b2ca2c43e0d79e2ef825d51bd71eb9a60aa076bbde58ddd53dba4e",
+        "tz_i_6x6.svg": "a9dbfe8bf19723747222e9c4a87f54ccb9009d7515b12001731648a1b18e16f4"
+      },
+      "exceptions": [],
+      "studyCode": "U+E044",
+      "draftCandidates": []
+    },
+    "tz_o": {
+      "form": "tz_o",
+      "reading": "tz'o",
+      "status": "Confirmed",
+      "thompson": "T674",
+      "entered": "T674",
+      "sources": [
+        "Maya Corpus · ID 2429 · 0674"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:07:34.665049Z",
+      "drawings": {
+        "tz_o_1.5x3.svg": "e764722c36786d190db268ebf356a7955cc1657535ec950b3aa403165e24507d",
+        "tz_o_3x1.5.svg": "389a12f79e2ffb4d4bc901122a9e2a846c6a3bbdab18b5bf450aec149cf8462e",
+        "tz_o_3x3.svg": "635805d0475f47ea264dee91a240d6fe14cdce3d3e7c91432737b464807f7d69",
+        "tz_o_3x6.svg": "e5e737f881aef57ef95b5088578748bcee5319438babd2fa133491972486f183",
+        "tz_o_6x3.svg": "13e72d2352746fa567d2c78db0a72e617af7ccdfaa070f188ef02df97df0baab",
+        "tz_o_6x6.svg": "91d2b42c0d1567bb83614171f7c51af78c07c366ee394af440e99587c8979f2b"
+      },
+      "exceptions": [],
+      "studyCode": "U+E045",
+      "draftCandidates": []
+    },
+    "tz_u": {
+      "form": "tz_u",
+      "reading": "tz'u",
+      "status": "Confirmed",
+      "thompson": "T203a",
+      "entered": "T203a",
+      "sources": [
+        "Maya Corpus · ID 343 · 0203a"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:07:55.582282Z",
+      "drawings": {
+        "tz_u_1.5x3.svg": "a846bd95c5e4e1fe4561529ee92186da45e558b04ad07b97801d81135b956ce1",
+        "tz_u_3x3.svg": "5ebf613c14d1757e649de6ff859ea31361073319a53306ef18a35a181ab72296",
+        "tz_u_3x6.svg": "76cdcae62e4e3723014e74e6aea59b9d927beb89eb7f68e9d4e993951fae36c3",
+        "tz_u_6x6.svg": "45816a1df09b9b484ed5a05b5896cc197a4ab15a3de734458320b2e96572d64e"
+      },
+      "exceptions": [],
+      "studyCode": "U+E046",
+      "draftCandidates": []
+    },
+    "tza": {
+      "form": "tza",
+      "reading": "tza",
+      "status": "Confirmed",
+      "thompson": "T699",
+      "entered": "T699",
+      "sources": [
+        "Maya Corpus · ID 2437 · 0699"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:08:11.153093Z",
+      "drawings": {
+        "tza_3x1.5.svg": "cf060e9f8b302bdea15afe15f253c358be09fb6b23d4f3baa8c6e6da1bfa1e08",
+        "tza_3x3.svg": "eee15ed175e76daa08aa5bf4a0b2f4dcfd46cfd363a5c7e8ff6812af4ecd74a1",
+        "tza_6x3.svg": "11137bb72739293c8e8c7d1e940717b2f1ae92c46a182e073097ea4eb7fa2dc6",
+        "tza_6x6.svg": "13fb47c005febf25edc68af17b7c5787490e3488120624634dabad98604ee094"
+      },
+      "exceptions": [],
+      "studyCode": "U+E047",
+      "draftCandidates": []
+    },
+    "tzi": {
+      "form": "tzi",
+      "reading": "tzi",
+      "status": "Confirmed",
+      "thompson": "T507",
+      "entered": "T507",
+      "sources": [
+        "Maya Corpus · ID 2116 · 0507"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:08:50.664203Z",
+      "drawings": {
+        "tzi_1.5x3.svg": "b0a1616fdaf0126389845f2c28b24cc47060dcdd869f43000e5ef7d662639d4a",
+        "tzi_3x1.5.svg": "c0eabb67897652bf4b2061cf99902fb0130d8a07ba40bdd80946b9fb91fb0d44",
+        "tzi_3x6.svg": "5fa094bed4deed374452ca3d1c7114b70fe34744083e2a0b98b9937a67f4a51b",
+        "tzi_6x3.svg": "3890208d5a3510d61a1999c8b8756051d50d1428557a09b8bdb011cf39d51e34",
+        "tzi_6x6.svg": "6adf9ef5ff0b8219e3fd2347a42fea561a781b63bf21282db4029acadac350a1",
+        "tzi_x3.svg": "3f81ffe3a9852eb13227d83c12d373981151d165babef8cd687c8b3262163128"
+      },
+      "exceptions": [],
+      "studyCode": "U+E049",
+      "draftCandidates": []
+    },
+    "tzu": {
+      "form": "tzu",
+      "reading": "tzu",
+      "status": "Confirmed",
+      "thompson": "T559",
+      "entered": "T559",
+      "sources": [
+        "Tokovinine · Tokovinine_A_241 · T559"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:09:10.182404Z",
+      "drawings": {
+        "tzu_1.5x3.svg": "8d45f0973cca74ab15c68ae835a180defbfb43c55c1c57e20fffc9565a22e830",
+        "tzu_3x1.5.svg": "5e339a05245fcfeca38fe2a39440d3c4e92ce3daa74e24a2d5b3143ece0c60d7",
+        "tzu_3x3.svg": "7060ab34124b1c518aca8fbce1911dd5dfb38bd1254125bd3da3d4d8ad560748",
+        "tzu_3x6.svg": "a0f442fbafb15226d53b94f82cab312ed05d79786aba7dd838ed819208774f9b",
+        "tzu_6x3.svg": "c2ef3df61dd85bccbf25bcb8e8fa97b8c56366ad75003df6267f2d19167f823f",
+        "tzu_6x6.svg": "4518d680171cfee5bf86efed9a6c950fdd9ea0ce596af1c2e662be30581132f3"
+      },
+      "exceptions": [],
+      "studyCode": "U+E04A",
+      "draftCandidates": []
+    },
+    "wa": {
+      "form": "wa",
+      "reading": "wa",
+      "status": "Confirmed",
+      "thompson": "T774",
+      "entered": "T774",
+      "sources": [
+        "Maya Corpus · ID 1710 · 0774"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:14:18.229027Z",
+      "drawings": {
+        "wa_1.5x3.svg": "f51cd80ed929c6a205618fcee85211bfffba82851e837f10886e0ae434cbd018",
+        "wa_3x3.svg": "eeabda2698cfb517eea592fc340f498673ba3da87657f816f003a00aac7b9340",
+        "wa_3x6.svg": "6b407b1f721b22e7e181a892b5f2d6d7eccde4fcd3caf3bcb5174e8fcae7b18c",
+        "wa_6x6.svg": "448654dacf9f0c1420c37ede07ef9c25f040df04495f9d495c4a3652b2d585a2"
+      },
+      "exceptions": [],
+      "studyCode": "U+E04C",
+      "draftCandidates": [
+        "U+1565E"
+      ]
+    },
+    "we": {
+      "form": "we",
+      "reading": "we",
+      "status": "Confirmed",
+      "thompson": "T339",
+      "entered": "T339",
+      "sources": [
+        "Maya Corpus · ID 217 · 0339"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:14:30.844328Z",
+      "drawings": {
+        "we_3x1.5.svg": "cd23a938962399210987299e30c932d4ee3cd40c80d9d390fcfb1a932d8cdf7a",
+        "we_3x3.svg": "0a94bf9063ddcbdf487e637ea21e6b179621c72492d478c1ddd1ab732ac8d403",
+        "we_6x3.svg": "d0e2b12e84385c50d8346e45b2cc3fc4e9ce2003dda50d5b008bdfe4037eedd6",
+        "we_6x6.svg": "f324091537fe68e531ca2f951ce51da4e55f492261c0a319f89bd1f75b9bca79"
+      },
+      "exceptions": [],
+      "studyCode": "U+E04D",
+      "draftCandidates": []
+    },
+    "wi": {
+      "form": "wi",
+      "reading": "wi",
+      "status": "Confirmed",
+      "thompson": "T117",
+      "entered": "T117",
+      "sources": [
+        "Maya Corpus · ID 152 · 0117"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:14:50.944180Z",
+      "drawings": {
+        "wi_1.5x3.svg": "cb15ea8a78d67c3d4cd755ab40f987e4364b2a406b4e8cc89784e60054dd7688",
+        "wi_3x3.svg": "c11061e013a69f3e01d5cd891c86622458c081b82b219d3717250ab867f170ec",
+        "wi_3x6.svg": "e1e03d2c2dc9d758f5e62bd827495ffa54e2a47d3fd108e04dad60bd6ae87a4d",
+        "wi_6x6.svg": "eecedcb4d9e1cd9e21fff1bf6f3edf783ba3e7f0488a71b59a0a9c9fb192f27c"
+      },
+      "exceptions": [],
+      "studyCode": "U+E04E",
+      "draftCandidates": []
+    },
+    "xa": {
+      "form": "xa",
+      "reading": "xa",
+      "status": "Confirmed",
+      "thompson": "T114",
+      "entered": "T114",
+      "sources": [
+        "Tokovinine · Tokovinine_A_044 · T114"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:15:40.826903Z",
+      "drawings": {
+        "xa_1.5x3.svg": "e801bd065a564f50dcf006fbf6766d345dd3817df9ef8177f96138465e4e2ab5",
+        "xa_3x1.5.svg": "c7f7cd8fe3aceda40ee8474a13ce911ec8a1d4b4f13b16057c9077e58da55603",
+        "xa_3x3.svg": "0bfc68d6ff9d15bd516e16fbcf9f40b83fa9587673acc94f8069ad6c181c5092",
+        "xa_3x6.svg": "7d06fe72951b0cb84b8a347fe72e1e5812e13230664cda6638f10ed9a705df3d",
+        "xa_6x3.svg": "d09b555efb48095e0ff600e41bc770ef8c0766e09c003b388fc6b8ce1c0ba32e",
+        "xa_6x6.svg": "20e631fea7e1f84625ca2e1944765b87898e7cf0c413765ca4054cbc1ca5068d"
+      },
+      "exceptions": [],
+      "studyCode": "U+E050",
+      "draftCandidates": [
+        "U+1551E"
+      ]
+    },
+    "xi": {
+      "form": "xi",
+      "reading": "xi",
+      "status": "Confirmed",
+      "thompson": "T1046",
+      "entered": "T1046",
+      "sources": [
+        "Maya Corpus · ID 1389 · 1046"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:16:20.810167Z",
+      "drawings": {
+        "xi_1.5x3.svg": "4357af49ccfbe43589cc90423707d9365fa9188792c331e6ae21223f73d1d978",
+        "xi_3x1.5.svg": "f24a2fe146f450131304c991a3deccc66f816e2111b7f48c4d6c666035b20ad1",
+        "xi_3x3.svg": "5a46298a89c8adca32570b1c7a9f632eb8d71932a8e127adab12da07d048f682",
+        "xi_3x6.svg": "a0f5aae7156b7b5209c401424f5d249e45e7e61e5917f24991dc35cc4457fd8a",
+        "xi_6x3.svg": "8b2359120a6633df53e9225f9d1a03be55226b440cddb09f2fb77493ae5dae63",
+        "xi_6x6.svg": "5a18c38a169f3f6fe9ea853e87511d0df144865d79a185527600c10815c7a281"
+      },
+      "exceptions": [],
+      "studyCode": "U+E051",
+      "draftCandidates": []
+    },
+    "xo": {
+      "form": "xo",
+      "reading": "xo",
+      "status": "Confirmed",
+      "thompson": "T536",
+      "entered": "T536",
+      "sources": [
+        "Tokovinine · Tokovinine_A_218 · T536"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:16:27.462656Z",
+      "drawings": {
+        "xo_1.5x3.svg": "13db47ed76dcb169d4f05dc31478eecae80ec9aa631d7e35b8d9fcd23b60ba6b",
+        "xo_3x1.5.svg": "0f39df713f909730a6d9b6ef60bcfeb3b5a5fabd1195a461b3fcc669856151b7",
+        "xo_3x3.svg": "2833db7666b2c772e0fa0e4e75547fdf39c9fd3a8a4437c2e9b3c15d4c1a7f26",
+        "xo_3x6.svg": "ca1a3d5a2d264bd76e4f09c2279656313519f3abe788844ac45aa8e91a53c0b2",
+        "xo_6x3.svg": "8a0f8bda699f2a0bdb16712f994ae9b1a15b21ce88cab002c6ad342256b602b0",
+        "xo_6x6.svg": "537e5f1085351e3105b68ca63b079c8f1b00474a7440a8f35f3ef3ab598f1c24"
+      },
+      "exceptions": [],
+      "studyCode": "U+15529",
+      "draftCandidates": [
+        "U+15529"
+      ]
+    },
+    "ya": {
+      "form": "ya",
+      "reading": "ya",
+      "status": "Confirmed",
+      "thompson": "T126",
+      "entered": "T126",
+      "sources": [
+        "Tokovinine · Tokovinine_A_059 · T126"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:16:56.413134Z",
+      "drawings": {
+        "ya_1.5x3.svg": "91d8f2218de26ee971c97629b9b02774beea76fc7ed6ecbfad626e74470d9775",
+        "ya_3x3.svg": "5f291250661e938066f7fabfd2f03c19eb15828a10678e2a2607025f02a84954",
+        "ya_3x6.svg": "e2d24959a11b61289e5bf6771537676984792a4e5adc0c493b8b783affebefdb",
+        "ya_6x6.svg": "7cc432b5d64097df07776dd28ffc898aa726257da889d8bed294f27764b0f8f9"
+      },
+      "exceptions": [],
+      "studyCode": "U+E054",
+      "draftCandidates": []
+    },
+    "ye": {
+      "form": "ye",
+      "reading": "ye",
+      "status": "Confirmed",
+      "thompson": "T710",
+      "entered": "T710",
+      "sources": [
+        "Tokovinine · Tokovinine_A_297 · T710"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:17:08.013659Z",
+      "drawings": {
+        "ye_1.5x3.svg": "ae5f05086603078f03a0e29e610706684102ce9390f1d64ecbb504850855d6e5",
+        "ye_3x1.5.svg": "e849e68be1001f7bd92f92281fc2e04985bd7d769ff6611f579e393ed422223d",
+        "ye_3x3.svg": "85cd22abb0c57d6a4d6c5a7c0a8eefa32159a37256c1f1e78aa7df025e8ba7b3",
+        "ye_3x6.svg": "01b3fd0edc7c8bacf7bcbd51562053bb293ee8204925b8dcf72afd3a6c715303",
+        "ye_6x3.svg": "a79210ba6a9c547339fa644c5dac31be545e98a1e9f070c52ff9995aaf4d090d",
+        "ye_6x6.svg": "108c8f7a4bffd87d2fcbbcf0b20d59e4109778a4e8c3acbccdc2f61ddafcf977"
+      },
+      "exceptions": [],
+      "studyCode": "U+E055",
+      "draftCandidates": []
+    },
+    "yi": {
+      "form": "yi",
+      "reading": "yi",
+      "status": "Confirmed",
+      "thompson": "T18",
+      "entered": "T18",
+      "sources": [
+        "Maya Corpus · ID 62 · 0018"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:18:23.393362Z",
+      "drawings": {
+        "yi_3x1.5.svg": "792c41627eb11bb6ed38e4ff28e3b8db03e2cca2939cebf520335c792fc81fee",
+        "yi_3x3.svg": "3d1e6437ceb6f2b5457f136f3f587d33532f982220c4e0f216d432667c6ce6dd",
+        "yi_6x3.svg": "ff996623f64c78085d9d1db7a4a5f3156605d36f7ec64dfda5b83bb8b0aaff46",
+        "yi_6x6.svg": "846f308aee7d444bb1b27e4c6acdd497668751722ce38503ea1e4245362ec835"
+      },
+      "exceptions": [],
+      "studyCode": "U+E056",
+      "draftCandidates": [
+        "U+1564F"
+      ]
+    },
+    "yo": {
+      "form": "yo",
+      "reading": "yo",
+      "status": "Confirmed",
+      "thompson": "T115",
+      "entered": "T115",
+      "sources": [
+        "Maya Corpus · ID 166 · 0115"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:19:14.891756Z",
+      "drawings": {
+        "yo_1.5x3.svg": "8d0e7deb9ca5cb196d238336043519e22821cb89e1c67168bc0a5e7292c7947f",
+        "yo_3x3.svg": "b0e8568e0cffd36cb31b1341c259bb84b462cf1e330e4f95cf7b07e4bd345d59",
+        "yo_3x6.svg": "a823d0dd056dcc133e66c718fa9d9289a0792b6a0fbf4df45bc90d09f1ffb5ca",
+        "yo_6x6.svg": "6897f4f44d8f150998f801cb8f1ef5c174e6df6303a104d65384ca16b08649ab"
+      },
+      "exceptions": [],
+      "studyCode": "U+E057",
+      "draftCandidates": []
+    },
+    "yu": {
+      "form": "yu",
+      "reading": "yu",
+      "status": "Confirmed",
+      "thompson": "T61",
+      "entered": "T61",
+      "sources": [
+        "Maya Corpus · ID 1927 · 0061"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:19:45.609864Z",
+      "drawings": {
+        "yu_1.5x3.svg": "468cc3810aa5adf7cb7814754394f9a7298cf1056697de0e9e21ac0d9f6d7b79",
+        "yu_3x3.svg": "1f733d7c48de4d6c064ad70063f34edafa4d9c569ab7281c179e2db69e291bc1",
+        "yu_3x6.svg": "a750ee60c093523cbb532b9c6e04fb95e2350157739f193d667eefe70f7d6788",
+        "yu_6x6.svg": "18d9e3cd21c0848574918cfc25123518567f83a8113c33dcb6cbc1cb90f86997"
+      },
+      "exceptions": [],
+      "studyCode": "U+E058",
+      "draftCandidates": [
+        "U+156D4"
+      ]
+    },
+    "a": {
+      "form": "a",
+      "reading": "a",
+      "status": "Confirmed",
+      "thompson": "T743",
+      "entered": "T743",
+      "sources": [
+        "Carter · Carter_T743 · T743"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:20:42.774943Z",
+      "drawings": {
+        "a_1.5x3.svg": "f7169ff6c7357b0a3abd959f3ffe4ec2644ce7ad71ddce5420e6c66bd343a7c7",
+        "a_3x3.svg": "e2b5239c451b0a4b3864599de80595f6cfd489ea686f32c8958c694bc5b0b36d",
+        "a_3x6.svg": "c4845eae7982dec1d39e96850d298658ff2019ac2f20ec1afd1793a7f6371f5b",
+        "a_6x6.svg": "1dd16716836a60871dae82ad3ceac8fc4770202ee23e4fe3cfcb21aafaaadcb3"
+      },
+      "exceptions": [],
+      "studyCode": "U+E000",
+      "draftCandidates": [
+        "U+15642"
+      ]
+    },
+    "ba": {
+      "form": "ba",
+      "reading": "ba",
+      "status": "Confirmed",
+      "thompson": "T501",
+      "entered": "T501",
+      "sources": [
+        "Carter · Carter_T501 · T501"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:21:34.245134Z",
+      "drawings": {
+        "b_a_1.5x3.svg": "c37b3f6637f993ba6b1d76d2be1aa7b8c5acd6f2a3ad78f1d9aa51508cf704ea",
+        "b_a_3x1.5.svg": "3c4425b936f2ab4dc52f4ba254039aea769c5082ae9939b867115ec7ae336201",
+        "b_a_3x3.svg": "3ebbaf5f613a368ddcb4c50865b5588d32685f59a18e149338f2123551ead690",
+        "b_a_3x6.svg": "d4eb2a184567c9be023e3da15b1b270fd4de000ba408b5233b186507f014e50c",
+        "b_a_6x3.svg": "eaf4e19e196b6ce91e884b7c98044951a2c06796051c9184a043b2f5a01ea444",
+        "b_a_6x6.svg": "9985a16b3a24eba84c80e38d95822c298da174d9248f9857cc51812510804862"
+      },
+      "exceptions": [],
+      "studyCode": "U+E001",
+      "draftCandidates": []
+    },
+    "bi": {
+      "form": "bi",
+      "reading": "bi",
+      "status": "Confirmed",
+      "thompson": "T585",
+      "entered": "T585",
+      "sources": [
+        "Tokovinine · Tokovinine_A_153 · T585"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:21:54.427026Z",
+      "drawings": {
+        "b_i_1.5x3.svg": "8a6e91da302e13599f1c47e4d1f68043a02f954c90fa8fbd9d92373bef8dfcf6",
+        "b_i_3x1.5.svg": "af38b8d6290b87c9ef12d2fbffb0ee7e113f19a06980c3519a84f5a301c2c390",
+        "b_i_3x3.svg": "5fd65d061b3da416718be5d2ee5906cb1e6a7f0957d5003443c489acc2127bca",
+        "b_i_3x6.svg": "74780d58c4d77c35721bad687289ee3c4e5057ef774a1ee7cdcfeeb7f9b1efb3",
+        "b_i_6x3.svg": "4cc7749a6250d73e624fb2a43025822aec57871fb1bbf7a6b7f94ff2e723e525",
+        "b_i_6x6.svg": "038909c2d928d7f8894b3058ab69dd5935a62202a8ac384c616e487ec6a594d7"
+      },
+      "exceptions": [],
+      "studyCode": "U+E003",
+      "draftCandidates": []
+    },
+    "bo": {
+      "form": "bo",
+      "reading": "bo",
+      "status": "Confirmed",
+      "thompson": "T519",
+      "entered": "T519",
+      "sources": [
+        "Tokovinine · Tokovinine_A_196 · T519"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:22:04.027144Z",
+      "drawings": {
+        "b_o_1.5x3.svg": "323673c11dc5fbef3c20ca8d53b44333cffe9f0f1da3b9ea927d9930dee59f1c",
+        "b_o_3x1.5.svg": "8874d30bdcf78aa47b7e7ae07d4d27ca39089c5342e25da73cf59291f920c634",
+        "b_o_3x3.svg": "8b5897b454e6882e5d95e20680b3ba1fa9440d3f47b2490b7514431ae15ea919",
+        "b_o_3x6.svg": "5acc6751acdb33b41650ac82f2b5fe418e63b7954cfdb41ed7a21c7946260638",
+        "b_o_6x3.svg": "3debfcbe72daea67afb54fe7463eb8044cd6f6b68e467129c9c071ac5cead33a",
+        "b_o_6x6.svg": "c3444179e2f32aea4f4fc2bfc20cd7d69ec6e244197fa74e7978d31e0b1b64b4"
+      },
+      "exceptions": [],
+      "studyCode": "U+E004",
+      "draftCandidates": []
+    },
+    "bu": {
+      "form": "bu",
+      "reading": "bu",
+      "status": "Confirmed",
+      "thompson": "T21",
+      "entered": "T21",
+      "sources": [
+        "Carter · Carter_T21 · T21"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:22:33.543151Z",
+      "drawings": {
+        "b_u_1.5x3.svg": "b3a186d845589129732d738f133478326592c36b2b9fc9fd2e470cc5111dd35e",
+        "b_u_3x1.5.svg": "29842c931dc7e59e3d689ba2b20d7ae78116b7d4dddb9809bbbeae8ac4c56f4e",
+        "b_u_3x3.svg": "988a5ac3098e1fc7ed452dc8d8ba5268201d86bf8bb4033ea79c9d748fc2dd36",
+        "b_u_3x6.svg": "a09a5c0147547f5c996a37ab54269af3d7e39655ec4433408f37f4c5e68cf089",
+        "b_u_6x3.svg": "95b167b7ead7f5147e060636c45541be44bebea4c61741b364ed6042f2d74331",
+        "b_u_6x6.svg": "9487d364edb6d8bc3791168ec5117503fa244c1f62039c103ff5bc1a38ca53e6"
+      },
+      "exceptions": [],
+      "studyCode": "U+15534",
+      "draftCandidates": [
+        "U+15534"
+      ]
+    },
+    "ch_a": {
+      "form": "ch_a",
+      "reading": "ch'a",
+      "status": "Confirmed",
+      "thompson": "T93",
+      "entered": "T93",
+      "sources": [
+        "Tokovinine · Tokovinine_A_280 · T93"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:22:42.192793Z",
+      "drawings": {
+        "ch_a_1.5x3.svg": "94dcd99ac077d59f9382b03a9549028f88a381ebe54d050445de4f16da164445",
+        "ch_a_3x3.svg": "47719fcceb80baa87f288e1510c1803518bbfbcbd6c5e576615e4c27577eb33b",
+        "ch_a_3x6.svg": "84b4f8865967c2040a86d0e388d7f9ce78b15204de489b8666c1aff71fd33c48",
+        "ch_a_6x6.svg": "b3e88bc401a9d79d62115f3fcd62ef784badfe3ba247adac3ec01ad010c6e4ff"
+      },
+      "exceptions": [],
+      "studyCode": "U+E006",
+      "draftCandidates": [
+        "U+1569A"
+      ]
+    },
+    "ch_o": {
+      "form": "ch_o",
+      "reading": "ch'o",
+      "status": "Confirmed",
+      "thompson": "T758a",
+      "entered": "T758a",
+      "sources": [
+        "Maya Corpus · ID 549 · 0758a"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:23:05.992596Z",
+      "drawings": {
+        "ch_o_3x1.5.svg": "0d0126e1f432c9b0d62090e80c30078fd40dbbacab670b8a0cf664de4bc100c7",
+        "ch_o_3x3.svg": "56a18dea347814d7bf80eae7ddb9dec8eb8efc9b75dc96f22d5be55f7341dedc",
+        "ch_o_6x3.svg": "d62f4f7e6ad8da4a30cde23033bed568cf753062ad79bf662d809bef157ee83d",
+        "ch_o_6x6.svg": "16d8531376ade77bccc549002d7925111f58c5dd0a9636a752a786910839ba55"
+      },
+      "exceptions": [],
+      "studyCode": "U+E007",
+      "draftCandidates": []
+    },
+    "cha": {
+      "form": "cha",
+      "reading": "cha",
+      "status": "Confirmed",
+      "thompson": "T135",
+      "entered": "T135",
+      "sources": [
+        "Tokovinine · Tokovinine_A_113 · T135"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:23:22.724556Z",
+      "drawings": {
+        "cha_1.5x3.svg": "d5b5f5d1cbb3e94789c918509b136a44323157f298428cb38769b43fb0cf08a2",
+        "cha_3x3.svg": "d97fe6b04ebc87223e837f1eeababad86bb28862b4aa1a5d1820a2d5eb7238f3",
+        "cha_3x6.svg": "9049ae32eee92a38fdf483c8c7cace30d54ee21cec0b3c409356a0dbc36c7890",
+        "cha_6x6.svg": "a8d20d0f9016ad2fded2d129c7358c23555984282a563b58244997a760664d99"
+      },
+      "exceptions": [],
+      "studyCode": "U+E008",
+      "draftCandidates": []
+    },
+    "che": {
+      "form": "che",
+      "reading": "che",
+      "status": "Confirmed",
+      "thompson": "T145",
+      "entered": "T145",
+      "sources": [
+        "Tokovinine · Tokovinine_A_062 · T145"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:24:30.572814Z",
+      "drawings": {
+        "che_1.5x3.svg": "8a3496049a262e591c6d332b0574deda14a8a7fa173c0fa2f1168c5599d0cae1",
+        "che_3x3.svg": "de3f39662be79fe0aebaeb2763a8bd8f6e545b8346bb8318c00255b7bd0ec8dc",
+        "che_3x6.svg": "3aa4bb06ec363c1f58a9879d1f12ec77434b8bcc1d08f42dd57cbec2e8e4677b",
+        "che_6x6.svg": "6d1c26a3f29d47f68b938fc8d9304e6f7b871653037de37fb8443caea16ad48b"
+      },
+      "exceptions": [],
+      "studyCode": "U+E009",
+      "draftCandidates": [
+        "U+1550E",
+        "U+156D7"
+      ]
+    },
+    "chi": {
+      "form": "chi",
+      "reading": "chi",
+      "status": "Confirmed",
+      "thompson": "T671",
+      "entered": "T671",
+      "sources": [
+        "Tokovinine · Tokovinine_A_293 · T671"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:24:39.022525Z",
+      "drawings": {
+        "chi_1.5x3.svg": "2955497b4680316d84c40c245bc2ac36c56908be5d2ba6d702581e9d637b7f05",
+        "chi_3x1.5.svg": "56a65bd00094d586779887dda0f9ad6b4fd7bf134415b749e4c09220a5067240",
+        "chi_3x3.svg": "2eea0c9cf6726abae96a5160ebf660491b7115c303e724f7fbeb4cc3c00bec93",
+        "chi_3x6.svg": "1f34d538f74d4efe84e1513d32e596e75041356fb6135dead5ebe7380249e01f",
+        "chi_6x3.svg": "8c97847a0204bb697ac9854c2e595452c1215f2dc0bad2597c71c2b62fa753ee",
+        "chi_6x6.svg": "07d94ed0c1046715082625d2135b7b3f4f3790422071579873dc83a6e2c8df84"
+      },
+      "exceptions": [],
+      "studyCode": "U+15595",
+      "draftCandidates": [
+        "U+15595"
+      ]
+    },
+    "cho": {
+      "form": "cho",
+      "reading": "cho",
+      "status": "Confirmed",
+      "thompson": "T590b",
+      "entered": "T590b",
+      "sources": [
+        "Maya Corpus · ID 878 · 0590b"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:25:20.989259Z",
+      "drawings": {
+        "cho_3x1.5.svg": "016cb70d34b7594a6b64a80e413ce7b5fc737a9b573b7c053b24fbb619233208",
+        "cho_3x3.svg": "18ca44ad8e02732496db6ef40db5913f043ec570da027dd39bb306080b1ca86b",
+        "cho_6x3.svg": "9968de16c1422a7f60aad12fcdef2c10117fed430054864b6e03d6a20aef347d",
+        "cho_6x6.svg": "f1325958f51ebe7b696c9c991f833c196b1629f26a202670ceb7137ea55dbe59"
+      },
+      "exceptions": [],
+      "studyCode": "U+E00B",
+      "draftCandidates": []
+    },
+    "chu": {
+      "form": "chu",
+      "reading": "chu",
+      "status": "Confirmed",
+      "thompson": "T601",
+      "entered": "T601",
+      "sources": [
+        "Carter · Carter_T601 · T601"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:25:57.455555Z",
+      "drawings": {
+        "chu_1.5x3.svg": "3c352005a3138e2e60c32c42161e83ec5610fa0e8f405448337150f491c63228",
+        "chu_3x1.5.svg": "07ffa7dac74b11e725cf94f08fbbc3c1249e4c98c8d6e4dac94cbbab4bd4f49e",
+        "chu_3x3.svg": "64fa5f7887b0c5e414e9bb73dba74f6c1f6898fd1cf61901c82ad7787e0433f5",
+        "chu_3x6.svg": "75871b727fba1af135b8727eaf6c2f318a5304ebcb9a487bcb835add919f421b",
+        "chu_6x3.svg": "3705940e2643fd649d7fb29d0822b9de7d35ec441622a67a4194bfdae7aca7f0",
+        "chu_6x6.svg": "193cda50481789c251ad52c7b3422e7162dfff3d55cc9f8c8ba7d04f7d7b4390"
+      },
+      "exceptions": [],
+      "studyCode": "U+E00C",
+      "draftCandidates": []
+    },
+    "e": {
+      "form": "e",
+      "reading": "e",
+      "status": "Confirmed",
+      "thompson": "T542a",
+      "entered": "T542a",
+      "sources": [
+        "Tokovinine · Tokovinine_A_155 · T542a"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:26:44.557502Z",
+      "drawings": {
+        "e_1.5x3.svg": "4066780184d4cd62202d322f8937606cbfb3c8694ba1f8eea486a05a6527c901",
+        "e_3x3.svg": "75e716d0bb7b72915a48ff6ade8c1a2ef3ca34ad95d70009cb3b88ce73a7dc49",
+        "e_3x6.svg": "9e42ff7a158f4e614d4760a4ed8190e249d334fa0620633acd0493d40e18142d",
+        "e_6x6.svg": "d0ae518eb840b7447f93c760cdbeda2b44eba0d48a71509b61293e3d01213d50"
+      },
+      "exceptions": [],
+      "studyCode": "U+E00D",
+      "draftCandidates": []
+    },
+    "ha": {
+      "form": "ha",
+      "reading": "ha",
+      "status": "Confirmed",
+      "thompson": "T1042",
+      "entered": "T1042",
+      "sources": [
+        "Maya Corpus · ID 1410 · 1042"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:27:09.604905Z",
+      "drawings": {
+        "ha_1.5x3.svg": "6c041b97b51aa8b4ef991403e774fa65374f1975377aae73e2417f72a81b6063",
+        "ha_3x1.5.svg": "0ce801d493b23b0f90c7a1873792b121f6101f4f5c9ea7c8aed7b8624631bab3",
+        "ha_3x3.svg": "08b67c96b9991ddad9b5c50011854a30ca3147dec4b20c45b41267856fd546a3",
+        "ha_3x6.svg": "f7ecc28d2c474b11d8c6394203b53c2b5bfbd928e76bee0d5236f7ea0a4ccc40",
+        "ha_6x3.svg": "e7b6b91feeae853ee10da493d14fd578cf5c1784367b0fe26cb4c44944135da9",
+        "ha_6x6.svg": "9cc5471f702d99d270aef68912c63cb55d51c51786552f13c533fc2b2c9628b5"
+      },
+      "exceptions": [],
+      "studyCode": "U+E00E",
+      "draftCandidates": []
+    },
+    "he": {
+      "form": "he",
+      "reading": "he",
+      "status": "Confirmed",
+      "thompson": "T574",
+      "entered": "T574",
+      "sources": [
+        "Maya Corpus · ID 2237 · 0574"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:27:32.204715Z",
+      "drawings": {
+        "he_3x1.5.svg": "7aea9baee5d8ccbd1822246ed6333406ef33ea023245795eecb4e276d6f29b09",
+        "he_3x3.svg": "b1f00663dea06f8a0be47cf1da2a691dbc3d4eb7fc1990137b5eca8f96d6e7fc",
+        "he_6x3.svg": "94dcdcb9652f896a6c27591de4794d3346a40ec68478e7584ea37f1e539d544b",
+        "he_6x6.svg": "4aa1173b799f0c2ad41eb8adeeadb629b19afede723b1aca69d9a37ae96942e7"
+      },
+      "exceptions": [],
+      "studyCode": "U+E00F",
+      "draftCandidates": []
+    },
+    "ho": {
+      "form": "ho",
+      "reading": "ho",
+      "status": "Confirmed",
+      "thompson": "T1009b",
+      "entered": "T1009b",
+      "sources": [
+        "Maya Corpus · ID 1519 · 1009b"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:28:28.887260Z",
+      "drawings": {
+        "ho_1.5x3.svg": "c21a5c992cf6769c4dafd815b67f7acbc0f8cab472a445c282ffbcbc24413ae1",
+        "ho_3x1.5.svg": "a0a882b0200fb5c83ac7af1742aca7189fe2be8c26a4e1296085d9d3ba35ce27",
+        "ho_3x3.svg": "4d4f7537d6355933d80074972944346f1149de5bf21db54fff3d58c81dff0157",
+        "ho_3x6.svg": "d16f352b6e3605a1d0d664bc680c641406490864366d5de79b9372226ae37924",
+        "ho_6x3.svg": "7a6d7d7488611e22460f9ef26f3b5b7e1d3f75dfbfa56cd55f1d692ec9548a8e",
+        "ho_6x6.svg": "6a897492545dec3008a222b81a0793239fb8638e1e9e86c472734d593f246ea5"
+      },
+      "exceptions": [],
+      "studyCode": "U+E011",
+      "draftCandidates": []
+    },
+    "i": {
+      "form": "i",
+      "reading": "i",
+      "status": "Confirmed",
+      "thompson": "T679",
+      "entered": "T679",
+      "sources": [
+        "Tokovinine · Tokovinine_A_193 · T679"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:29:03.150314Z",
+      "drawings": {
+        "i_1.5x3.svg": "3cd3adee1727ffa90e43aa32fcd0bcb6c74734eb3c83c2e8cf652f59b0a97b04",
+        "i_3x1.5.svg": "6982f640f7d2bd493d93c0e6a9e0e94e40ef78c52479326e7e72fb5d37bf44a0",
+        "i_3x3.svg": "d0dc5578f4a6db90a5f5b681cc7f31fc46d1c3e8523164af89c3fd74afef5edf",
+        "i_3x6.svg": "4410961a0495ab73fdc4f33e4530c72b16f283494840ece0aec5050f378b3a9a",
+        "i_6x3.svg": "413ad2c244cb3ed3656bb40bf69137d8d5078e310ca9c1d4b4298d9725ba9c8a",
+        "i_6x6.svg": "6004ed33f8b2ebb5a1d7245106f0c1073efec1ceab006dae6bfe0a67d66d09a1"
+      },
+      "exceptions": [],
+      "studyCode": "U+15550",
+      "draftCandidates": [
+        "U+15550"
+      ]
+    },
+    "ja": {
+      "form": "ja",
+      "reading": "ja",
+      "status": "Confirmed",
+      "thompson": "T683",
+      "entered": "T683",
+      "sources": [
+        "Tokovinine · Tokovinine_A_209 · T683"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:29:20.522640Z",
+      "drawings": {
+        "ja_1.5x3.svg": "7335351c766a955387c592ac7925297483de55f96c4026e9765cf268d28b2821",
+        "ja_3x3.svg": "e7f94285a56162e0758399b2a9164c1cd34142eba0cd74851e31c1fe3d434234",
+        "ja_3x6.svg": "8719ba40302db77da9445db539fd2a459a5eb266da6eb160fce7bde05291f65d",
+        "ja_6x6.svg": "30d95d5c771397ea452bd32735becdf1b9dc2eac405a7228041b8d9c6cce11b6"
+      },
+      "exceptions": [],
+      "studyCode": "U+E014",
+      "draftCandidates": [
+        "U+1553B",
+        "U+1553C"
+      ]
+    },
+    "ji": {
+      "form": "ji",
+      "reading": "ji",
+      "status": "Confirmed",
+      "thompson": "T136",
+      "entered": "T136",
+      "sources": [
+        "Tokovinine · Tokovinine_A_124 · T136"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:30:56.886273Z",
+      "drawings": {
+        "ji_3x1.5.svg": "f01cdb925733d8593e44bae138bdba1a65b4d1d65b82026936bc83ebce81671e",
+        "ji_6x3.svg": "4a315584bca45769947ec8aecaf765cfde922540f53de3cf976347c656f6d126"
+      },
+      "exceptions": [],
+      "studyCode": "U+1550C",
+      "draftCandidates": [
+        "U+1550C"
+      ]
+    },
+    "jo": {
+      "form": "jo",
+      "reading": "jo",
+      "status": "Confirmed",
+      "thompson": "T607",
+      "entered": "T607",
+      "sources": [
+        "Tokovinine · Tokovinine_A_174 · T607"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:32:07.187117Z",
+      "drawings": {
+        "jo_1.5x3.svg": "bb1f6607b9f4f4fc41c775f798504bbdafe184220de4817d1f04a85dfc1719c6",
+        "jo_3x3.svg": "c1a49a3734ada7e5d12b896c897336a0cf38268363d2472133a1568557ac5275",
+        "jo_3x6.svg": "ea9f61c78b4a1b6fc88d5b9d0b0098e0d57d324fc90ab6e2401fe484f3aaa9e2",
+        "jo_6x6.svg": "49cbae301b23bdcd9a61df933b2672f7032903786dc23e3d9aceffc4d6289e5f"
+      },
+      "exceptions": [],
+      "studyCode": "U+E017",
+      "draftCandidates": []
+    },
+    "ju": {
+      "form": "ju",
+      "reading": "ju",
+      "status": "Confirmed",
+      "thompson": "T266a",
+      "entered": "T266a",
+      "sources": [
+        "Maya Corpus · ID 110 · 0266a"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:32:57.751056Z",
+      "drawings": {
+        "ju_1.5x3.svg": "4f4815ca0609a9b89b553ede3fa6c927ef8dcdc140377b40b160d6d451dfc2f3",
+        "ju_3x3.svg": "b0ae3c803a8855c48560be455a120cffa34bd8366182148a767a77a73da01d69",
+        "ju_3x6.svg": "8367c91798428e492f1ac276c59c709825c77fdafab7d66d2251b12d3fe8940d",
+        "ju_6x6.svg": "f689135477b99a2b3cd85c9c0f5bd179bf26bdcc33cd52c8a7d67d2b4eeb0b65"
+      },
+      "exceptions": [],
+      "studyCode": "U+E018",
+      "draftCandidates": []
+    },
+    "k_a": {
+      "form": "k_a",
+      "reading": "k'a",
+      "status": "Confirmed",
+      "thompson": "T669b",
+      "entered": "T669b",
+      "sources": [
+        "Maya Corpus · ID 1014 · 0669b"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:34:22.467027Z",
+      "drawings": {
+        "k_a_1.5x3.svg": "a873e849f1927f300907755a21dca264391da6f86ef7f5af5095c50c59e7cc3d",
+        "k_a_3x1.5.svg": "db47cfcbcf1924714916d6b91923b1488afad36ce6a30d279815e8bf7eb37d7e",
+        "k_a_3x3.svg": "a83d86939faa9adb174fe666c3701d21cf0677084e884230ed4e77f0d986ca50",
+        "k_a_3x6.svg": "cfbf85ab26cfdc653c7c00eb65aa9d445aec1df3086e9fe883cbcd1e4d769056",
+        "k_a_6x3.svg": "116584df930a466253d8a81d8363c75582aec0667b81ac8a2193449b5ec1f0e0",
+        "k_a_6x6.svg": "5776f7bf9c3ea541d5015aa0cb7604c8f2f39cbebc593c9a6ce2691c6f3c24cd"
+      },
+      "exceptions": [],
+      "studyCode": "U+E019",
+      "draftCandidates": []
+    },
+    "k_e": {
+      "form": "k_e",
+      "reading": "k'e",
+      "status": "Confirmed",
+      "thompson": "T197",
+      "entered": "T197",
+      "sources": [
+        "Maya Corpus · ID 2397 · 0197"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:34:36.749934Z",
+      "drawings": {
+        "k_e_1.5x3.svg": "986c465811d1bc1a5583e25aa0ca52e97a13f71e480b369213771e294c24ee8a",
+        "k_e_3x1.5.svg": "d0dddbb53699919039cd667599a89af14acf82b070aba99f467ec86a6bec0185",
+        "k_e_3x3.svg": "0640e6d94e67e267762464e17d1f6efdc45b14006d51fe99d2985b92465b3ea8",
+        "k_e_3x6.svg": "495b4894a614302df0c7566f26698605f5411ea919c1f85b0f81e8469262a340",
+        "k_e_6x3.svg": "ddd8872f3ef6df6a898d8205b33125b24fa26bbcefb313000b575ef94d6eea3e",
+        "k_e_6x6.svg": "e996ca1493b78f7f80c5aef92b8b047fdfbdbc67c6e982dd8bf71382bd20f8d2"
+      },
+      "exceptions": [],
+      "studyCode": "U+E01A",
+      "draftCandidates": []
+    },
+    "k_i": {
+      "form": "k_i",
+      "reading": "k'i",
+      "status": "Confirmed",
+      "thompson": "T77",
+      "entered": "T77",
+      "sources": [
+        "Maya Corpus · ID 810 · 0077"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:35:12.201046Z",
+      "drawings": {
+        "k_i_3x1.5.svg": "e8fe217c7e6af4d5c3429c59083c310565796aa6575820d7cce833fbd35b3352",
+        "k_i_3x3.svg": "5208499f6581ccd368b05a22ea4abf314c21b5084effaf8cab33c72ff0140e98",
+        "k_i_6x3.svg": "483e7dea96b068b3c9d6dbf849eb6a8237f588816428c10faf6996c345ec05cb",
+        "k_i_6x6.svg": "e3ad88c8252e2a3fd2034b26d9461702ab834bbba278e4e44994aff9f789d5f7"
+      },
+      "exceptions": [],
+      "studyCode": "U+E01B",
+      "draftCandidates": []
+    },
+    "k_o": {
+      "form": "k_o",
+      "reading": "k'o",
+      "status": "Confirmed",
+      "thompson": "T174",
+      "entered": "T174",
+      "sources": [
+        "Maya Corpus · ID 1976 · 0174"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:35:44.983775Z",
+      "drawings": {
+        "k_o_1.5x3.svg": "1feddb1d5d20b87f1b86d3b3d722615b84f8e505bd9d17c794c529ea3fa8b022",
+        "k_o_3x1.5.svg": "e94c616c45cb0987f86069658d4a2e3064aec6006b822b31b2a79b65e7bb01f6",
+        "k_o_3x3.svg": "e90159ea4af6238a11f373fdfc9d009ba9faa2e2fcb2c2f8df0f60bf6afd7080",
+        "k_o_3x6.svg": "8f449e92a5ad656375e0fdafc89e13deffffeae75434fbc440047526303165dc",
+        "k_o_6x3.svg": "ec824036c3c84e3bd2a4c1b2414a0a15766e124971d6c6c0bd4df02de14da76e",
+        "k_o_6x6.svg": "7df790f2f3080c5450f0af0c1691abb3a1114c8f58a16929177efca55292301a"
+      },
+      "exceptions": [],
+      "studyCode": "U+E01C",
+      "draftCandidates": [
+        "U+155A8"
+      ]
+    },
+    "k_u": {
+      "form": "k_u",
+      "reading": "k'u",
+      "status": "Confirmed",
+      "thompson": "T604",
+      "entered": "T604",
+      "sources": [
+        "Tokovinine · Tokovinine_A_279 · T604"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:36:01.919270Z",
+      "drawings": {
+        "k_u_3x1.5.svg": "b9397729b767632ea82a24a9f875d7cfbec267c8dead1c3827d80aa829ca1f1b",
+        "k_u_3x3.svg": "52a1189510ec7cd18c6bd9b0cc1f81e1e2c920cf843e336e5d6ffbfcb215ae71",
+        "k_u_6x3.svg": "a7364b9d47e2f4179828b53f4550363f50479948d1ae75631023998d78119a0d",
+        "k_u_6x6.svg": "96f234c9ea972360ffd3363b820f4453f5f9dddae5fc4f7d24e7520be4001eb9"
+      },
+      "exceptions": [],
+      "studyCode": "U+1562D",
+      "draftCandidates": [
+        "U+1562D"
+      ]
+    },
+    "ka": {
+      "form": "ka",
+      "reading": "ka",
+      "status": "Confirmed",
+      "thompson": "T25",
+      "entered": "T25",
+      "sources": [
+        "Tokovinine · Tokovinine_A_048 · T25"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:36:10.551795Z",
+      "drawings": {
+        "ka_1.5x3.svg": "54e46fd278725556bd9e2ebaec7b22bea35e546136aceebbdfe4ad2305fd982f",
+        "ka_3x6.svg": "1dfbf02fada6d0d1e6a4213e00c7e3a6ebec78ee2852a15abc1ddb829ad3e49d"
+      },
+      "exceptions": [],
+      "studyCode": "U+15504",
+      "draftCandidates": [
+        "U+15504"
+      ]
+    },
+    "ka_square": {
+      "form": "ka_square",
+      "reading": "ka",
+      "status": "Confirmed",
+      "thompson": "T738",
+      "entered": "T738",
+      "sources": [
+        "Maya Corpus · ID 336 · 0738"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:37:15.368245Z",
+      "drawings": {
+        "ka_3x3.svg": "44d8ba5f0cadd54cd79c4a4d7430581229af8f882cf82f844e92feb9ed440fee",
+        "ka_6x6.svg": "1cfb57aa5a367de874dc36475dce82a219928a5fd02c305e8dbf95bd752dd7ab"
+      },
+      "exceptions": [],
+      "studyCode": "U+E01E",
+      "draftCandidates": [
+        "U+15504"
+      ]
+    },
+    "ke": {
+      "form": "ke",
+      "reading": "ke",
+      "status": "Confirmed",
+      "thompson": "T220",
+      "entered": "T220",
+      "sources": [
+        "Tokovinine · Tokovinine_A_295 · T220"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:37:22.215193Z",
+      "drawings": {
+        "ke_1.5x3.svg": "394c24c2b34ffc61c9811024f3c0bd96ae869ad181c41bc0e65e1042b99b4aa1",
+        "ke_3x3.svg": "239ec3b9b1a48cfcf19c928a4ce54ab4df9e20895ececb1796fd468e23ceb4c0",
+        "ke_3x6.svg": "beffd8ace489ffda16203398d526541c1895f412c028575c4e9bff0252d34f43",
+        "ke_6x6.svg": "66c76004f722421e3cb5865fb04468677a731e59fac88a9e7ff3b0b303962db7"
+      },
+      "exceptions": [],
+      "studyCode": "U+E01F",
+      "draftCandidates": [
+        "U+155A8"
+      ]
+    },
+    "ki": {
+      "form": "ki",
+      "reading": "ki",
+      "status": "Confirmed",
+      "thompson": "T102",
+      "entered": "T102",
+      "sources": [
+        "Tokovinine · Tokovinine_A_022 · T102"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:39:14.681627Z",
+      "drawings": {
+        "ki_1.5x3.svg": "1a7dbddc75144c797e39265d93cb4d5217cb62e5d6f0c54e6bdb02b6b7379c12",
+        "ki_3x1.5.svg": "b6875aba41e74b548c6b1baf6457098577116250096ff0d703ab94de5a1ef4b0",
+        "ki_3x3.svg": "35c103eb452913a59f0a867b41e0e0bfa98e265ea458e1739711d2317c4356a9",
+        "ki_3x6.svg": "833712765e87b3405f28baba01f1acd20e4bff5684c79d72d4026e5e136a8cdd",
+        "ki_6x3.svg": "12b476ba237a5f09a45e5fa836524c8db17a6b87fdd8a8068aab01f6fe25adf8",
+        "ki_6x6.svg": "863f449bdbda19a630c9df598d0c5a509f09d0d1cb5661521c802db3738c72e9"
+      },
+      "exceptions": [],
+      "studyCode": "U+15697",
+      "draftCandidates": [
+        "U+15697"
+      ]
+    },
+    "lu": {
+      "form": "lu",
+      "reading": "lu",
+      "status": "Confirmed",
+      "thompson": "T568c",
+      "entered": "T568c",
+      "sources": [
+        "Maya Corpus · ID 2227 · 0568c"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:41:03.748679Z",
+      "drawings": {
+        "lu_1.5x3.svg": "737bcb98cb5efae46db227719f22e1cb1e688be24207ba2c13c4ee30dc2db57d",
+        "lu_3x3.svg": "efb12fe51dc0c057cc78049b15065afddd5d1b4fbfffcdc3d9297fba789f90bf",
+        "lu_3x6.svg": "a0ffaf17c5abaea84827fee2d17478602e6bb9c94c1536d16de5ca1790752d17",
+        "lu_6x6.svg": "72b3e6a088a181b1d6870381c233cbb92a014649d5d539e7dd38d18998130df4"
+      },
+      "exceptions": [],
+      "studyCode": "U+E027",
+      "draftCandidates": []
+    },
+    "ne": {
+      "form": "ne",
+      "reading": "ne",
+      "status": "Confirmed",
+      "thompson": "T198",
+      "entered": "T198",
+      "sources": [
+        "Maya Corpus · ID 258 · 0198"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:42:40.829615Z",
+      "drawings": {
+        "ne_1.5x3.svg": "c3607e8fdfa984294ca55b3a1bea9be023174c9263c6abd070ef495629ba6386",
+        "ne_3x3.svg": "67b6c68e68c6cfac4daa24e3431d99c23b5aaa67bb57a683331a2d0f84c791b9",
+        "ne_3x6.svg": "d035228a6fade14de0202c3fe9a3394fec04402ae442c7b83bf882fd3f6487e5",
+        "ne_6x6.svg": "6677e073d1bf7dd39814b4fc94894d613e8e77fef95ef283493942c465959155"
+      },
+      "exceptions": [],
+      "studyCode": "U+E02E",
+      "draftCandidates": []
+    },
+    "ni": {
+      "form": "ni",
+      "reading": "ni",
+      "status": "Confirmed",
+      "thompson": "T116",
+      "entered": "T116",
+      "sources": [
+        "Maya Corpus · ID 155 · 0116"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:43:02.264045Z",
+      "drawings": {
+        "ni_1.5x3.svg": "02f9fa19282614b10d9f882b218c2de9a6b894e74b4c8a284236001f356c5d8c",
+        "ni_3x3.svg": "81f91e2bc904ae025e88535ebd762dc1ddeb15c9468b8bc8751818cce1abef97",
+        "ni_3x6.svg": "614e5ca428ec0c88cb27e8ae9c775902673d88d8d8ede77fc51722906c7c20df",
+        "ni_6x6.svg": "612e8610c973ac253218fabb1c9c0719fdf11046f142b4c588a388361dd3d7de"
+      },
+      "exceptions": [],
+      "studyCode": "U+E02F",
+      "draftCandidates": []
+    },
+    "no": {
+      "form": "no",
+      "reading": "no",
+      "status": "Confirmed",
+      "thompson": "T134",
+      "entered": "T134",
+      "sources": [
+        "Maya Corpus · ID 1994 · 0134"
+      ],
+      "notes": "",
+      "reviewer": "",
+      "updated": "2026-12-20T22:43:28.996460Z",
+      "drawings": {
+        "no_1.5x3.svg": "f77289fa9b9d5eac18c9879a1239923809914ef32a1c15d1eead6a661fe71f37",
+        "no_3x1.5.svg": "8cfa8ff2643243856e799b4b6b422dfa7636e16d39bf370b04f15378032a6cf7",
+        "no_3x3.svg": "ffc925646cd3810fab86a3d6abcaeaa8b40d5cfd244cb65a7a4f911483179117",
+        "no_3x6.svg": "aca4501475c389ea2fffaae4f202e9e919894f72aace62c11cec6c5549bbce0c",
+        "no_6x3.svg": "0c401e59a26a55afceba97fc99ea6f4a68c82485f052cc6e6c48a704e2f079f0",
+        "no_6x6.svg": "a632819acb7a8c492df6ea45769e9637da0785cb447c6df0921b3a1241c86449"
+      },
+      "exceptions": [],
+      "studyCode": "U+E030",
+      "draftCandidates": []
+    }
+  }
+}

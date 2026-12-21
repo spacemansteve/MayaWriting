@@ -71,7 +71,8 @@ def score(path, got):
 
 def verify(edition, art):
     folder = root / edition
-    (font,) = folder.glob("Maya*.ttf")
+    family = {"study": "Maya Witten", "r4": "Maya Witten R4"}[edition]
+    font = folder / (family.replace(" ", "") + ".ttf")
     from assembly.check import check as check_assembly
     check_assembly(folder, font, {})
     data = json.loads((folder / "witten.json").read_text())
@@ -81,6 +82,12 @@ def verify(edition, art):
     for p in (font, folder / "source.ttf"):
         ots.sanitize(str(p), check=True)
     tt = TTFont(font, checkChecksums=2)
+    assert tt["name"].getDebugName(1) == tt["name"].getDebugName(4) == family
+    assert tt["name"].getDebugName(6) == font.stem
+    em = tt["head"].unitsPerEm
+    assert em == (850 if edition == "study" else 1000)
+    assert tt["hhea"].ascent - tt["hhea"].descent == em
+    top = 2 * (tt["hhea"].ascent - 600)
     cmap = tt.getBestCmap()
     ids = {s["id"]: s["cp"] for s in data["signs"]}
     assert set(cmap) == {s["cp"] for s in signs} | set(range(0x1D2E0, 0x1D2F4)) | set(
@@ -125,7 +132,8 @@ def verify(edition, art):
         block = "".join(chr(cp) for cp in (ids["ba"], CP["hj"], ids["la"], CP["vj"], ids["ma"]))
         assert [g.split(".")[0] for g in check(block)] == ["ba", "la", "ma"]
         boxes = [tuple(map(round, cell["box"])) for cell in layout(block, data)]
-        assert boxes == [(0, 0, 171, 600), (171, 400, 429, 200), (171, 0, 429, 400)]
+        assert not data.get("quadrats"), "Unexpected sign-specific layout"
+        assert boxes == [(0, 0, 300, 600), (300, 300, 300, 300), (300, 0, 300, 300)]
         render(font, block, 500).save(root / "balama.png")
     samples = []
     for s in signs + [
@@ -147,10 +155,10 @@ def verify(edition, art):
         batch = samples[i : i + 6]
         text = "".join(x[1] for x in batch)
         check(text, len(batch) * 600)
-        img = render(font, text, 2000)
-        assert img.size == (1200 * len(batch), 2000)
+        img = render(font, text, 2 * em)
+        assert img.size == (1200 * len(batch), 2 * em)
         for j, (f, _, w, h) in enumerate(batch):
-            got = img.crop((j * 1200, 400, j * 1200 + w * 2, 400 + h * 2))
+            got = img.crop((j * 1200, top, j * 1200 + w * 2, top + h * 2))
             scores[f] = score(art / f, got)
     if edition == "study":
         assert set(scores) == set(catalog["sha256"])

@@ -25,14 +25,26 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y libharfbuzz-bin
-      - name: Build and verify
+      - name: Build and verify fonts and Unicode Explorer
         run: |
           python -m pip install -r requirements-art.txt
           python -m pip install --no-deps vendor/MayaOpenType
           ./test_witten.sh
           ./test_syllabary.sh
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '25.7.0'
+          package-manager-cache: false
+      - name: Build and test the editor
+        working-directory: notebook
+        run: |
+          npm ci
+          npx playwright install --with-deps chrome webkit
+          npm run test:ci
+      - name: Collect font release files
+        run: |
           mkdir dist
-          cp build/witten/MayaWitten.ttf build/syllabary/{Study.html,index.csv,balama.png,study/MayaWittenStudy.ttf,r4/MayaWittenR4.ttf} dist/
+          cp build/witten/MayaWittenPilot.ttf build/syllabary/{UnicodeExplorer.html,index.csv,balama.png,study/MayaWitten.ttf,r4/MayaWittenR4.ttf} dist/
       - name: Publish initial private release after tests
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.event.repository.private
         env:

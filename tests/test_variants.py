@@ -37,12 +37,14 @@ def pilot(tmp_path_factory):
     return (
         root,
         json.loads((root / "witten.json").read_text()),
-        TTFont(root / "MayaWitten.ttf"),
+        TTFont(root / "MayaWittenPilot.ttf"),
     )
 
 
 def test_inventory(pilot):
     root, data, tt = pilot
+    assert tt["name"].getDebugName(1) == "Maya Witten Pilot"
+    assert tt["name"].getDebugName(6) == "MayaWittenPilot"
     assert len(data["drawings"]) == 50
     assert set(tt.getBestCmap()) == set(CP.values()) | {
         32,
@@ -69,12 +71,12 @@ def test_inventory(pilot):
             gs[name].draw(pen)
             assert pen.value < 0
     compile_font(root / "source.ttf", root / "witten.json", root / "rebuild.ttf")
-    assert (root / "rebuild.ttf").read_bytes() == (root / "MayaWitten.ttf").read_bytes()
+    assert (root / "rebuild.ttf").read_bytes() == (root / "MayaWittenPilot.ttf").read_bytes()
 
 
 def test_real_layout(pilot):
     root, data, tt = pilot
-    font = hb.Font(hb.Face((root / "MayaWitten.ttf").read_bytes()))
+    font = hb.Font(hb.Face((root / "MayaWittenPilot.ttf").read_bytes()))
 
     def check(cps, names):
         text = "".join(map(chr, cps))

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Pakal Notebook · Keyboard guide</title>
+  <style>
+    @page {
+      size: Letter;
+      margin: 0.7in;
+    }
+    body {
+      max-width: 44em;
+      margin: 2em auto;
+      padding: 0 1em;
+      font: 15px/1.34 system-ui;
+      color: #1c3933;
+    }
+    h1,
+    h2 {
+      font: 28px Georgia;
+      margin: 0 0 8px;
+    }
+    h2 {
+      font-size: 20px;
+      color: #863b27;
+      margin-top: 17px;
+    }
+    p {
+      margin: 6px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      border-bottom: 1px solid #d6dfdb;
+      padding: 5px 0;
+      vertical-align: top;
+    }
+    td:first-child {
+      width: 34%;
+    }
+    code,
+    kbd {
+      font: 600 0.96em monospace;
+      color: #803722;
+    }
+    @media print {
+      body {
+        font-size: 10.8pt;
+        margin: 0;
+        padding: 0;
+      }
+    }
+  </style>
+  <h1>Pakal Notebook · Keyboard guide</h1>
+  <p>
+    Type <em>The name is written </em>with a trailing space. Press
+    <kbd>Ctrl Shift Y</kbd> to switch to Maya, type <code>ba|la_ma</code>, press
+    Space, switch back and type a period. Use Control even on a Mac. The
+    shortcut can be changed at the bottom of the palette.
+  </p>
+  <h2>Build a block</h2>
+  <table>
+    <tr>
+      <td><code>ba</code> · <code>ch’a</code> · <code>tz'i</code></td>
+      <td>
+        Type readings without pauses. Both apostrophe styles work. Enter
+        numerals as 0–19.
+      </td>
+    </tr>
+    <tr>
+      <td><code>_</code> horizontal · <code>|</code> vertical</td>
+      <td>
+        Stacking binds first. <code>ba|la_ma</code> stacks ba over la on the
+        left. <code>ba_la|ma</code> stacks la over ma on the right.
+      </td>
+    </tr>
+    <tr>
+      <td><code>(ba_la)|ma</code></td>
+      <td>
+        Group ba and la above ma. Use parentheses to keep a subtree together.
+      </td>
+    </tr>
+    <tr>
+      <td><code>balama</code> · <code>ba_lama</code></td>
+      <td>
+        Assisted fills missing joins. Explicit requires each join. Use ↑ or ↓ to
+        preview alternatives, Enter to pin, then Space to commit. Recompose
+        releases the pin.
+      </td>
+    </tr>
+    <tr>
+      <td><code>:1 :2 :3</code> · <code>/1 /2 /3 /m</code></td>
+      <td>
+        Weight after a sign or group. Rotate a sign 90°, 180°, 270° or mirror
+        it. Try <code>ba:1_la</code> or <code>bu/m</code>. Search for <code>controls</code> in the palette for all modifiers, including red, damage and mirrored rotations.
+      </td>
+    </tr>
+    <tr>
+      <td><code>ka#2</code> · Tab / Shift Tab</td>
+      <td>
+        Pick a second form or cycle when alternatives are active. The distinct
+        forms are ka, je and ji. The font has one form of ba.
+      </td>
+    </tr>
+    <tr>
+      <td><code>?</code> · <code>TUUN</code> · <code>CHIIT</code></td>
+      <td>
+        Search by reading, number or available gloss. Enter chooses the first
+        available result. TUUN shares ku and CHIIT shares lo. AJAW, insertion
+        <code>@</code> and ligature <code>+</code> have no codes in this font.
+      </td>
+    </tr>
+  </table>
+  <h2>Finish or correct</h2>
+  <table>
+    <tr>
+      <td>Space or Enter</td>
+      <td>
+        Commit and stay in Maya. Space adds no separator. Use Shift+Space for a
+        literal space. Enter with no draft starts a paragraph.
+      </td>
+    </tr>
+    <tr>
+      <td>Backspace · Escape</td>
+      <td>
+        Erase pending letters, then step back. Escape dismisses candidates
+        first, then cancels. Switching to Latin commits only complete input.
+      </td>
+    </tr>
+    <tr>
+      <td>Enter on a selected block</td>
+      <td>
+        Reopen it. Press → twice to select the second sign, type
+        <code>li</code> and Apply. Use ← to start from the end. Double-click
+        also opens a block.
+      </td>
+    </tr>
+    <tr>
+      <td>⌘Z / Ctrl Z · Shift to redo</td>
+      <td>
+        Undo draft steps during composition. After Apply, undo the entire edit
+        at once. Use Inspect for IDs and code points.
+      </td>
+    </tr>
+  </table>
+  <p>
+    <strong>Paste as Maya notation</strong> previews one typed expression. Ordinary
+    paste keeps prose and encoded Maya. Save the editable JSON to preserve signs
+    and controls.
+  </p>
+</html>

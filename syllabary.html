@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Maya Witten · Syllabary</title>
+<title>Unicode Explorer</title>
 <style>
 @font-face{font-family:Witten;src:url(data:font/ttf;base64,@@FONT@@)}
 *{box-sizing:border-box}body{margin:0;background:#f6f3ea;color:#143f3d;font:15px/1.5 system-ui}main{max-width:1320px;margin:auto;padding:32px 4%}
@@ -122,10 +122,14 @@ button:disabled{cursor:default;opacity:.55}
 #measurements li{display:grid;grid-template-columns:1fr 1.3fr 1.4fr;gap:4px;border-top:1px solid #ddd;padding:6px;font-size:14px;align-items:center}
 #measurements code{overflow-wrap:anywhere;font-size:12px}
 @media(max-width:720px){#layoutData:not([hidden]){display:block}#geometry{max-width:210px;display:block;margin:auto}#measurements li{grid-template-columns:1fr 1fr}#measurements code{grid-column:1/-1}}
+#composition h1{font-size:25px;letter-spacing:-.5px}
+#composition .toolbar{justify-content:flex-start}
+#composition #preset{flex:1 1 130px}
+@media(max-width:600px){#composition h1{width:100%}#composition .toolbar{justify-content:center}}
 </style>
 <main><section id="composition" aria-label="Glyph composition">
-<div class="toolbar"><select id="preset" aria-label="Load example"></select><button title="Remove the last sign or control" id="undo">Undo</button><button title="Clear the whole line" id="clear">Clear</button><button title="Copy the underlying characters" id="copy">Copy text</button></div>
-<div id="line" dir="ltr"></div><strong id="tokens"></strong><div id="hex"></div>
+<div class="toolbar"><h1>Unicode Explorer</h1><select id="preset" aria-label="Load example"></select><button title="Remove the last sign or control" id="undo">Undo</button><button title="Clear the whole line" id="clear">Clear</button><button title="Copy the underlying characters" id="copy">Copy text</button></div>
+<div id="line" dir="ltr"></div><strong id="tokens"></strong><div id="hex" aria-label="Unicode code points"></div>
 <div id="feedback" role="status"></div><div id="bottom"><span id="privateCount">@@PRIVATE@@</span><div id="status" role="status"></div></div>
 <details id="inspector"><summary>Layout inspector · 6 × 6 grid</summary>
 <p id="emptyLayout"></p>
@@ -142,7 +146,7 @@ button:disabled{cursor:default;opacity:.55}
 <div id="results" hidden><button id="prev" title="Previous results" aria-label="Previous results">‹</button><button id="next" title="Next results" aria-label="Next results">›</button></div></div></div>
 <div id="pages" role="group" aria-label="Choose vowel or numbers"></div>
 <div class="tools"><input type="search" id="query" placeholder="Search all signs" aria-label="Search all signs">
-<select id="scope" aria-label="Filter"><option value="all">All forms</option><option value="r4">R4 signs</option><option value="reviewed">Reviewed nine</option><option value="private">Private only</option></select></div>
+<select id="scope" aria-label="Filter"><option value="all">All forms</option><option value="r4">R4 signs</option><option value="reviewed">Reviewed nine</option><option value="matched">Thompson matches</option><option value="private">Private only</option></select></div>
 <div id="grid"></div>
 <details><summary>Sign details and alternate sizes</summary>
 <div id="info"></div><div id="forms"></div></details>
@@ -153,21 +157,21 @@ button:disabled{cursor:default;opacity:.55}
 <div id="extra"><p class="wide">After a sign, choose up to one transform, then color, damage and compression in that order. Triangles indicate unmatched controls.</p></div></details>
 <details><summary>Damage</summary><div id="masks"></div></details>
 </section></div>
-<p>Drawings by Tommy Witten · Private codes are local to this Study font. R4 assignments are provisional.</p>
+<p>Drawings by Tommy Witten · Private codes are local to this font. R4 assignments are provisional.</p>
 <small>HarfBuzz · fixed specimen</small><img id="sample" src="@@SAMPLE@@" alt="Eight example blocks"><p>These examples demonstrate layout. They carry no translation. The square and narrow forms of ka, je and ji have separate entries to preserve different artwork. Size previews show the original SVGs. Select one to try its composition context.</p>
 <section>
-<h2>How the Study font divides a block</h2>
+<h2>How the font divides a block</h2>
+<p>Compare the signs and controls below the preview with their Unicode code points. The proposed horizontal joiner (<code>hj</code>) places signs side by side. The vertical joiner (<code>vj</code>) stacks them. Try both and open the layout inspector to see how the font arranges the block.</p>
 <p>Each syllabic sign fills its allotted space with a 2% margin on each side. The font uses the closest available drawing and adjusts its width and height independently. Numerals keep their proportions.</p>
 <p>By default, signs have equal weight. For example, a sign on the left and two stacked on the right normally get equal-width columns, with the right column split evenly. For a two-part join, choose Weight 1, 2 or 3 after either sign or closed group. The default is 3. Try <code>bu C1 hj (bu vj bu)</code> for a quarter-width left column. Add Weight 2 after End ) to give the columns one third and two thirds. A weight inside the brackets changes the split within that group.</p>
-<p><strong>One hard-coded exception · ba-la-ma</strong> (quadrat 301). In <code>ba hj la vj ma</code>, <strong>ba</strong> gets 171 of the block’s 600 units of width. The remaining 429 units hold <strong>la</strong> above <strong>ma</strong>, with heights of 200 and 400 units. No compression controls are present in the text.</p>
-<p>An outline previews a missing sign. Dashed borders indicate an open group. Copy text includes only entered characters. Compare the grouped and ungrouped bu presets with the inspector open. To see the default split, try <code>a hj la vj ma</code>. Adding a weight after ba switches to the regular proportional layout.</p>
+<p>An outline previews a missing sign. Dashed borders indicate an open group. Copy text includes only entered characters. Compare the grouped and ungrouped bu presets with the inspector open.</p>
 </section>
 </main>
 <script>
 const records=@@ITEMS@@, controls=@@CP@@, presets=@@EXAMPLES@@, contexts=@@CONTEXTS@@;
 const el=id=>document.getElementById(id),byId=new Map(records.map(s=>[s.id,s])), hex=cp=>'U+'+cp.toString(16).toUpperCase().padStart(4,'0');
 const code=id=>byId.get(id)?.cp??controls[id];
-const title={private:'Private',reviewed:'R4 reviewed',pilot:'R4 pilot',number:'Numeral'};
+const title={private:'Private',reviewed:'R4 reviewed',matched:'R4 match',pilot:'R4 pilot',number:'Numeral'};
 const ops=new Map();
 let tokens=[];
 @@EDITOR@@
@@ -199,7 +203,7 @@ if(last){
 }
 function show(item){
 el('forms').dataset.sign=item.id;
-const note=item.evidence?' · '+item.evidence.pallan+' · '+item.evidence.thompson+' · R4 p. '+item.evidence.page:'';
+const note=item.evidence?' · '+item.evidence.pallan+' · '+item.evidence.thompson+' · R4 p. '+item.evidence.page:item.reviewT?' · '+item.reviewT:'';
 el('info').textContent=item.label+' · '+hex(item.cp)+' · '+title[item.status]+note+' — '+item.note;
 el('forms').replaceChildren();
 for(const [size,url] of Object.entries(item.images)){
@@ -229,7 +233,9 @@ function search(start=0){
   const items=records.filter(item=>{
     if(!global)return page==='Numbers'?item.status==='number':item.reading.endsWith(page);
     if(mode!=='all'&&mode!==item.status&&!(mode==='r4'&&item.evidence))return false;
-    return (item.label+' '+hex(item.cp)+' '+(item.evidence?.thompson||'')).toLowerCase().includes(q);
+    const number=item.reviewT||item.evidence?.thompson||'';
+    if(/^t[0-9]+[a-z]*$/.test(q))return [number,item.evidence?.thompson||''].some(t=>t.toLowerCase().replace(/^t0*/,'t')===q.replace(/^t0*/,'t'));
+    return (item.label+' '+hex(item.cp)+' '+number).toLowerCase().includes(q);
   });
   if(!global&&page!=='Numbers')items.sort((a,b)=>onset(a)-onset(b));
   const end=Math.min(items.length,start+20);
@@ -242,8 +248,8 @@ function search(start=0){
     const b=document.createElement('button'),g=document.createElement('span'),tag=document.createElement('span');
     b.className=item.status;b.dataset.key=item.id;
     g.className='glyph';g.textContent=String.fromCodePoint(item.cp);g.setAttribute('aria-hidden','true');
-    tag.className='tag';tag.textContent=title[item.status];
-    b.append(g,item.label,tag);b.title='Add '+item.label+' · '+hex(item.cp)+(item.status==='private'?' · Local code for this Study font only':'');
+    tag.className='tag';tag.textContent=title[item.status]+(item.reviewT?' · '+item.reviewT:'');
+    b.append(g,item.label,tag);b.title='Add '+item.label+' · '+hex(item.cp)+(item.status==='private'?' · Local code for this font only':'');
     b.onclick=()=>add(item.id);grid.append(b);
   }
   el('count').textContent=items.length>20?(start+1)+'–'+end+' of '+items.length:items.length+(items.length===1?' entry':' entries');

@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "profile": "witten-study-r4-v5",
+  "name": "Escritura maya",
+  "font": {
+    "name": "MayaWitten.ttf",
+    "digest": "3a6b4c49bed51c6613330192bba7a172f34769b08f8559538de044ef17e28a34"
+  },
+  "settings": {
+    "paper": "Letter",
+    "margin": 0.8,
+    "scale": 2,
+    "fixed": null,
+    "ink": "#202725",
+    "rise": 0
+  },
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "leading": null,
+          "gap": null,
+          "narrow": false,
+          "level": 1
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Escritura maya"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null,
+          "leading": null,
+          "gap": null,
+          "narrow": false
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Observa el bloque "
+          },
+          {
+            "type": "mayaBlock",
+            "attrs": {
+              "raw": "𕛰𕛱𕙐",
+              "contextPt": 14,
+              "sizePt": null,
+              "scale": null,
+              "baselineEm": null,
+              "color": "#863b27"
+            }
+          },
+          {
+            "type": "text",
+            "text": " y compáralo con el ejemplo de abajo."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": "center",
+          "leading": null,
+          "gap": null,
+          "narrow": false
+        },
+        "content": [
+          {
+            "type": "mayaBlock",
+            "attrs": {
+              "raw": "𕛰𕛱𕙐",
+              "contextPt": 14,
+              "sizePt": 60,
+              "scale": null,
+              "baselineEm": null,
+              "color": null
+            }
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": "center",
+          "leading": null,
+          "gap": null,
+          "narrow": false
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "ba-la-ma"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": "center",
+          "leading": null,
+          "gap": null,
+          "narrow": false
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "jaguar"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "attrs": {
+          "textAlign": null,
+          "leading": null,
+          "gap": null,
+          "narrow": false,
+          "level": 2
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Notas"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null,
+          "leading": null,
+          "gap": null,
+          "narrow": false
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "¿Qué detalles se distinguen mejor al ampliar el bloque?"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null,
+          "leading": null,
+          "gap": null,
+          "narrow": false
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Which details are easier to see in the larger block?"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null,
+          "leading": null,
+          "gap": null,
+          "narrow": false
+        }
+      }
+    ]
+  }
+}

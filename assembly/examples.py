@@ -18,7 +18,7 @@ examples = {
     "Six above one": "BS bu hj tu hj ku hj pu hj mu hj lu ES vj na",
     "Two stacked on the left": "BS ka vj ka_square ES hj chi",
     "Adjacent blocks": "bu hj tu na vj ku",
-    "balama · 301": "ba hj la vj ma",
+    "balama": "ba hj la vj ma",
     "Rotation, color and damage": "xo r90 cm hj bu d4",
     "Numerals": "num19 vj xo space num1 hj ku",
 }

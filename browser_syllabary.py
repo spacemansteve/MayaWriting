@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path('build/syllabary/Study.html')
+p=Path('build/syllabary/UnicodeExplorer.html')
 script="""<script>
 document.fonts.ready.then(async()=>{
 try {
@@ -9,9 +9,10 @@ const span=document.createElement('span');span.style.font='100px Witten';documen
 const pageButtons=[...el('pages').children];
 const visible=()=>[...el('grid').children].map(b=>b.dataset.key);
 const seen=new Set();
-expect(el('line').textContent===String.fromCodePoint(0xe001,0x156f0,0xe023,0x156f1,0xe028),'balama');
+expect(el('line').textContent===String.fromCodePoint(0xe001,0x156f0,0xe023,0x156f1,0x15650),'balama');
+expect(JSON.stringify(snapshot.blocks[0].boxes)===JSON.stringify([[0,0,300,600],[300,300,300,300],[300,0,300,300]]),'equal split for balama');
 span.textContent=el('line').textContent;
-expect(Math.abs(span.getBoundingClientRect().width-60)<.1,'balama width');
+expect(Math.abs(span.getBoundingClientRect().width-100*600/850)<.1,'balama width');
 expect(el('composition').contains(el('line')),'separate preview');
 expect(el('palette').nextElementSibling===el('layout'),'panel order');
 expect(document.querySelectorAll('#layout details:not([open])').length===2,'closed sections');
@@ -38,15 +39,15 @@ expect(seen.size===112,'coverage');
 if(innerWidth>860&&innerHeight>=720)expect(lowest<=innerHeight,'palette overflow '+lowest);
 for(let item of records){
 pageButtons.find(b=>b.textContent===(item.status==='number'?'Numbers':item.reading.at(-1))).click();
-for(let cp of [0x15559,0xe000,0x1D2E1])for(let join of [0x156f0,0x156f1]){
+for(let cp of [0x15559,0xe001,0x1D2E1])for(let join of [0x156f0,0x156f1]){
 span.textContent=String.fromCodePoint(item.cp,join,cp);
-expect(Math.abs(span.getBoundingClientRect().width-60)<.1,item.id);widths++}
+expect(Math.abs(span.getBoundingClientRect().width-100*600/850)<.1,item.id);widths++}
 el('clear').click()
 document.querySelector('button[data-key="'+item.id+'"]').click()
 expect(el('line').textContent===String.fromCodePoint(item.cp),'button '+item.id)
 expect(el('privateCount').textContent.startsWith(privateTotal+' sign'),'font count')
 for(let btn of el('forms').children){
-btn.click();expect(el('forms').dataset.sign===item.id,'preview changed');span.textContent=el('line').textContent;forced++;expect(Math.abs(span.getBoundingClientRect().width-60)<.1,item.id+'slot')}
+btn.click();expect(el('forms').dataset.sign===item.id,'preview changed');span.textContent=el('line').textContent;forced++;expect(Math.abs(span.getBoundingClientRect().width-100*600/850)<.1,item.id+'slot')}
 }
 expect(forced===443,'preview count');
 expect(document.documentElement.scrollWidth<=innerWidth,'horizontal overflow');
@@ -61,6 +62,8 @@ el('scope').value='private';el('scope').dispatchEvent(new Event('change'));
 const paged=new Set(visible());
 for(let i=1;i<Math.ceil(privateTotal/20);i++){el('next').click();visible().forEach(k=>paged.add(k))}
 expect(paged.size===privateTotal&&el('next').disabled,'pagination');
+el('scope').value='matched';el('scope').dispatchEvent(new Event('change'));expect(visible().includes('cha')&&visible().length===20,'Thompson matches')
+el('next').click();expect(visible().length===7&&el('next').disabled,'last Thompson match')
 el('scope').value='reviewed';el('scope').dispatchEvent(new Event('change'));expect(el('grid').childElementCount===9,'filter')
 el('query').value="k’u";el('query').dispatchEvent(new Event('input'));expect(el('grid').childElementCount===1,'query')
 for(let k of el('preset').options){el('preset').value=k.value;el('preset').dispatchEvent(new Event('change'));expect(!el('line').textContent.includes(String.fromCharCode(0)),'NUL')}
@@ -92,7 +95,7 @@ expect(el('measurements').textContent.includes('4.5 × 3 at (1.5, 3)'),'weighted
 tryLine('bu C1 hj BS bu vj bu ES C2');
 expect(el('measurements').textContent.includes('4 × 3 at (2, 3)'),'both weights');
 tryLine('ba hj la vj ma');
-expect(el('measurements').textContent.includes('1.71 × 6'),'special layout');
+expect(el('measurements').textContent.includes('3 × 6 at (0, 0)'),'standard left column');
 tryLine('bu hj tu na vj ku');
 expect(el('whichBlock').options.length===2,'adjacent blocks');
 tryLine('BS bu hj');

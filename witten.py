@@ -36,14 +36,8 @@ def build(art_dir, output, edition="pilot"):
     spec = json.loads(
         (SPEC / ("witten.json" if edition == "pilot" else "syllabary.json")).read_text()
     )
-    family = {"pilot": FAMILY, "r4": "Maya Witten R4", "study": "Maya Witten Study"}[
-        edition
-    ]
-    destination = {
-        "pilot": "MayaWitten",
-        "r4": "MayaWittenR4",
-        "study": "MayaWittenStudy",
-    }[edition]
+    family = {"pilot": FAMILY, "r4": "Maya Witten R4", "study": "Maya Witten"}[edition]
+    destination = family.replace(" ", "")
     if spec["profile"] != PROFILE["revision"]:
         raise ValueError("Recheck sign decisions for this revision")
     art_dir = Path(art_dir).resolve()
@@ -138,14 +132,22 @@ def build(art_dir, output, edition="pilot"):
                 drawings=drawings,
                 ligatures={},
                 insertions={},
-                # Ancient Maya App quadrat 301, in bottom-left font coordinates.
-                quadrats={"ba/la/ma": [[0, 0, 171, 600], [171, 400, 429, 200],
-                                       [171, 0, 429, 400]]} if edition == "study" else {},
             ),
             indent=2,
         )
     )
-    compile_font(source, metadata, output / (destination + ".ttf"))
+    target = output / (destination + ".ttf")
+    compile_font(source, metadata, target)
+    if edition == "study":
+        # Keep the compiler's 600-unit grid and placement tables intact.
+        # 588 units of ink / 850 em units closely matches Georgia's 1419/2048.
+        with TTFont(target, recalcTimestamp=False) as study:
+            study["head"].unitsPerEm = 850
+            hhea, os2 = study["hhea"], study["OS/2"]
+            hhea.ascent = os2.sTypoAscender = os2.usWinAscent = 725
+            hhea.descent = os2.sTypoDescender = -125
+            os2.usWinDescent = 125
+            study.save(target)
 
 
 if __name__ == "__main__":

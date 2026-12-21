@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Pakal Notebook · Guía del teclado</title>
+  <style>
+    @page {
+      size: Letter;
+      margin: 0.7in;
+    }
+    body {
+      max-width: 44em;
+      margin: 2em auto;
+      padding: 0 1em;
+      font: 15px/1.34 system-ui;
+      color: #1c3933;
+    }
+    h1,
+    h2 {
+      font: 28px Georgia;
+      margin: 0 0 8px;
+    }
+    h2 {
+      font-size: 20px;
+      color: #863b27;
+      margin-top: 17px;
+    }
+    p {
+      margin: 6px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      border-bottom: 1px solid #d6dfdb;
+      padding: 5px 0;
+      vertical-align: top;
+    }
+    td:first-child {
+      width: 34%;
+    }
+    code,
+    kbd {
+      font: 600 0.96em monospace;
+      color: #803722;
+    }
+    @media print {
+      body {
+        font-size: 10.8pt;
+        margin: 0;
+        padding: 0;
+      }
+    }
+  </style>
+  <h1>Pakal Notebook · Guía del teclado</h1>
+  <p>
+    Escribe <em>El nombre se escribe</em> y añade un espacio. Pulsa
+    <kbd>Ctrl Mayús Y</kbd> para pasar al modo maya. Escribe
+    <code>ba|la_ma</code>, pulsa Espacio, vuelve al modo latino y escribe un
+    punto. Usa Control también en Mac. Puedes cambiar el atajo al pie de la
+    paleta.
+  </p>
+  <h2>Componer un bloque</h2>
+  <table>
+    <tr>
+      <td><code>ba · ch’a · tz'i</code></td>
+      <td>
+        Escribe las lecturas seguidas. Se admiten los dos tipos de apóstrofo.
+        Introduce números del 0 al 19.
+      </td>
+    </tr>
+    <tr>
+      <td><code>_</code> horizontal · <code>|</code> vertical</td>
+      <td>
+        La unión vertical tiene prioridad. En <code>ba|la_ma</code>, ba queda
+        sobre la a la izquierda. En <code>ba_la|ma</code>, la queda sobre ma a
+        la derecha.
+      </td>
+    </tr>
+    <tr>
+      <td><code>(ba_la)|ma</code></td>
+      <td>
+        Agrupa ba y la encima de ma. Usa paréntesis para mantener unidos varios
+        signos.
+      </td>
+    </tr>
+    <tr>
+      <td><code>balama · ba_lama</code></td>
+      <td>
+        El modo asistido completa las uniones. El modo explícito exige
+        indicarlas todas. Usa ↑ o ↓ para ver alternativas, Intro para fijar una
+        y Espacio para confirmar. Recomponer permite cambiarla.
+      </td>
+    </tr>
+    <tr>
+      <td><code>:1 :2 :3 · /1 /2 /3 /m</code></td>
+      <td>
+        Indica el peso después de un signo o grupo. Gira un signo 90°, 180° o
+        270°, o refléjalo. Prueba <code>ba:1_la</code> o <code>bu/m</code>.
+        Busca <code>controles</code> en la paleta para ver los modificadores.
+      </td>
+    </tr>
+    <tr>
+      <td><code>ka#2</code> · Tab / Mayús Tab</td>
+      <td>
+        Elige la segunda forma o recorre las variantes disponibles. Hay
+        variantes de ka, je y ji. La fuente tiene una sola forma de ba.
+      </td>
+    </tr>
+    <tr>
+      <td><code>? · TUUN · CHIIT</code></td>
+      <td>
+        Busca por lectura, número o glosa. Intro elige el primer resultado
+        disponible. TUUN comparte signo con ku y CHIIT con lo. La fuente no tiene
+        códigos para AJAW, la inserción <code>@</code> ni la ligadura
+        <code>+</code>.
+      </td>
+    </tr>
+  </table>
+  <h2>Terminar o corregir</h2>
+  <table>
+    <tr>
+      <td>Espacio o Intro</td>
+      <td>
+        Confirma sin salir del modo maya. Espacio no añade separación. Mayús +
+        Espacio inserta un espacio. Intro sin borrador inicia un párrafo.
+      </td>
+    </tr>
+    <tr>
+      <td>Retroceso · Esc</td>
+      <td>
+        Retroceso borra letras pendientes y luego deshace pasos. Esc cierra las
+        alternativas y después cancela. Al pasar al modo latino solo se
+        confirman bloques completos.
+      </td>
+    </tr>
+    <tr>
+      <td>Intro con un bloque seleccionado</td>
+      <td>
+        Abre el bloque. Pulsa → dos veces para elegir el segundo signo, escribe
+        <code>li</code> y pulsa Aplicar. Usa ← para empezar por el final.
+        También puedes abrir el bloque con doble clic.
+      </td>
+    </tr>
+    <tr>
+      <td>⌘Z / Ctrl Z · Mayús para rehacer</td>
+      <td>
+        Durante la composición, deshaz pasos del borrador. Después de aplicar,
+        deshaz toda la edición a la vez. Usa Inspeccionar glifos para ver
+        identificadores y puntos de código.
+      </td>
+    </tr>
+  </table>
+  <p>
+    <strong>Pegar como notación maya</strong> muestra una vista previa de una
+    expresión. El pegado normal conserva el texto y los signos codificados.
+    Descarga el JSON editable para conservar los signos y controles.
+  </p>
+</html>

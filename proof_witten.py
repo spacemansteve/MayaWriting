@@ -17,7 +17,7 @@ from witten import SPEC
 from mot import CP, PROFILE, layout, svg
 
 out = Path("build/witten")
-font = out / "MayaWitten.ttf"
+font = out / "MayaWittenPilot.ttf"
 manifest = json.loads((SPEC / "witten.json").read_text())
 codes = {
     **CP,

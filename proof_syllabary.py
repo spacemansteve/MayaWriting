@@ -5,6 +5,7 @@ import csv
 import hashlib
 import io
 import json
+import re
 import sys
 import unicodedata
 from pathlib import Path
@@ -15,10 +16,11 @@ from mot.assembly import GUIDE, templates
 from PIL import Image, ImageOps
 
 from assembly.examples import examples as lab_examples
+from witten import SPEC
 from verify_syllabary import cases, catalog, render, root
 
 examples = {
-    "balama · 301": "ba hj la vj ma",
+    "balama": "ba hj la vj ma",
     "Two pairs": "bu hj pu space xo vj lo",
     "Square and comb": "ka_square space ka hj ku",
     "Four signs": "ki vj xo hj bu vj pu",
@@ -71,13 +73,59 @@ def source_files(data, patterns, items):
     return result
 
 
+def reviewed_numbers(review):
+    """Validate the app snapshot against the pinned artwork before publishing IDs."""
+    if review["version"] != 1 or review["profile"] != catalog["profile"]:
+        raise ValueError("Incompatible Thompson review")
+    signs = {s["id"]: s for s in catalog["signs"]}
+    numbers = {}
+    for key, row in review["decisions"].items():
+        if row["status"] != "Confirmed":
+            continue
+        sign = signs[key]
+        expected = {f: catalog["sha256"][f] for f in sign["files"].values()}
+        number = row["thompson"]
+        if (
+            row["form"] != key
+            or row["reading"] != sign["reading"]
+            # The archived decisions predate the Thompson-based R4 matches.
+            or (sign["status"] != "matched" and row["studyCode"] != f"U+{sign['cp']:04X}")
+            or row["drawings"] != expected
+            or row["exceptions"]
+            or not re.fullmatch(r"T[1-9][0-9]*[a-z]*", number)
+        ):
+            raise ValueError(f"Invalid or stale Thompson decision for {key}")
+        if "evidence" in sign:
+            chart = re.sub("^T0*", "T", sign["evidence"]["thompson"])
+            approval = sign.get("visualReview")
+            if approval is not None:
+                # A visual decision can select a different suffix or a compound row.
+                # Require the precise approved pairing and code point in that case.
+                scalar = f"U+{sign['cp']:04X}"
+                if sign["evidence"]["scalar"] != scalar or approval != {
+                    "confirmed": number, "chart": chart, "scalar": scalar
+                }:
+                    raise ValueError(f"Stale visual review for {key}")
+            elif chart != number:
+                raise ValueError(f"Review R4 conflict for {key}")
+        numbers[key] = number
+    for sign in signs.values():
+        if sign["status"] == "matched" and sign["id"] not in numbers:
+            raise ValueError(f"Missing confirmed match for {sign['id']}")
+    return numbers
+
+
 def generate(art, *, lab=False):
     folder = root.parent / "assembly" if lab else root
-    font = folder / ("MayaWittenAssembly.ttf" if lab else "study/MayaWittenStudy.ttf")
+    font = folder / ("MayaWittenAssembly.ttf" if lab else "study/MayaWitten.ttf")
     data = json.loads((root / "study/witten.json").read_text())
     patterns = templates(data)
     controls = {"space": 32, **{k: v for k, v in CP.items() if k not in ("ij", "lj")}}
     items = [dict(s) for s in catalog["signs"]]
+    numbers = reviewed_numbers(json.loads((SPEC / "witten_thompson.json").read_text()))
+    for item in items:
+        if item["id"] in numbers:
+            item["reviewT"] = numbers[item["id"]]
     for n in range(20):
         items.append(
             dict(
@@ -125,7 +173,7 @@ def generate(art, *, lab=False):
                     f"U+{s['cp']:04X}",
                     s["status"],
                     ref.get("page", ""),
-                    ref.get("thompson", ""),
+                    s.get("reviewT", ref.get("thompson", "")),
                     " | ".join(s["files"].values()),
                     s["note"],
                 ]
@@ -150,7 +198,7 @@ def generate(art, *, lab=False):
     def line(seq, size):
         im = render(font, text(seq), size)
         return ImageOps.expand(
-            im.crop((0, int(size * 0.14), im.width, int(size * 0.86))), 15, "white"
+            im.crop((0, int(size * 0.10), im.width, int(size * 0.90))), 15, "white"
         )
 
     line(sample, 166).save(folder / "blocks.png")
@@ -179,7 +227,7 @@ def generate(art, *, lab=False):
     page = Path("syllabary.html").read_text()
     if lab:
         page = page.replace(
-            "Maya Witten · Syllabary", "Maya Witten · Assembly lab"
+            "Unicode Explorer", "Assembly lab"
         ).replace(
             '<select id="preset"', '<strong>Assembly lab</strong><select id="preset"'
         )
@@ -202,7 +250,14 @@ def generate(art, *, lab=False):
     ).items():
         page = page.replace("@@" + k + "@@", v)
     assert "@@" not in page
-    (folder / ("Assembly.html" if lab else "Study.html")).write_text(page)
+    (folder / ("Assembly.html" if lab else "UnicodeExplorer.html")).write_text(page)
+    if not lab:
+        # Keep existing bookmarks pointed at the single current copy.
+        (folder / "Study.html").write_text(
+            '<!doctype html><meta charset="utf-8"><title>Unicode Explorer</title>'
+            '<meta http-equiv="refresh" content="0; url=UnicodeExplorer.html">'
+            '<a href="UnicodeExplorer.html">Unicode Explorer</a>'
+        )
 
 
 if __name__ == "__main__":

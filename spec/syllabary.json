@@ -12,7 +12,7 @@
         "3x6": "a_3x6.svg",
         "6x6": "a_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
         "U+15642"
       ],
@@ -22,8 +22,19 @@
         "Carter_T743b",
         "Carter_T743c"
       ],
-      "cp": 57344,
-      "note": "No secure R4 identification."
+      "cp": 87618,
+      "note": "Owner visually confirmed T743 against R4 T743.",
+      "evidence": {
+        "scalar": "U+15642",
+        "pallan": "N18",
+        "page": "128",
+        "thompson": "T0743"
+      },
+      "visualReview": {
+        "confirmed": "T743",
+        "chart": "T743",
+        "scalar": "U+15642"
+      }
     },
     {
       "id": "ba",
@@ -70,11 +81,24 @@
         "6x3": "b_i_6x3.svg",
         "6x6": "b_i_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+1556F"
+      ],
       "raster": [],
-      "cp": 57347,
-      "note": "No secure R4 identification."
+      "cp": 87407,
+      "note": "Owner visually confirmed T585 against R4 T585a.",
+      "evidence": {
+        "scalar": "U+1556F",
+        "pallan": "F28",
+        "page": "92",
+        "thompson": "T0585a"
+      },
+      "visualReview": {
+        "confirmed": "T585",
+        "chart": "T585a",
+        "scalar": "U+1556F"
+      }
     },
     {
       "id": "bo",
@@ -131,7 +155,7 @@
         "3x6": "ch_a_3x6.svg",
         "6x6": "ch_a_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
         "U+1569A"
       ],
@@ -140,8 +164,14 @@
         "Carter_T93",
         "Carter_T93a"
       ],
-      "cp": 57350,
-      "note": "No secure R4 identification."
+      "cp": 87706,
+      "note": "Provisional R4 match by confirmed Thompson number T93. Visual review pending.",
+      "evidence": {
+        "scalar": "U+1569A",
+        "pallan": "S5",
+        "page": "143",
+        "thompson": "T0093"
+      }
     },
     {
       "id": "ch_o",
@@ -152,11 +182,24 @@
         "6x3": "ch_o_6x3.svg",
         "6x6": "ch_o_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+155FB"
+      ],
       "raster": [],
-      "cp": 57351,
-      "note": "No secure R4 identification."
+      "cp": 87547,
+      "note": "Owner selected U+155FB (T0758c) for ch'o, T758a.",
+      "evidence": {
+        "scalar": "U+155FB",
+        "pallan": "L5",
+        "page": "116",
+        "thompson": "T0758c"
+      },
+      "visualReview": {
+        "confirmed": "T758a",
+        "chart": "T758c",
+        "scalar": "U+155FB"
+      }
     },
     {
       "id": "cha",
@@ -167,11 +210,24 @@
         "3x6": "cha_3x6.svg",
         "6x6": "cha_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15515"
+      ],
       "raster": [],
-      "cp": 57352,
-      "note": "No secure R4 identification."
+      "cp": 87317,
+      "note": "Owner selected R4 T135d (U+15515) for cha, T135.",
+      "evidence": {
+        "scalar": "U+15515",
+        "pallan": "B14",
+        "page": "77",
+        "thompson": "T0135d"
+      },
+      "visualReview": {
+        "confirmed": "T135",
+        "chart": "T135d",
+        "scalar": "U+15515"
+      }
     },
     {
       "id": "che",
@@ -182,9 +238,8 @@
         "3x6": "che_3x6.svg",
         "6x6": "che_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
-        "U+1550E",
         "U+156D7"
       ],
       "raster": [
@@ -194,8 +249,19 @@
         "Carter_T145b",
         "Carter_T145c"
       ],
-      "cp": 57353,
-      "note": "No secure R4 identification."
+      "cp": 87767,
+      "note": "Owner visually confirmed T145 against R4 T145.",
+      "evidence": {
+        "scalar": "U+156D7",
+        "pallan": "T32",
+        "page": "153",
+        "thompson": "T0145"
+      },
+      "visualReview": {
+        "confirmed": "T145",
+        "chart": "T145",
+        "scalar": "U+156D7"
+      }
     },
     {
       "id": "chi",
@@ -254,11 +320,24 @@
         "6x3": "chu_6x3.svg",
         "6x6": "chu_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15692"
+      ],
       "raster": [],
-      "cp": 57356,
-      "note": "No secure R4 identification."
+      "cp": 87698,
+      "note": "Owner selected U+15692 (T0601v) for chu, T601.",
+      "evidence": {
+        "scalar": "U+15692",
+        "pallan": "R11",
+        "page": "141",
+        "thompson": "T0601v"
+      },
+      "visualReview": {
+        "confirmed": "T601",
+        "chart": "T601v",
+        "scalar": "U+15692"
+      }
     },
     {
       "id": "e",
@@ -286,11 +365,24 @@
         "6x3": "ha_6x3.svg",
         "6x6": "ha_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+155EB"
+      ],
       "raster": [],
-      "cp": 57358,
-      "note": "No secure R4 identification."
+      "cp": 87531,
+      "note": "Owner visually confirmed T1042 against R4 T1042b.",
+      "evidence": {
+        "scalar": "U+155EB",
+        "pallan": "K8",
+        "page": "113",
+        "thompson": "T1042b"
+      },
+      "visualReview": {
+        "confirmed": "T1042",
+        "chart": "T1042b",
+        "scalar": "U+155EB"
+      }
     },
     {
       "id": "he",
@@ -337,7 +429,11 @@
       "candidates": [],
       "raster": [],
       "cp": 57361,
-      "note": "No secure R4 identification."
+      "note": "Owner found no match among the reviewed R4 candidates.",
+      "rejectedCandidates": [
+        "U+155D3",
+        "U+155D5"
+      ]
     },
     {
       "id": "hu",
@@ -517,11 +613,19 @@
         "3x6": "ju_3x6.svg",
         "6x6": "ju_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15656"
+      ],
       "raster": [],
-      "cp": 57368,
-      "note": "No secure R4 identification."
+      "cp": 87638,
+      "note": "Provisional R4 match by confirmed Thompson number T266a. Visual review pending.",
+      "evidence": {
+        "scalar": "U+15656",
+        "pallan": "O14",
+        "page": "131",
+        "thompson": "T0266a"
+      }
     },
     {
       "id": "k_a",
@@ -534,11 +638,24 @@
         "6x3": "k_a_6x3.svg",
         "6x6": "k_a_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15594"
+      ],
       "raster": [],
-      "cp": 57369,
-      "note": "No secure R4 identification."
+      "cp": 87444,
+      "note": "Owner selected U+15594 (T0669a) for k'a, T669b.",
+      "evidence": {
+        "scalar": "U+15594",
+        "pallan": "H2",
+        "page": "99",
+        "thompson": "T0669a"
+      },
+      "visualReview": {
+        "confirmed": "T669b",
+        "chart": "T669a",
+        "scalar": "U+15594"
+      }
     },
     {
       "id": "k_e",
@@ -566,11 +683,24 @@
         "6x3": "k_i_6x3.svg",
         "6x6": "k_i_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+1562C"
+      ],
       "raster": [],
-      "cp": 57371,
-      "note": "No secure R4 identification."
+      "cp": 87596,
+      "note": "Owner visually confirmed T77 against R4 T77v.",
+      "evidence": {
+        "scalar": "U+1562C",
+        "pallan": "M27",
+        "page": "124",
+        "thompson": "T0077v"
+      },
+      "visualReview": {
+        "confirmed": "T77",
+        "chart": "T77v",
+        "scalar": "U+1562C"
+      }
     },
     {
       "id": "k_o",
@@ -650,15 +780,26 @@
         "3x3": "ka_3x3.svg",
         "6x6": "ka_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
-        "U+15504"
+        "U+1564A"
       ],
       "raster": [
         "Tokovinine_A_048"
       ],
-      "cp": 57374,
-      "note": "Square form withheld from R4."
+      "cp": 87626,
+      "note": "Owner visually confirmed T738 against R4 T738b.",
+      "evidence": {
+        "scalar": "U+1564A",
+        "pallan": "O1",
+        "page": "129",
+        "thompson": "T0738b"
+      },
+      "visualReview": {
+        "confirmed": "T738",
+        "chart": "T738b",
+        "scalar": "U+1564A"
+      }
     },
     {
       "id": "ke",
@@ -669,15 +810,21 @@
         "3x6": "ke_3x6.svg",
         "6x6": "ke_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
         "U+155A8"
       ],
       "raster": [
         "Tokovinine_A_295"
       ],
-      "cp": 57375,
-      "note": "No secure R4 identification."
+      "cp": 87464,
+      "note": "Provisional R4 match by confirmed Thompson number T220. Visual review pending.",
+      "evidence": {
+        "scalar": "U+155A8",
+        "pallan": "H24",
+        "page": "102",
+        "thompson": "T0220"
+      }
     },
     {
       "id": "ki",
@@ -717,7 +864,7 @@
         "6x3": "ko_6x3.svg",
         "6x6": "ko_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
         "U+1557F"
       ],
@@ -728,8 +875,14 @@
         "Carter_T110b",
         "Carter_T110c"
       ],
-      "cp": 57377,
-      "note": "No secure R4 identification."
+      "cp": 87423,
+      "note": "Provisional R4 match by confirmed Thompson number T110. Visual review pending.",
+      "evidence": {
+        "scalar": "U+1557F",
+        "pallan": "G13",
+        "page": "95",
+        "thompson": "T0110"
+      }
     },
     {
       "id": "ku",
@@ -800,15 +953,26 @@
         "3x6": "li_3x6.svg",
         "6x6": "li_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
         "U+156BD"
       ],
       "raster": [
         "Tokovinine_A_034"
       ],
-      "cp": 57381,
-      "note": "No secure R4 identification."
+      "cp": 87741,
+      "note": "Owner visually confirmed T24 against R4 T24.",
+      "evidence": {
+        "scalar": "U+156BD",
+        "pallan": "T2",
+        "page": "149",
+        "thompson": "T0024"
+      },
+      "visualReview": {
+        "confirmed": "T24",
+        "chart": "T24",
+        "scalar": "U+156BD"
+      }
     },
     {
       "id": "lo",
@@ -844,11 +1008,24 @@
         "3x6": "lu_3x6.svg",
         "6x6": "lu_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+1558F"
+      ],
       "raster": [],
-      "cp": 57383,
-      "note": "No secure R4 identification."
+      "cp": 87439,
+      "note": "Owner selected U+1558F (T0568b) for lu, T568c.",
+      "evidence": {
+        "scalar": "U+1558F",
+        "pallan": "G29",
+        "page": "98",
+        "thompson": "T0568b"
+      },
+      "visualReview": {
+        "confirmed": "T568c",
+        "chart": "T568b",
+        "scalar": "U+1558F"
+      }
     },
     {
       "id": "ma",
@@ -859,11 +1036,24 @@
         "6x3": "ma_6x3.svg",
         "6x6": "ma_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15650"
+      ],
       "raster": [],
-      "cp": 57384,
-      "note": "No secure R4 identification."
+      "cp": 87632,
+      "note": "Owner selected U+15650 (T0074:0017v) for ma, T74.",
+      "evidence": {
+        "scalar": "U+15650",
+        "pallan": "O8",
+        "page": "130",
+        "thompson": "T0074:0017v"
+      },
+      "visualReview": {
+        "confirmed": "T74",
+        "chart": "T74:0017v",
+        "scalar": "U+15650"
+      }
     },
     {
       "id": "me",
@@ -891,10 +1081,9 @@
         "6x3": "mi_6x3.svg",
         "6x6": "mi_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
-        "U+15547",
-        "U+155A9"
+        "U+15547"
       ],
       "raster": [
         "Tokovinine_A_102",
@@ -902,8 +1091,14 @@
         "Carter_T173",
         "Carter_T217"
       ],
-      "cp": 57386,
-      "note": "No secure R4 identification."
+      "cp": 87367,
+      "note": "Provisional R4 match by confirmed Thompson number T173. Visual review pending.",
+      "evidence": {
+        "scalar": "U+15547",
+        "pallan": "E14",
+        "page": "86",
+        "thompson": "T0173"
+      }
     },
     {
       "id": "mo",
@@ -1006,11 +1201,19 @@
         "3x6": "ni_3x6.svg",
         "6x6": "ni_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15507"
+      ],
       "raster": [],
-      "cp": 57391,
-      "note": "No secure R4 identification."
+      "cp": 87303,
+      "note": "Provisional R4 match by confirmed Thompson number T116. Visual review pending.",
+      "evidence": {
+        "scalar": "U+15507",
+        "pallan": "A8",
+        "page": "75",
+        "thompson": "T0116"
+      }
     },
     {
       "id": "no",
@@ -1023,11 +1226,24 @@
         "6x3": "no_6x3.svg",
         "6x6": "no_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+1550E"
+      ],
       "raster": [],
-      "cp": 57392,
-      "note": "No secure R4 identification."
+      "cp": 87310,
+      "note": "Owner selected U+1550E (T0134 /T0145) for no, T134.",
+      "evidence": {
+        "scalar": "U+1550E",
+        "pallan": "B4",
+        "page": "76",
+        "thompson": "T0134 /T0145"
+      },
+      "visualReview": {
+        "confirmed": "T134",
+        "chart": "T134 /T0145",
+        "scalar": "U+1550E"
+      }
     },
     {
       "id": "nu",
@@ -1087,11 +1303,24 @@
         "6x3": "pe_6x3.svg",
         "6x6": "pe_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+155FF"
+      ],
       "raster": [],
-      "cp": 57396,
-      "note": "No secure R4 identification."
+      "cp": 87551,
+      "note": "Owner visually confirmed T759 against R4 T759a.",
+      "evidence": {
+        "scalar": "U+155FF",
+        "pallan": "L9",
+        "page": "117",
+        "thompson": "T0759a"
+      },
+      "visualReview": {
+        "confirmed": "T759",
+        "chart": "T759a",
+        "scalar": "U+155FF"
+      }
     },
     {
       "id": "pi",
@@ -1104,11 +1333,19 @@
         "6x3": "pi_6x3.svg",
         "6x6": "pi_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+1555B"
+      ],
       "raster": [],
-      "cp": 57397,
-      "note": "No secure R4 identification."
+      "cp": 87387,
+      "note": "Provisional R4 match by confirmed Thompson number T177. Visual review pending.",
+      "evidence": {
+        "scalar": "U+1555B",
+        "pallan": "F8",
+        "page": "89",
+        "thompson": "T0177"
+      }
     },
     {
       "id": "po",
@@ -1301,11 +1538,24 @@
         "3x6": "ti_3x6.svg",
         "6x6": "ti_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+156C5"
+      ],
       "raster": [],
-      "cp": 57408,
-      "note": "No secure R4 identification."
+      "cp": 87749,
+      "note": "Owner visually confirmed T59 against R4 T59.",
+      "evidence": {
+        "scalar": "U+156C5",
+        "pallan": "T11",
+        "page": "150",
+        "thompson": "T0059"
+      },
+      "visualReview": {
+        "confirmed": "T59",
+        "chart": "T59",
+        "scalar": "U+156C5"
+      }
     },
     {
       "id": "to",
@@ -1371,7 +1621,10 @@
       "candidates": [],
       "raster": [],
       "cp": 57412,
-      "note": "No secure R4 identification."
+      "note": "Owner found no match among the reviewed R4 candidates.",
+      "rejectedCandidates": [
+        "U+15622"
+      ]
     },
     {
       "id": "tz_o",
@@ -1384,11 +1637,19 @@
         "6x3": "tz_o_6x3.svg",
         "6x6": "tz_o_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15671"
+      ],
       "raster": [],
-      "cp": 57413,
-      "note": "No secure R4 identification."
+      "cp": 87665,
+      "note": "Provisional R4 match by confirmed Thompson number T674. Visual review pending.",
+      "evidence": {
+        "scalar": "U+15671",
+        "pallan": "P21",
+        "page": "136",
+        "thompson": "T0674"
+      }
     },
     {
       "id": "tz_u",
@@ -1448,11 +1709,24 @@
         "6x6": "tzi_6x6.svg",
         "3x3": "tzi_x3.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+15681"
+      ],
       "raster": [],
-      "cp": 57417,
-      "note": "No secure R4 identification."
+      "cp": 87681,
+      "note": "Owner visually confirmed T507 against R4 T507b.",
+      "evidence": {
+        "scalar": "U+15681",
+        "pallan": "Q4",
+        "page": "138",
+        "thompson": "T0507b"
+      },
+      "visualReview": {
+        "confirmed": "T507",
+        "chart": "T507b",
+        "scalar": "U+15681"
+      }
     },
     {
       "id": "tzu",
@@ -1567,15 +1841,21 @@
         "6x3": "xa_6x3.svg",
         "6x6": "xa_6x6.svg"
       },
-      "status": "private",
+      "status": "matched",
       "candidates": [
         "U+1551E"
       ],
       "raster": [
         "Tokovinine_A_044"
       ],
-      "cp": 57424,
-      "note": "No secure R4 identification."
+      "cp": 87326,
+      "note": "Provisional R4 match by confirmed Thompson number T114. Visual review pending.",
+      "evidence": {
+        "scalar": "U+1551E",
+        "pallan": "B24",
+        "page": "79",
+        "thompson": "T0114"
+      }
     },
     {
       "id": "xi",
@@ -1696,11 +1976,19 @@
         "3x6": "yo_3x6.svg",
         "6x6": "yo_6x6.svg"
       },
-      "status": "private",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "U+1567A"
+      ],
       "raster": [],
-      "cp": 57431,
-      "note": "No secure R4 identification."
+      "cp": 87674,
+      "note": "Provisional R4 match by confirmed Thompson number T115. Visual review pending.",
+      "evidence": {
+        "scalar": "U+1567A",
+        "pallan": "P32",
+        "page": "137",
+        "thompson": "T0115"
+      }
     },
     {
       "id": "yu",

@@ -1,6 +1,6 @@
 # Maya Witten Assembly lab
 
-Open [Assembly.html](../build/assembly/Assembly.html) in a browser. The editor contains the font. Study.html and its font are separate. Both use the same provisional R4 and private codes. Keep the text and font together.
+Open [Assembly.html](../build/assembly/Assembly.html) in a browser. The editor contains the font. [Unicode Explorer](../build/syllabary/UnicodeExplorer.html) and its font are separate. Both use the same provisional R4 and private codes. Keep the text and font together.
 
 ## Try it
 
@@ -8,7 +8,7 @@ The first preset shows three bu signs above tu. The second puts tu under the las
 
 ## Rebuild
 
-From MayaWriting with the project environment active, run the following commands. The first step builds the usual Study sources if absent or stale. The second builds and tests the experimental edition only.
+From MayaWriting with the project environment active, run the following commands. The first step builds the usual Maya Witten sources if absent or stale. The second builds and tests the experimental edition only.
 
 ```sh
 ./test_syllabary.sh
@@ -16,11 +16,11 @@ python assembly/build.py
 python assembly/browser_check.py build/assembly/Assembly.html
 ```
 
-Open build/assembly/ui-check.html for the preset and typing check. The compiler reads the Study source font, metadata and the sibling or installed mot library. Use the version in compiler-revision.txt with fill_cell support. The generator uses the shared syllabary.html template and verifies its injection points.
+Open build/assembly/ui-check.html for the preset and typing check. The compiler reads the Maya Witten source font, metadata and the sibling or installed mot library. Use the version in compiler-revision.txt with fill_cell support. The generator uses the shared syllabary.html template and verifies its injection points.
 
 ## Shared implementation
 
-The compiler now lives in MayaOpenType under `mot/assembly.py`. Study and R4 select it in their generated metadata. The lab builds independently from the Study source with its own name and editable preview mapping. Study and the lab share editor.js and the layout inspector. The frozen pattern list under tests keeps old successful cases active even if a generator rule disappears.
+The compiler now lives in MayaOpenType under `mot/assembly.py`. Maya Witten and R4 select it in their generated metadata. The lab builds independently from the Maya Witten source with its own name and editable preview mapping. Unicode Explorer and the lab share editor.js and the layout inspector. The frozen pattern list under tests keeps old successful cases active even if a generator rule disappears.
 
 ## Design
 

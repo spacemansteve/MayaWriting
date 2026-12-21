@@ -1,0 +1,1389 @@
+{
+ "roles": {
+  "ji": "AM",
+  "yi": "A",
+  "ta": "AM",
+  "ki": "AM",
+  "ne": "AM",
+  "nu": "AM",
+  "wa": "AM",
+  "la": "AM",
+  "li": "AM",
+  "na": "AM",
+  "le": "AM",
+  "me": "AM",
+  "o": "AM",
+  "ko": "A",
+  "xa": "A",
+  "ka": "AM",
+  "u": "AM",
+  "ju": "A",
+  "ya": "AM",
+  "yu": "A",
+  "we": "A",
+  "che": "A",
+  "ni": "AM",
+  "wi": "A",
+  "a": "AM",
+  "sa": "AM",
+  "mu": "AM",
+  "bu": "AM",
+  "yo": "AM",
+  "pi": "AM",
+  "ja": "AM",
+  "ti": "AM",
+  "tu": "A",
+  "si": "A",
+  "mi": "AM",
+  "cha": "AM",
+  "ma": "AM",
+  "tzi": "AM",
+  "ba": "AM",
+  "je": "AM",
+  "no": "AM",
+  "pa": "M",
+  "bi": "M",
+  "mo": "M",
+  "e": "M",
+  "po": "M",
+  "pu": "M",
+  "ku": "M",
+  "jo": "M",
+  "to": "M",
+  "he": "M",
+  "i": "M",
+  "se": "M",
+  "bo": "M",
+  "lo": "M",
+  "te": "M",
+  "xo": "M",
+  "tzu": "M",
+  "chu": "M",
+  "ha": "M",
+  "ye": "M",
+  "chi": "M",
+  "ke": "M",
+  "ho": "M",
+  "cho": "M",
+  "lu": "M",
+  "xi": "M",
+  "be": "M",
+  "hu": "M",
+  "pe": "M",
+  "hi": "M",
+  "tza": "M"
+ },
+ "lookup": {
+  "1": [
+   {
+    "name": "Tokovinine_A_321"
+   }
+  ],
+  "2": [
+   {
+    "name": "Tokovinine_A_388"
+   }
+  ],
+  "5": [
+   {
+    "name": "Tokovinine_A_426"
+   }
+  ],
+  "6": [
+   {
+    "name": "Tokovinine_A_103"
+   },
+   {
+    "name": "Tokovinine_A_419"
+   }
+  ],
+  "7": [
+   {
+    "name": "Tokovinine_A_416"
+   }
+  ],
+  "8": [
+   {
+    "name": "Tokovinine_A_380"
+   }
+  ],
+  "9": [
+   {
+    "name": "Tokovinine_A_393"
+   }
+  ],
+  "10": [
+   {
+    "name": "Tokovinine_A_348"
+   }
+  ],
+  "11": [
+   {
+    "name": "Tokovinine_A_383"
+   }
+  ],
+  "12": [
+   {
+    "name": "Tokovinine_A_389"
+   }
+  ],
+  "20": [
+   {
+    "name": "Tokovinine_A_210"
+   }
+  ],
+  "EHB": [
+   {
+    "name": "Tokovinine_A_042"
+   },
+   {
+    "name": "Tokovinine_A_265"
+   },
+   {
+    "name": "Tokovinine_A_285"
+   }
+  ],
+  "NAAH": [
+   {
+    "name": "Tokovinine_A_043"
+   }
+  ],
+  "YAX": [
+   {
+    "name": "Tokovinine_A_045"
+   }
+  ],
+  "CHAK": [
+   {
+    "name": "Tokovinine_A_046"
+   },
+   {
+    "name": "Tokovinine_A_047"
+   },
+   {
+    "name": "Tokovinine_A_325"
+   },
+   {
+    "name": "Tokovinine_A_327"
+   },
+   {
+    "name": "Tokovinine_A_362"
+   }
+  ],
+  "A": [
+   {
+    "name": "Tokovinine_A_050"
+   }
+  ],
+  "HUL": [
+   {
+    "name": "Tokovinine_A_056"
+   },
+   {
+    "name": "Tokovinine_A_112"
+   },
+   {
+    "name": "Tokovinine_A_114"
+   },
+   {
+    "name": "Tokovinine_A_211"
+   },
+   {
+    "name": "Tokovinine_A_300"
+   }
+  ],
+  "ANK": [
+   {
+    "name": "Tokovinine_A_058"
+   },
+   {
+    "name": "Tokovinine_A_500"
+   }
+  ],
+  "HUUN": [
+   {
+    "name": "Tokovinine_A_063"
+   },
+   {
+    "name": "Tokovinine_A_163"
+   },
+   {
+    "name": "Tokovinine_A_197"
+   },
+   {
+    "name": "Tokovinine_A_450"
+   },
+   {
+    "name": "Tokovinine_A_457"
+   }
+  ],
+  "BAAX": [
+   {
+    "name": "Tokovinine_A_066"
+   }
+  ],
+  "OCH": [
+   {
+    "name": "Tokovinine_A_069"
+   },
+   {
+    "name": "Tokovinine_A_107"
+   },
+   {
+    "name": "Tokovinine_A_313"
+   }
+  ],
+  "AJ": [
+   {
+    "name": "Tokovinine_A_073"
+   },
+   {
+    "name": "Tokovinine_A_556"
+   },
+   {
+    "name": "Tokovinine_A_560"
+   }
+  ],
+  "YOP": [
+   {
+    "name": "Tokovinine_A_080"
+   }
+  ],
+  "?": [
+   {
+    "name": "Tokovinine_A_081"
+   },
+   {
+    "name": "Tokovinine_A_083"
+   },
+   {
+    "name": "Tokovinine_A_141"
+   },
+   {
+    "name": "Tokovinine_A_144"
+   },
+   {
+    "name": "Tokovinine_A_212"
+   },
+   {
+    "name": "Tokovinine_A_220"
+   },
+   {
+    "name": "Tokovinine_A_226"
+   },
+   {
+    "name": "Tokovinine_A_228"
+   },
+   {
+    "name": "Tokovinine_A_232"
+   },
+   {
+    "name": "Tokovinine_A_233"
+   },
+   {
+    "name": "Tokovinine_A_236"
+   },
+   {
+    "name": "Tokovinine_A_239"
+   },
+   {
+    "name": "Tokovinine_A_240"
+   },
+   {
+    "name": "Tokovinine_A_244"
+   },
+   {
+    "name": "Tokovinine_A_247"
+   },
+   {
+    "name": "Tokovinine_A_251"
+   },
+   {
+    "name": "Tokovinine_A_255"
+   },
+   {
+    "name": "Tokovinine_A_257"
+   },
+   {
+    "name": "Tokovinine_A_260"
+   },
+   {
+    "name": "Tokovinine_A_262"
+   },
+   {
+    "name": "Tokovinine_A_270"
+   },
+   {
+    "name": "Tokovinine_A_271"
+   },
+   {
+    "name": "Tokovinine_A_302"
+   },
+   {
+    "name": "Tokovinine_A_308"
+   },
+   {
+    "name": "Tokovinine_A_311"
+   },
+   {
+    "name": "Tokovinine_A_312"
+   },
+   {
+    "name": "Tokovinine_A_330"
+   },
+   {
+    "name": "Tokovinine_A_329"
+   },
+   {
+    "name": "Tokovinine_A_330"
+   },
+   {
+    "name": "Tokovinine_A_333"
+   },
+   {
+    "name": "Tokovinine_A_337"
+   },
+   {
+    "name": "Tokovinine_A_339"
+   },
+   {
+    "name": "Tokovinine_A_341"
+   },
+   {
+    "name": "Tokovinine_A_342"
+   },
+   {
+    "name": "Tokovinine_A_345"
+   },
+   {
+    "name": "Tokovinine_A_347"
+   },
+   {
+    "name": "Tokovinine_A_367"
+   },
+   {
+    "name": "Tokovinine_A_377"
+   },
+   {
+    "name": "Tokovinine_A_385"
+   },
+   {
+    "name": "Tokovinine_A_392"
+   },
+   {
+    "name": "Tokovinine_A_400"
+   },
+   {
+    "name": "Tokovinine_A_401"
+   },
+   {
+    "name": "Tokovinine_A_402"
+   },
+   {
+    "name": "Tokovinine_A_403"
+   },
+   {
+    "name": "Tokovinine_A_404"
+   },
+   {
+    "name": "Tokovinine_A_405"
+   },
+   {
+    "name": "Tokovinine_A_410"
+   },
+   {
+    "name": "Tokovinine_A_412"
+   },
+   {
+    "name": "Tokovinine_A_414"
+   },
+   {
+    "name": "Tokovinine_A_415"
+   },
+   {
+    "name": "Tokovinine_A_434"
+   },
+   {
+    "name": "Tokovinine_A_439"
+   },
+   {
+    "name": "Tokovinine_A_459"
+   },
+   {
+    "name": "Tokovinine_A_476"
+   },
+   {
+    "name": "Tokovinine_A_485"
+   },
+   {
+    "name": "Tokovinine_A_493"
+   },
+   {
+    "name": "Tokovinine_A_498"
+   },
+   {
+    "name": "Tokovinine_A_499"
+   },
+   {
+    "name": "Tokovinine_A_502"
+   },
+   {
+    "name": "Tokovinine_A_506"
+   },
+   {
+    "name": "Tokovinine_A_510"
+   },
+   {
+    "name": "Tokovinine_A_511"
+   },
+   {
+    "name": "Tokovinine_A_518"
+   },
+   {
+    "name": "Tokovinine_A_519"
+   },
+   {
+    "name": "Tokovinine_A_536"
+   },
+   {
+    "name": "Tokovinine_A_543"
+   },
+   {
+    "name": "Tokovinine_A_558"
+   },
+   {
+    "name": "Tokovinine_A_570"
+   },
+   {
+    "name": "Tokovinine_A_572"
+   },
+   {
+    "name": "Tokovinine_A_574"
+   },
+   {
+    "name": "Tokovinine_A_582"
+   },
+   {
+    "name": "Tokovinine_A_583"
+   },
+   {
+    "name": "Tokovinine_A_592"
+   },
+   {
+    "name": "Tokovinine_A_600"
+   },
+   {
+    "name": "Tokovinine_A_601"
+   },
+   {
+    "name": "Tokovinine_A_604"
+   },
+   {
+    "name": "Tokovinine_A_607"
+   },
+   {
+    "name": "Tokovinine_A_622"
+   },
+   {
+    "name": "Tokovinine_A_612"
+   },
+   {
+    "name": "Tokovinine_A_629"
+   },
+   {
+    "name": "Tokovinine_A_633"
+   },
+   {
+    "name": "Tokovinine_A_640"
+   },
+   {
+    "name": "Tokovinine_A_641"
+   },
+   {
+    "name": "Tokovinine_A_642"
+   }
+  ],
+  "PIK": [
+   {
+    "name": "Tokovinine_A_082"
+   },
+   {
+    "name": "Tokovinine_A_278"
+   },
+   {
+    "name": "Tokovinine_A_454"
+   },
+   {
+    "name": "Tokovinine_A_624"
+   }
+  ],
+  "SAK": [
+   {
+    "name": "Tokovinine_A_094"
+   }
+  ],
+  "NUUN": [
+   {
+    "name": "Tokovinine_A_101"
+   }
+  ],
+  "WAYIS": [
+   {
+    "name": "Tokovinine_A_101"
+   }
+  ],
+  "TAJ": [
+   {
+    "name": "Tokovinine_A_106"
+   }
+  ],
+  "KOKAN": [
+   {
+    "name": "Tokovinine_A_108"
+   }
+  ],
+  "XUKUB": [
+   {
+    "name": "Tokovinine_A_109"
+   }
+  ],
+  "ITZAM": [
+   {
+    "name": "Tokovinine_A_117"
+   },
+   {
+    "name": "Tokovinine_A_422"
+   }
+  ],
+  "AT": [
+   {
+    "name": "Tokovinine_A_134"
+   },
+   {
+    "name": "Tokovinine_A_605"
+   },
+   {
+    "name": "Tokovinine_A_606"
+   }
+  ],
+  "KAAJ?": [
+   {
+    "name": "Tokovinine_A_139"
+   },
+   {
+    "name": "Tokovinine_A_148"
+   }
+  ],
+  "MUYAL": [
+   {
+    "name": "Tokovinine_A_140"
+   }
+  ],
+  "JUL": [
+   {
+    "name": "Tokovinine_A_143"
+   }
+  ],
+  "PET": [
+   {
+    "name": "Tokovinine_A_146"
+   }
+  ],
+  "JAN": [
+   {
+    "name": "Tokovinine_A_149"
+   },
+   {
+    "name": "Tokovinine_A_440"
+   }
+  ],
+  "JAN?": [
+   {
+    "name": "Tokovinine_A_150"
+   }
+  ],
+  "NIK": [
+   {
+    "name": "Tokovinine_A_151"
+   },
+   {
+    "name": "Tokovinine_A_559"
+   }
+  ],
+  "HIX": [
+   {
+    "name": "Tokovinine_A_154"
+   },
+   {
+    "name": "Tokovinine_A_541"
+   }
+  ],
+  "CHAN": [
+   {
+    "name": "Tokovinine_A_169"
+   },
+   {
+    "name": "Tokovinine_A_451"
+   },
+   {
+    "name": "Tokovinine_A_468"
+   },
+   {
+    "name": "Tokovinine_A_469"
+   }
+  ],
+  "KAB": [
+   {
+    "name": "Tokovinine_A_170"
+   },
+   {
+    "name": "Tokovinine_A_379"
+   }
+  ],
+  "TUUN": [
+   {
+    "name": "Tokovinine_A_171",
+    "id": "ku"
+   },
+   {
+    "name": "Tokovinine_A_491"
+   }
+  ],
+  "WITZ": [
+   {
+    "name": "Tokovinine_A_172"
+   },
+   {
+    "name": "Tokovinine_A_441"
+   }
+  ],
+  "TAHN": [
+   {
+    "name": "Tokovinine_A_173"
+   }
+  ],
+  "CHAM": [
+   {
+    "name": "Tokovinine_A_175"
+   },
+   {
+    "name": "Tokovinine_A_348"
+   },
+   {
+    "name": "Tokovinine_A_349"
+   },
+   {
+    "name": "Tokovinine_A_628"
+   }
+  ],
+  "BIX": [
+   {
+    "name": "Tokovinine_A_179"
+   },
+   {
+    "name": "Tokovinine_A_216"
+   }
+  ],
+  "OHL": [
+   {
+    "name": "Tokovinine_A_190"
+   },
+   {
+    "name": "Tokovinine_A_378"
+   }
+  ],
+  "CHUWEN": [
+   {
+    "name": "Tokovinine_A_195"
+   },
+   {
+    "name": "Tokovinine_A_513"
+   }
+  ],
+  "WINIK": [
+   {
+    "name": "Tokovinine_A_198"
+   },
+   {
+    "name": "Tokovinine_A_453"
+   },
+   {
+    "name": "Tokovinine_A_480"
+   }
+  ],
+  "NAHB": [
+   {
+    "name": "Tokovinine_A_199"
+   },
+   {
+    "name": "Tokovinine_A_200"
+   },
+   {
+    "name": "Tokovinine_A_315"
+   },
+   {
+    "name": "Tokovinine_A_545"
+   },
+   {
+    "name": "Tokovinine_A_546"
+   }
+  ],
+  "TAL": [
+   {
+    "name": "Tokovinine_A_207"
+   }
+  ],
+  "PALAW?": [
+   {
+    "name": "Tokovinine_A_208"
+   }
+  ],
+  "CHIIT": [
+   {
+    "name": "Tokovinine_A_213",
+    "id": "lo"
+   }
+  ],
+  "SIH": [
+   {
+    "name": "Tokovinine_A_217"
+   }
+  ],
+  "WAY": [
+   {
+    "name": "Tokovinine_A_219"
+   },
+   {
+    "name": "Tokovinine_A_272"
+   },
+   {
+    "name": "Tokovinine_A_424"
+   },
+   {
+    "name": "Tokovinine_A_509"
+   },
+   {
+    "name": "Tokovinine_A_539"
+   },
+   {
+    "name": "Tokovinine_A_577"
+   },
+   {
+    "name": "Tokovinine_A_578"
+   },
+   {
+    "name": "Tokovinine_A_579"
+   }
+  ],
+  "SAAK?": [
+   {
+    "name": "Tokovinine_A_221"
+   },
+   {
+    "name": "Tokovinine_A_356"
+   }
+  ],
+  "AL": [
+   {
+    "name": "Tokovinine_A_223"
+   },
+   {
+    "name": "Tokovinine_A_305"
+   },
+   {
+    "name": "Tokovinine_A_433"
+   }
+  ],
+  "LAK": [
+   {
+    "name": "Tokovinine_A_225"
+   },
+   {
+    "name": "Tokovinine_A_475"
+   }
+  ],
+  "EL": [
+   {
+    "name": "Tokovinine_A_225"
+   },
+   {
+    "name": "Tokovinine_A_475"
+   },
+   {
+    "name": "Tokovinine_A_554"
+   }
+  ],
+  "MAN": [
+   {
+    "name": "Tokovinine_A_230"
+   },
+   {
+    "name": "Tokovinine_A_231"
+   }
+  ],
+  "MUT?": [
+   {
+    "name": "Tokovinine_A_234"
+   },
+   {
+    "name": "Tokovinine_A_235"
+   },
+   {
+    "name": "Tokovinine_A_483"
+   }
+  ],
+  "TOOTZ": [
+   {
+    "name": "Tokovinine_A_238"
+   }
+  ],
+  "JOP": [
+   {
+    "name": "Tokovinine_A_241"
+   }
+  ],
+  "TAAK": [
+   {
+    "name": "Tokovinine_A_242"
+   }
+  ],
+  "UUN": [
+   {
+    "name": "Tokovinine_A_243"
+   }
+  ],
+  "AT?": [
+   {
+    "name": "Tokovinine_A_250"
+   }
+  ],
+  "NOH": [
+   {
+    "name": "Tokovinine_A_256"
+   }
+  ],
+  "OOM?": [
+   {
+    "name": "Tokovinine_A_259"
+   }
+  ],
+  "PAKAL": [
+   {
+    "name": "Tokovinine_A_264"
+   }
+  ],
+  "MUK": [
+   {
+    "name": "Tokovinine_A_267"
+   },
+   {
+    "name": "Tokovinine_A_268"
+   }
+  ],
+  "OTOOT": [
+   {
+    "name": "Tokovinine_A_269"
+   }
+  ],
+  "LEM?": [
+   {
+    "name": "Tokovinine_A_273"
+   }
+  ],
+  "JU?": [
+   {
+    "name": "Tokovinine_A_275"
+   }
+  ],
+  "JUKUB": [
+   {
+    "name": "Tokovinine_A_276"
+   }
+  ],
+  "WIIN": [
+   {
+    "name": "Tokovinine_A_286"
+   }
+  ],
+  "LAKAM": [
+   {
+    "name": "Tokovinine_A_289"
+   }
+  ],
+  "AAN": [
+   {
+    "name": "Tokovinine_A_290"
+   }
+  ],
+  "JAL": [
+   {
+    "name": "Tokovinine_A_292"
+   }
+  ],
+  "CHOK": [
+   {
+    "name": "Tokovinine_A_298"
+   }
+  ],
+  "TZUTZ": [
+   {
+    "name": "Tokovinine_A_299"
+   },
+   {
+    "name": "Tokovinine_A_520"
+   }
+  ],
+  "TAY?": [
+   {
+    "name": "Tokovinine_A_307"
+   }
+  ],
+  "TZAK": [
+   {
+    "name": "Tokovinine_A_309"
+   }
+  ],
+  "YUK?": [
+   {
+    "name": "Tokovinine_A_314"
+   }
+  ],
+  "PUUK?": [
+   {
+    "name": "Tokovinine_A_316"
+   }
+  ],
+  "ATT": [
+   {
+    "name": "Tokovinine_A_322"
+   }
+  ],
+  "BAAK": [
+   {
+    "name": "Tokovinine_A_324"
+   }
+  ],
+  "IL": [
+   {
+    "name": "Tokovinine_A_331"
+   }
+  ],
+  "ICH": [
+   {
+    "name": "Tokovinine_A_336"
+   },
+   {
+    "name": "Tokovinine_A_344"
+   }
+  ],
+  "PAAT": [
+   {
+    "name": "Tokovinine_A_338"
+   }
+  ],
+  "AHN": [
+   {
+    "name": "Tokovinine_A_340"
+   }
+  ],
+  "CHUM": [
+   {
+    "name": "Tokovinine_A_343"
+   }
+  ],
+  "UNEN": [
+   {
+    "name": "Tokovinine_A_346"
+   }
+  ],
+  "MAAS": [
+   {
+    "name": "Tokovinine_A_351"
+   }
+  ],
+  "JOL": [
+   {
+    "name": "Tokovinine_A_352"
+   }
+  ],
+  "UH": [
+   {
+    "name": "Tokovinine_A_353"
+   },
+   {
+    "name": "Tokovinine_A_354"
+   }
+  ],
+  "CHAPAHT": [
+   {
+    "name": "Tokovinine_A_364"
+   }
+  ],
+  "XIB": [
+   {
+    "name": "Tokovinine_A_368"
+   }
+  ],
+  "AJAW": [
+   {
+    "name": "Tokovinine_A_369"
+   },
+   {
+    "name": "Tokovinine_A_372"
+   },
+   {
+    "name": "Tokovinine_A_432"
+   },
+   {
+    "name": "Tokovinine_A_566"
+   }
+  ],
+  "IX": [
+   {
+    "name": "Tokovinine_A_370"
+   }
+  ],
+  "IXIIM": [
+   {
+    "name": "Tokovinine_A_371"
+   }
+  ],
+  "AKAN": [
+   {
+    "name": "Tokovinine_A_375"
+   }
+  ],
+  "AJAN": [
+   {
+    "name": "Tokovinine_A_381"
+   }
+  ],
+  "JGU": [
+   {
+    "name": "Tokovinine_A_413"
+   }
+  ],
+  "SIIP?": [
+   {
+    "name": "Tokovinine_A_420"
+   }
+  ],
+  "MAM": [
+   {
+    "name": "Tokovinine_A_421"
+   },
+   {
+    "name": "Tokovinine_A_449"
+   }
+  ],
+  "ITZAM-KOKAAJ": [
+   {
+    "name": "Tokovinine_A_427"
+   }
+  ],
+  "USHJ": [
+   {
+    "name": "Tokovinine_A_428"
+   }
+  ],
+  "MUWAAN": [
+   {
+    "name": "Tokovinine_A_438"
+   }
+  ],
+  "MAT": [
+   {
+    "name": "Tokovinine_A_446"
+   }
+  ],
+  "UK": [
+   {
+    "name": "Tokovinine_A_447"
+   }
+  ],
+  "KOKAAJ": [
+   {
+    "name": "Tokovinine_A_452"
+   }
+  ],
+  "HAAB": [
+   {
+    "name": "Tokovinine_A_455"
+   },
+   {
+    "name": "Tokovinine_A_479"
+   }
+  ],
+  "KUY": [
+   {
+    "name": "Tokovinine_A_458"
+   }
+  ],
+  "MUUT": [
+   {
+    "name": "Tokovinine_A_460"
+   }
+  ],
+  "YAXUUN": [
+   {
+    "name": "Tokovinine_A_462"
+   },
+   {
+    "name": "Tokovinine_A_463"
+   }
+  ],
+  "XOOK": [
+   {
+    "name": "Tokovinine_A_465"
+   }
+  ],
+  "KAN": [
+   {
+    "name": "Tokovinine_A_468"
+   },
+   {
+    "name": "Tokovinine_A_469"
+   }
+  ],
+  "AHK": [
+   {
+    "name": "Tokovinine_A_478"
+   },
+   {
+    "name": "Tokovinine_A_553"
+   }
+  ],
+  "WAW": [
+   {
+    "name": "Tokovinine_A_481"
+   }
+  ],
+  "ANIIN": [
+   {
+    "name": "Tokovinine_A_482"
+   }
+  ],
+  "CHAHK": [
+   {
+    "name": "Tokovinine_A_488"
+   }
+  ],
+  "KAL": [
+   {
+    "name": "Tokovinine_A_489"
+   },
+   {
+    "name": "Tokovinine_A_625"
+   }
+  ],
+  "YOPAAT": [
+   {
+    "name": "Tokovinine_A_490"
+   }
+  ],
+  "TOLOK?": [
+   {
+    "name": "Tokovinine_A_494"
+   }
+  ],
+  "TELES": [
+   {
+    "name": "Tokovinine_A_495"
+   }
+  ],
+  "NUM?": [
+   {
+    "name": "Tokovinine_A_497"
+   }
+  ],
+  "MAK": [
+   {
+    "name": "Tokovinine_A_501"
+   }
+  ],
+  "MAY": [
+   {
+    "name": "Tokovinine_A_507"
+   }
+  ],
+  "OOX": [
+   {
+    "name": "Tokovinine_A_508"
+   }
+  ],
+  "MAAX": [
+   {
+    "name": "Tokovinine_A_512"
+   }
+  ],
+  "YOON?": [
+   {
+    "name": "Tokovinine_A_517"
+   }
+  ],
+  "TIL": [
+   {
+    "name": "Tokovinine_A_521"
+   }
+  ],
+  "CHITAM": [
+   {
+    "name": "Tokovinine_A_522"
+   }
+  ],
+  "EK": [
+   {
+    "name": "Tokovinine_A_523"
+   }
+  ],
+  "CHIIK": [
+   {
+    "name": "Tokovinine_A_528"
+   }
+  ],
+  "EHM": [
+   {
+    "name": "Tokovinine_A_529"
+   }
+  ],
+  "OOK": [
+   {
+    "name": "Tokovinine_A_530"
+   },
+   {
+    "name": "Tokovinine_A_532"
+   }
+  ],
+  "I": [
+   {
+    "name": "Tokovinine_A_530"
+   },
+   {
+    "name": "Tokovinine_A_532"
+   }
+  ],
+  "UTZ": [
+   {
+    "name": "Tokovinine_A_533"
+   }
+  ],
+  "UN": [
+   {
+    "name": "Tokovinine_A_535"
+   }
+  ],
+  "KABKOH?": [
+   {
+    "name": "Tokovinine_A_537"
+   }
+  ],
+  "BAHLAM": [
+   {
+    "name": "Tokovinine_A_540"
+   }
+  ],
+  "NAL": [
+   {
+    "name": "Tokovinine_A_544"
+   }
+  ],
+  "PAT": [
+   {
+    "name": "Tokovinine_A_547"
+   }
+  ],
+  "UT": [
+   {
+    "name": "Tokovinine_A_548"
+   }
+  ],
+  "HUT": [
+   {
+    "name": "Tokovinine_A_548"
+   }
+  ],
+  "MIHIIN?": [
+   {
+    "name": "Tokovinine_A_555"
+   }
+  ],
+  "PUL": [
+   {
+    "name": "Tokovinine_A_557"
+   }
+  ],
+  "PIIT?": [
+   {
+    "name": "Tokovinine_A_567"
+   }
+  ],
+  "JUB?": [
+   {
+    "name": "Tokovinine_A_568"
+   }
+  ],
+  "PAS": [
+   {
+    "name": "Tokovinine_A_569"
+   },
+   {
+    "name": "Tokovinine_A_643"
+   }
+  ],
+  "XAMAN": [
+   {
+    "name": "Tokovinine_A_575"
+   }
+  ],
+  "IP?": [
+   {
+    "name": "Tokovinine_A_580"
+   }
+  ],
+  "JOY": [
+   {
+    "name": "Tokovinine_A_581"
+   }
+  ],
+  "LAM": [
+   {
+    "name": "Tokovinine_A_588"
+   }
+  ],
+  "HUL?": [
+   {
+    "name": "Tokovinine_A_590"
+   }
+  ],
+  "AKAN?": [
+   {
+    "name": "Tokovinine_A_591"
+   }
+  ],
+  "SIBIK?": [
+   {
+    "name": "Tokovinine_A_594"
+   }
+  ],
+  "ABA": [
+   {
+    "name": "Tokovinine_A_602"
+   }
+  ],
+  "CHWEN": [
+   {
+    "name": "Tokovinine_A_603"
+   }
+  ],
+  "CHAM?": [
+   {
+    "name": "Tokovinine_A_632"
+   }
+  ],
+  "NAM": [
+   {
+    "name": "Tokovinine_A_637"
+   }
+  ]
+ }
+}

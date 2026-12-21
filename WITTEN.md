@@ -1,6 +1,6 @@
 # Maya Witten Pilot
 
-[Open the self-contained proof](build/witten/proof.html) · [TrueType font](build/witten/MayaWitten.ttf) · [Joined specimens](build/witten/joins.png) · [Shape data](build/witten/shapes.json) · [Ink comparisons](build/witten/scores.json)
+[Open the self-contained proof](build/witten/proof.html) · [TrueType font](build/witten/MayaWittenPilot.ttf) · [Joined specimens](build/witten/joins.png) · [Shape data](build/witten/shapes.json) · [Ink comparisons](build/witten/scores.json)
 
 Tommy Witten drew the SVGs. The project owner confirmed artwork permission for this work. The font credits the artist in name records 9 and 10. The experimental R4 character assignments remain subject to review. No external publication or system font installation is necessary. Proofs contain original drawings and the font. They stay local under ignored build/witten.
 
@@ -23,7 +23,7 @@ The current checkout already has the dependencies. To rebuild the font only, or 
 ```sh
 source .venv/bin/activate
 python witten.py witten artwork/witten
-hb-shape build/witten/MayaWitten.ttf -u 15532,156F1,15532,156F1,15559 -O json
+hb-shape build/witten/MayaWittenPilot.ttf -u 15532,156F1,15532,156F1,15559 -O json
 python -m mot reference --tokens '15504 hj 15559' --metadata build/witten/witten.json --svg build/witten/ref.svg
 ```
 

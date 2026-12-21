@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maya Witten · R4 comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#183c38;font:15px/1.45 system-ui}
+main{max-width:1160px;margin:auto;padding:24px 3%}header,.bar,footer,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1,h2{font:normal 34px Georgia,serif;letter-spacing:-.8px}h2{font-size:29px}
+small,.over{font-size:11px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#8c542e}
+button,textarea{font:inherit;color:inherit;border:1px solid #cad3ca;border-radius:7px;background:white;padding:7px 13px}
+button{cursor:pointer;font-size:14px;font-weight:550}button:hover{border-color:#166957;background:#eef5ef}
+button:disabled{opacity:.45;cursor:default}button[aria-pressed=true],button.primary{background:#12594f;color:white;border-color:#12594f}
+a{color:#166456;text-underline-offset:3px}nav{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:19px 0 17px}
+nav button{font:22px Georgia;padding:8px 0;position:relative}nav .done:after{content:"✓";font:12px system-ui;position:absolute;right:6px;top:4px}
+#progress,.muted,footer{color:#526963;font-size:13px}#deck{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:12px;margin:12px 0}
+article{background:white;border:1px solid #d6dcd4;border-radius:12px;overflow:hidden;text-align:center;padding:14px;display:flex;flex-direction:column;align-items:stretch;gap:6px}
+article.selected{border-color:#126353;box-shadow:inset 0 0 0 1px #126353;background:#f1f8f3}
+article:first-child{border-top:4px solid #b37139;padding-top:11px}
+article strong{font-size:19px;letter-spacing:.2px}article .over{color:#426560}article:first-child .over{color:#955722}
+.picture{height:clamp(155px,26vh,258px);border:none;padding:4px;cursor:zoom-in;display:block;width:100%;margin:auto;background:white}
+.picture img{width:100%;height:100%;object-fit:contain}
+.picture.source img{width:78%;height:78%;margin:5% auto;display:block}
+.picture:hover{background:white;outline:1px solid #c7d9d3}
+.sizes{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;align-items:center;min-height:36px}
+.sizes button{padding:4px 7px;font-size:13px}article .choose{margin-top:auto;width:100%}
+#form{border-top:1px solid #cdd6cc;padding:14px 0}#form label{display:block;margin:10px 0 4px;font-size:13px;font-weight:600}
+textarea{width:100%;resize:vertical;display:block;min-height:52px;font-size:14px}
+footer{border-top:1px solid #cdd6cc;padding-top:13px}dialog{padding:20px;border:0;border-radius:14px;color:inherit;max-width:94vw}dialog::backdrop{background:#102b29ba}
+dialog img{display:block;width:min(72vw,740px);height:70vh;object-fit:contain}#copyText{width:min(78vw,580px);height:46vh}
+@media(max-width:760px){main{padding:14px 3%}h1{font-size:28px}nav{grid-template-columns:repeat(4,1fr)}#deck{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}article{padding:9px 5px}article strong{font-size:16px}article:first-child{padding:6px 5px 9px}#deck:has(article:nth-child(3)) article:first-child{grid-column:span 2}.picture{height:140px}.picture.source img{margin:auto}button{padding:6px 9px}article .muted{font-size:12px}#form .bar{align-items:flex-start}}
+</style>
+<main>
+<header><div><small>Private review &nbsp; / &nbsp; L2/26-145R4</small><h1>Maya Witten · R4 comparison</h1></div>
+<div class="tools"><span id="progress"></span><button id="copy">Copy results</button><button id="download" class="primary">Download JSON</button></div></header>
+<nav aria-label="Signs"></nav>
+<div class="bar"><h2 id="reading"></h2><div class="tools" id="mode"><button data-mode="glyph">Chart glyphs</button><button data-mode="sample">Manuscript samples</button></div></div>
+<p class="muted">Choose a drawing size or click an image to enlarge it. Images are scaled for comparison.</p>
+<div id="deck"></div>
+<div id="form">
+<div class="bar"><div class="tools"><button data-value="none">No match</button><button data-value="unsure">Unsure</button><button data-value="">Clear choice</button></div>
+<div class="tools"><button id="prev">← Previous</button><button id="next">Next →</button></div></div>
+<label for="notes">Review notes</label><textarea id="notes" rows="2" placeholder="Which details match or differ?"></textarea></div>
+<footer><span id="save" role="status"></span><span>Choices do not change the font. Download a copy to keep your review.</span></footer>
+</main>
+<dialog id="zoom"><div class="bar"><b></b><button onclick="this.closest('dialog').close()">Close ×</button></div><img alt=""></dialog>
+<dialog id="results"><div class="bar"><b>Review results</b><button onclick="this.closest('dialog').close()">Close ×</button></div><textarea id="copyText" readonly></textarea></dialog>
+<script>
+const data=@@ENTRIES@@;
+const $=s=>document.querySelector(s), key="witten-r4-review-v1";
+let index=0, mode="glyph", saved={}, sizes={};
+try { saved=JSON.parse(localStorage.getItem(key)||"{}")||{} } catch {}
+const decisions=data.map(s=>{
+ const old=saved[s.id]||{};
+ const values=["none","unsure",...s.choices.map(c=>c.code)];
+ return {choice:values.includes(old.choice)?old.choice:"",notes:typeof old.notes==="string"?old.notes:""};
+});
+function persist(){
+ try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(data.map((s,i)=>[s.id,decisions[i]]))));$("#save").textContent="Saved in this browser."}
+ catch{$("#save").textContent="Storage unavailable. Download before closing."}
+}
+function picture(src,label,source=false){
+ const b=document.createElement("button"); b.className="picture"+(source?" source":"");b.title="Enlarge "+label;
+ const img=new Image(); img.src=src; img.alt=label; b.append(img);
+ b.onclick=()=>{ $("#zoom b").textContent=label;$("#zoom img").src=src;$("#zoom img").alt=label;$("#zoom").showModal() };
+ return b;
+}
+function choose(choice){ decisions[index].choice=choice;persist();mark() }
+function mark(){
+ $("#progress").textContent=decisions.filter(d=>d.choice).length+" of 8 reviewed";
+ document.querySelectorAll("nav button").forEach((b,i)=>{b.classList.toggle("done",!!decisions[i].choice);b.setAttribute("aria-pressed",i===index)});
+ const choice=decisions[index].choice;
+ document.querySelectorAll("[data-value]").forEach(b=>{
+  const active=!!choice&&b.dataset.value===choice;
+  b.setAttribute("aria-pressed",active);
+  b.closest("article")?.classList.toggle("selected",active);
+  if(!b.dataset.value)b.disabled=!choice;
+ });
+}
+function render(){
+ const s=data[index], n=sizes[index]||0, drawing=s.drawings[n];
+ $("#reading").textContent=(index+1)+" / 8  ·  "+s.reading+"  ·  "+s.number;
+ $("#notes").value=decisions[index].notes;
+ $("#prev").disabled=index===0; $("#next").disabled=index===data.length-1;
+ document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===mode));
+ const deck=$("#deck");deck.style.setProperty("--cols",s.choices.length+1);deck.replaceChildren();
+ const left=document.createElement("article");
+ left.innerHTML='<span class="over">Tommy Witten</span><strong>'+s.number+'</strong><span class="muted">'+s.current+' · Private use</span>';
+ left.append(picture(drawing.src,drawing.file,true));
+ const sizesBar=document.createElement("div");sizesBar.className="sizes";
+ s.drawings.forEach((d,i)=>{const b=document.createElement("button");b.textContent=d.size;b.title=d.file;b.setAttribute("aria-pressed",i===n);b.onclick=()=>{sizes[index]=i;render()};sizesBar.append(b)});
+ left.append(sizesBar);deck.append(left);
+ s.choices.forEach((c,i)=>{
+  const card=document.createElement("article");
+  const letter=String.fromCharCode(65+i);
+  card.innerHTML='<span class="over">R4 candidate '+letter+'</span><strong>'+c.code+'</strong><span class="muted">'+c.thompson+' · '+c.pallan+' · <a target="_blank" rel="noopener" href="https://www.unicode.org/L2/L2026/26145r4-codical-maya.pdf#page='+c.page+'">p. '+c.page+' ↗</a></span>';
+  card.append(picture(c[mode],c.code+" · "+c.thompson+" · "+mode));
+  const b=document.createElement("button");b.className="choose";b.dataset.value=c.code;b.textContent="Select "+c.code;card.append(b);deck.append(card);
+ });
+ mark();
+}
+data.forEach((s,i)=>{const b=document.createElement("button");b.textContent=s.reading;b.onclick=()=>{index=i;render()};$("nav").append(b)});
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if("value" in b.dataset)choose(b.dataset.value);
+ if(b.dataset.mode){mode=b.dataset.mode;render()}
+});
+$("#notes").oninput=e=>{decisions[index].notes=e.target.value;persist()};
+$("#prev").onclick=()=>{index--;render()};$("#next").onclick=()=>{index++;render()};
+function report(){
+ return data.map((s,i)=>({form:s.id,reading:s.reading,thompson:s.number,privateCode:s.current,decision:decisions[i].choice||"unreviewed",notes:decisions[i].notes}));
+}
+$("#download").onclick=()=>{
+ const url=URL.createObjectURL(new Blob([JSON.stringify({profile:"L2/26-145R4",reviews:report()},null,2)],{type:"application/json"}));
+ const a=document.createElement("a");a.href=url;a.download="witten-r4-review.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+};
+$("#copy").onclick=async()=>{
+ const text=report().map(r=>r.reading+" ("+r.thompson+") — "+r.decision+(r.notes?" · "+r.notes:"")).join("\n");
+ try{await navigator.clipboard.writeText(text);$("#save").textContent="Results copied."}
+ catch{$("#copyText").value=text;$("#results").showModal();$("#copyText").select()}
+};
+$("#save").textContent="Decisions are local to this browser.";
+render();
+</script></html>
