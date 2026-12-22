@@ -47,15 +47,25 @@ jobs:
           cp LICENSE MICROSOFT-LICENSE.txt OFL.txt dist/
           cp artwork/LICENSE.txt dist/ARTWORK-LICENSE.txt
           cp build/witten/MayaWittenPilot.ttf build/syllabary/{UnicodeExplorer.html,index.csv,balama.png,study/MayaWitten.ttf,r4/MayaWittenR4.ttf} dist/
-      - name: Publish initial private release after tests
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.event.repository.private
+          python -m zipfile -c dist/MayaWriting-editor-0.1.1.zip notebook/dist/*
+          python -m zipfile -t dist/MayaWriting-editor-0.1.1.zip
+          cp notebook/THIRD-PARTY-NOTICES.txt dist/
+          cmp dist/MayaWitten.ttf notebook/dist/MayaWitten.ttf
+          test -s notebook/dist/index.html
+      - name: Release v0.1.1 after tests and verify the uploaded downloads
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.repository.private && startsWith(github.event.head_commit.message, 'Release v0.1.1 ')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view v0.1.0 >/dev/null 2>&1; then exit 0; fi
+          set -euo pipefail
           cd dist
           sha256sum * > SHA256SUMS
-          gh release create v0.1.0 --target "$GITHUB_SHA" --title "MayaWriting v0.1.0" --notes-file ../RELEASE.md ./*
+          gh release create v0.1.1 --latest=false --target "$GITHUB_SHA" --title "MayaWriting v0.1.1" --notes-file ../RELEASE.md ./*
+          gh release download v0.1.1 --dir "$RUNNER_TEMP/downloads"
+          cmp SHA256SUMS "$RUNNER_TEMP/downloads/SHA256SUMS"
+          (cd "$RUNNER_TEMP/downloads" && sha256sum -c SHA256SUMS)
+          gh release edit v0.1.1 --latest
+          gh release edit v0.1.0 --title "MayaWriting v0.1.0 (superseded by v0.1.1)" --latest=false
       - name: Upload tested site only when public deployment is enabled
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && !github.event.repository.private && vars.MAYA_WRITING_PAGES == 'enabled'
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4

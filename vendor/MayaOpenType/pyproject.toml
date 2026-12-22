@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 license = "MIT"
 license-files = ["LICENSE", "MICROSOFT-LICENSE.txt"]
 name = "maya-opentype"
-version = "0.1.0"
+version = "0.1.1"
 description = "Experimental R4 Maya block parser and bounded OpenType compiler"
 requires-python = ">=3.11"
 dependencies = ["fonttools==4.69.1"]
