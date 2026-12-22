@@ -1,5 +1,8 @@
 // English source strings identify interface messages. Never translate document text.
 export const es: Record<string, string> = {
+  "Original glyph drawings © Tommy Witten · CC BY 4.0": "Dibujos originales de los glifos © Tommy Witten · CC BY 4.0",
+  "Editor code · MIT": "Código del editor · MIT",
+  "Third-party notices": "Avisos de terceros",
   "Document name": "Nombre del documento",
   "Untitled document": "Documento sin título",
   "Document menus": "Menús del documento",

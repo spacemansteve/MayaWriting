@@ -48,7 +48,7 @@ export function dock() {
  <div id="arrangements"></div><div id="infoLine"></div>
  <input type="search" id="findSign" spellcheck="false" autocorrect="off" autocapitalize="off" aria-label="Search catalog" placeholder="Reading, number, gloss or control">
  <div id="gridSigns"></div>
- <label>Latin / Maya shortcut <select id="binding" aria-label="Mode shortcut"><option>Ctrl+Shift+Y</option><option>Ctrl+Shift+U</option><option>Ctrl+Shift+L</option></select></label><a href="/keyboard.html" target="_blank" rel="noopener">Keyboard guide ↗</a>
+ <label>Latin / Maya shortcut <select id="binding" aria-label="Mode shortcut"><option>Ctrl+Shift+Y</option><option>Ctrl+Shift+U</option><option>Ctrl+Shift+L</option></select></label><a href="./keyboard.html" target="_blank" rel="noopener">Keyboard guide ↗</a>
  </div></div>
  <div id="cue" hidden><input id="phonetic" aria-label="Maya phonetic input" autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off"></div>
  <dialog id="resolve"><strong>Finish the current Maya block?</strong><p id="explain"></p><div class="group">${button("accept", "Apply")}${button("discard", "Discard")}${button("return", "Return to editing")}</div></dialog>

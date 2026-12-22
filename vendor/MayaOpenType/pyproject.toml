@@ -1,8 +1,10 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = "MIT"
+license-files = ["LICENSE", "MICROSOFT-LICENSE.txt"]
 name = "maya-opentype"
 version = "0.1.0"
 description = "Experimental R4 Maya block parser and bounded OpenType compiler"

@@ -57,12 +57,10 @@ does not change the font.
 
 ## Before sharing a test build
 
-- Confirm permission for the intended recipients, font embedding, redistribution
-  and any included drawings or comparison materials. Agree on credit and
-  license terms. Keep third-party reference images out of the package.
-- Add version and agreed rights metadata. Name IDs 0, 5, 13 and 14 are absent
-  in the inspected Maya Witten font. Keep the unique ID and font revision consistent
-  with the version. Decide whether the test X belongs in the distributed font.
+- Include OFL.txt with Maya Witten 0.1 and artwork/LICENSE.txt with the original
+  SVGs by Tommy Witten. Keep third-party reference images out of the package.
+- Verify name IDs 0, 3, 5, 9, 10, 13 and 14, version 0.1 and installable embedding.
+  Decide whether the test X belongs in the distributed font.
 - Bundle the exact manifest, input examples, font version and known limitations.
   Label the build experimental. Explain that copied text requires matching
   software and that the R4 subset also uses provisional assignments.

@@ -30,7 +30,7 @@ try {
         ["es", "Ayuda", "Acerca de", "deje de responder"],
       ]) {
         await lang(code);
-        const explorer = p.locator('header a[href="/UnicodeExplorer.html"]');
+        const explorer = p.locator('header a[href="./UnicodeExplorer.html"]');
         assert.equal(await explorer.textContent(), code === "es" ? "Explorador Unicode ↗" : "Unicode Explorer ↗");
         await p.click(`summary:text("${menu}")`);
         const feedback = p.getByRole("link", {
@@ -47,6 +47,8 @@ try {
         assert.ok((await intro.innerText()).includes(warning));
         assert.ok((await intro.innerText()).includes(code === "es" ? "editor experimental" : "experimental editor"));
         assert.ok(!copy.includes("Pakal Notebook"));
+        assert.ok(copy.includes(code === "es" ? "Dibujos originales de los glifos © Tommy Witten" : "Original glyph drawings © Tommy Witten"));
+        assert.ok(copy.includes("Maya Witten 0.1 · SIL Open Font License 1.1"));
         const coverage = await about.locator("#fontCoverage").innerText();
         assert.match(coverage, /92.*50.*42.*R4/);
         assert.ok(coverage.includes(code === "es" ? "área de uso privado" : "Private Use Area"));
@@ -93,7 +95,7 @@ try {
       await p.click("summary:text('Ayuda')");
       assert.equal(
         await p.getAttribute("header a[href*=keyboard]", "href"),
-        "/keyboard-es.html",
+        "./keyboard-es.html",
       );
       await p.click("#lesson");
       assert.equal(await p.textContent("h1"), "Escritura maya");

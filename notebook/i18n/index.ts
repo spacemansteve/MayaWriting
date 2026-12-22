@@ -77,11 +77,11 @@ export function bindUI(root: Element) {
       if (Object.hasOwn(es, msg))
         updates.push(() => (child.textContent = src.replace(msg, t(msg))));
     }
-    if (el instanceof HTMLAnchorElement && el.pathname === "/keyboard.html")
+    if (el instanceof HTMLAnchorElement && el.getAttribute("href") === "./keyboard.html")
       updates.push(
         () =>
           (el.href =
-            language === "es" ? "/keyboard-es.html" : "/keyboard.html"),
+            language === "es" ? "./keyboard-es.html" : "./keyboard.html"),
       );
   }
   const update = () => updates.forEach((fn) => fn());

@@ -1,0 +1,12 @@
+Maya Witten original SVG drawings
+Copyright © Tommy Witten. Original glyph artist: Tommy Witten.
+
+Tommy Witten licenses the 443 original SVG drawings in artwork/witten
+under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Source: https://github.com/spacemansteve/MayaWriting/tree/main/artwork/witten
+
+When sharing the drawings, credit Tommy Witten, link to the license,
+retain supplied notices and indicate changes. The Maya Witten fonts use
+converted, scaled and assembled outlines with the artist's permission.
+The generated fonts are distributed under the SIL Open Font License 1.1.

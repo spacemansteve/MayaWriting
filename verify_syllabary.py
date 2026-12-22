@@ -83,6 +83,14 @@ def verify(edition, art):
         ots.sanitize(str(p), check=True)
     tt = TTFont(font, checkChecksums=2)
     assert tt["name"].getDebugName(1) == tt["name"].getDebugName(4) == family
+    assert tt["OS/2"].fsType == 0
+    assert abs(tt["head"].fontRevision - 0.1) < 0.00001
+    name = tt["name"].getDebugName
+    assert name(5) == "Version 0.1" and name(3).endswith(" 0.1")
+    assert name(9) == "Tommy Witten" and "Tommy Witten" in name(10)
+    assert "Tommy Witten" in name(0) and "Steve McDonald" in name(0)
+    assert "SIL OPEN FONT LICENSE" in name(13)
+    assert name(14) == "https://openfontlicense.org/"
     assert tt["name"].getDebugName(6) == font.stem
     em = tt["head"].unitsPerEm
     assert em == (850 if edition == "study" else 1000)

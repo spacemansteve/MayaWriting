@@ -15,6 +15,30 @@ SPEC = Path(__file__).resolve().parent / "spec"
 FAMILY = "Maya Witten Pilot"
 
 
+def apply_font_license(path):
+    """Only the Witten editions have this grant. Leave generic builds alone."""
+    notice = (SPEC.parent / "OFL.txt").read_text(encoding="utf-8")
+    (path.parent / "OFL.txt").write_text(notice, encoding="utf-8")
+    with TTFont(path, recalcTimestamp=False) as font:
+        names = font["name"]
+        assert names.getDebugName(9) == "Tommy Witten"
+        fields = {
+            0: "Original glyph drawings © Tommy Witten. Font software © 2026 Steve McDonald.",
+            3: names.getDebugName(6) + " 0.1",
+            5: "Version 0.1",
+            9: "Tommy Witten",
+            10: "Original glyph drawings by Tommy Witten. Experimental R4 font.",
+            13: notice,
+            14: "https://openfontlicense.org/",
+        }
+        for key, value in fields.items():
+            names.removeNames(nameID=key)
+            names.setName(value, key, 3, 1, 0x409)
+        font["head"].fontRevision = 0.1
+        font["OS/2"].fsType = 0
+        font.save(path)
+
+
 def number(art, value):
     if value <= 5:
         return art[f"{value}_6x2.svg"]
@@ -105,6 +129,7 @@ def build(art_dir, output, edition="pilot"):
         family + " Source",
         credit=credit,
     )
+    apply_font_license(source)
     # Reuse quantized quadratic source geometry in reference diagrams.
     font = TTFont(source)
     gs = font.getGlyphSet()
@@ -148,6 +173,7 @@ def build(art_dir, output, edition="pilot"):
             hhea.descent = os2.sTypoDescender = -125
             os2.usWinDescent = 125
             study.save(target)
+    apply_font_license(target)
 
 
 if __name__ == "__main__":

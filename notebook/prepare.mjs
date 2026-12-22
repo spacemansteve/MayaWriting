@@ -18,6 +18,10 @@ ${parser}
 export {analyze}`,
 );
 mkdirSync("public", { recursive: true });
+for (const file of ["OFL.txt", "LICENSE", "MICROSOFT-LICENSE.txt"])
+  copyFileSync("../" + file, "public/" + file);
+copyFileSync("THIRD-PARTY-NOTICES.txt", "public/THIRD-PARTY-NOTICES.txt");
+copyFileSync("../artwork/LICENSE.txt", "public/ARTWORK-LICENSE.txt");
 copyFileSync(dir + "Study.html", "public/Study.html");
 copyFileSync("keyboard.html", "public/keyboard.html");
 copyFileSync("keyboard-es.html", "public/keyboard-es.html");

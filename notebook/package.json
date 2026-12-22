@@ -3,16 +3,16 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "test:ci": "npm run build && node composer.test.mjs && node language.mjs && node thompson.test.mjs",
+    "test:ci": "npm run build && node composer.test.mjs && node language.mjs && node thompson.test.mjs && node pages.test.mjs",
     "test": "npm run build && npm run direct && node language.mjs && node recovery.test.mjs && node test.mjs",
     "dev": "node prepare.mjs && vite --port 5173 --strictPort",
-    "build": "node prepare.mjs && tsc && vite build",
+    "build": "node prepare.mjs && tsc && vite build --base=./",
     "clipboard": "node roundtrip.mjs",
     "direct": "node composer.test.mjs && node direct.mjs"
   },
   "keywords": [],
   "author": "",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "@tiptap/core": "^3.35.3",

@@ -66,10 +66,10 @@ ${button("reset", "Reset Maya overrides")}<hr>
 <small>Whole document</small>
 <label>Block gap (em) ${number("blockGap", "Gap between adjacent Maya blocks (em)", 0.1, 0, 1, 0.01)}</label><hr>
 <small id="font"></small>${button("load", "Load font")}
-<a href="/UnicodeExplorer.html" target="_blank" rel="noopener">Unicode Explorer ↗</a>
+<a href="./UnicodeExplorer.html" target="_blank" rel="noopener">Unicode Explorer ↗</a>
 </section></details>
 <details><summary>Help</summary><section>
-<a href="/keyboard.html" target="_blank" rel="noopener">Keyboard guide ↗</a><hr>
+<a href="./keyboard.html" target="_blank" rel="noopener">Keyboard guide ↗</a><hr>
 ${button("lesson", "Sample lesson")}${button("workshop", "Composer examples")}${button("specimen", "Type specimen")}<hr>
 <a href="https://www.unicode.org/L2/L2026/26145r4-codical-maya.pdf" target="_blank" rel="noopener" title="Proposal to Encode Codical Maya Hieroglyphs · L2/26-145R4">Unicode Maya draft (PDF) ↗</a><hr>
 <a href="mailto:AncientMayaApp@gmail.com">Feedback</a>
@@ -98,6 +98,7 @@ ${["left", "center", "right"].map((a, i) => button(a, "Align " + a, align(i) + "
 <p class="caution">We built this experimental editor to show what’s possible with traditional Maya writing on a computer. It’s not ready for serious work yet. Known bugs can cause the editor to freeze, and you may need to reload the page.</p>
 <h2>Glyphs and typeface</h2>
 <p>Tommy Witten studied under Don Crisanto Kumul. He drew the glyphs for Maya Witten, the experimental OpenType font used in this editor. The font design draws on ideas from Alexandre Bassi’s article <a lang="en" href="https://sei.berkeley.edu/2025/12/30/from-stone-to-screen/" target="_blank" rel="noopener"><cite>From Stone to Screen: Designing a Maya Hieroglyphs Typeface from the Classic Period</cite></a>.</p>
+<p class="credits"><a download href="./ARTWORK-LICENSE.txt">Original glyph drawings © Tommy Witten · CC BY 4.0</a><br><a download href="./OFL.txt">Maya Witten 0.1 · SIL Open Font License 1.1</a><br><a download href="./LICENSE">Editor code · MIT</a> · <a download href="./THIRD-PARTY-NOTICES.txt">Third-party notices</a></p>
 <p id="fontCoverage"></p>
 <h2>Glyph blocks</h2>
 <p>The editor uses control characters to arrange glyphs into blocks. These controls are defined in <cite lang="en">Proposal to Encode Codical Maya Hieroglyphs</cite>.</p>

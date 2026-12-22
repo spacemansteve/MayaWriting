@@ -44,6 +44,14 @@ def pilot(tmp_path_factory):
 def test_inventory(pilot):
     root, data, tt = pilot
     assert tt["name"].getDebugName(1) == "Maya Witten Pilot"
+    assert tt["OS/2"].fsType == 0
+    assert abs(tt["head"].fontRevision - 0.1) < 0.00001
+    name = tt["name"].getDebugName
+    assert name(5) == "Version 0.1" and name(3).endswith(" 0.1")
+    assert name(9) == "Tommy Witten" and "Tommy Witten" in name(10)
+    assert "Tommy Witten" in name(0) and "Steve McDonald" in name(0)
+    assert "SIL OPEN FONT LICENSE" in name(13)
+    assert name(14) == "https://openfontlicense.org/"
     assert tt["name"].getDebugName(6) == "MayaWittenPilot"
     assert len(data["drawings"]) == 50
     assert set(tt.getBestCmap()) == set(CP.values()) | {
@@ -70,7 +78,10 @@ def test_inventory(pilot):
             pen = AreaPen(gs)
             gs[name].draw(pen)
             assert pen.value < 0
+    from witten import apply_font_license
+
     compile_font(root / "source.ttf", root / "witten.json", root / "rebuild.ttf")
+    apply_font_license(root / "rebuild.ttf")
     assert (root / "rebuild.ttf").read_bytes() == (root / "MayaWittenPilot.ttf").read_bytes()
 
 

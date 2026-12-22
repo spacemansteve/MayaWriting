@@ -720,7 +720,7 @@ async function loadFont(file?: File) {
   try {
     const bytes = file
       ? await file.arrayBuffer()
-      : await (await fetch("/" + filename)).arrayBuffer();
+      : await (await fetch("./" + filename)).arrayBuffer();
     const digest = Array.from(
       new Uint8Array(await crypto.subtle.digest("SHA-256", bytes)),
       (n) => n.toString(16).padStart(2, "0"),
