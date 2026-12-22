@@ -1,5 +1,7 @@
 # MayaWriting
 
+**[Launch the editor](https://spacemansteve.github.io/MayaWriting/)** · **[Open Unicode Explorer](https://spacemansteve.github.io/MayaWriting/UnicodeExplorer.html)**
+
 MayaWriting hopes to be a text editor that supports traditional Maya writing as well as alphabetic.  Its browser-based editor uses the Maya Witten font to arrange glyphs into blocks as you type. The Unicode Explorer page shows how each block is represented as a sequence of characters and how the proposed Unicode controls shape its layout.
 
 To type glyph blocks, first make sure Input Mode is set to Maya.  To create a glpyh block for "tun" type the letters tunu then space.  As you type the phonetic glyphs populate the glyph block.  Use the space or return key to complete the current glyph block and move on the the next glyph block.  In this example, the final "u" in tunu is important and can not be left out.
